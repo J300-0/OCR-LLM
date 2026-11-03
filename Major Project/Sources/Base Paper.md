@@ -1,0 +1,1 @@
+https://arxiv.org/pdf/2412.02592 - OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation
