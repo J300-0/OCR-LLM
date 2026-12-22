@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Idea/Project Implementation.md",
+                "file": "Sources/Base Paper.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Project Implementation"
+              "title": "Base Paper"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Idea/Project Implementation.md",
+                "file": "Sources/Base Paper.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Idea/Project Implementation.md",
+                "file": "Sources/Base Paper.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Idea/Project Implementation.md",
+                "file": "Sources/Base Paper.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,14 +191,15 @@
   "active": "a094f3810fa69083",
   "lastOpenFiles": [
     "Sources/Base Paper.md",
+    "Report joel.md",
     "Sources/Unlimited OCR.md",
+    "Idea/Project Implementation.md",
     "Supporting Documents/Major Project_Ctech PPT Template.pdf",
     "Supporting Documents/Major Project_Ctech PPT Template 1.pptx",
     "Supporting Documents/Major Project_Ctech PPT Template.pptx",
     "Supporting Documents",
     "Important Dates",
     "Learn Curve",
-    "Idea/Project Implementation.md",
     "Idea",
     "Models",
     "Sources",

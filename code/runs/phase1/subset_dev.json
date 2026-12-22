@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "a95162bf-d820-4fda-8f05-929c4d837bbf",
+  "doc_name": "administration/DUDE_fdac8d1e9ef56519371df7e6532df27d",
+  "domain": "administration",
+  "question": "Which category experienced the largest percentage decrease in budget allocation from the Budget Estimate for 2015-2016 to the Budget Estimate for 2016-2017?",
+  "answer": "INSAT Operational",
+  "evidence_source": "chart",
+  "evidence_context": "INSAT Operational & 1320.95 & 1167.75 & 796.1",
+  "evidence_page_no": 17,
+  "answer_form": "String"
+ },
+ {
+  "id": "ab4fa92d-0cf2-40b4-ab03-5e7a1097b226",
+  "doc_name": "administration/DUDE_022e426491cae00aa10f1ff2fe5fec1f",
+  "domain": "administration",
+  "question": "In Q2 2012, which category had the highest percentage of customer complaints?",
+  "answer": "Product, Packaging, Labelling",
+  "evidence_source": "chart",
+  "evidence_context": "Product, Packaging, Labelling & 0.0061% & 0.0049% & - & - & 0.0055%",
+  "evidence_page_no": 8,
+  "answer_form": "String"
+ },
+ {
+  "id": "cdc6c2a5-bdef-4d93-9631-44b0fcaa6baa",
+  "doc_name": "administration/DUDE_022e426491cae00aa10f1ff2fe5fec1f",
+  "domain": "administration",
+  "question": "What was the Excursion Rate percentage for Q1 2012 in the clean room areas?",
+  "answer": "0.5",
+  "evidence_source": "chart",
+  "evidence_context": "<chart>\n\\begin{tabular}{|c|c|}\n \nQuarter & Excursion Rate (\\%) \\\n \nQ1 2012 & 0.5 \\\n \nQ2 2012 & 0 \\\n \nQ3 2012 & 0 \\\n \nQ4 2012 & 0 \\\n \nYTD 2012 & 0.25 \\\n \n\\end{tabular}\n</chart>",
+  "evidence_page_no": 6,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "cdb88750-e894-4f4c-b131-a5bb00f57aef",
+  "doc_name": "administration/DUDE_fdac8d1e9ef56519371df7e6532df27d",
+  "domain": "administration",
+  "question": "What was the total budget allocation for all categories in the Revised Estimate for 2015-2016?",
+  "answer": "6959.44",
+  "evidence_source": "chart",
+  "evidence_context": "Grand Total & 7388.19 & 6959.44 & 7509.14",
+  "evidence_page_no": 17,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "a5df973a-39a6-4458-ab7c-c31999332305",
+  "doc_name": "administration/DUDE_182228e839cfb822d19f389d502187be",
+  "domain": "administration",
+  "question": "If a student at the University of Cincinnati saves \\$459 per credit hour through the College Credit Plus program and takes an average of 5.6 credits, what is the total savings?",
+  "answer": "$2,570",
+  "evidence_source": "formula",
+  "evidence_context": "College Credit Plus (average of 5.6 credits per student) & \\$459 per credit hour savings $\times 5.6$-------\\$2,570",
+  "evidence_page_no": 1,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "a782b7d8-000a-4645-b6c1-49c62a184780",
+  "doc_name": "administration/DUDE_492c67738d0444d67cb75e13ee1a5716",
+  "domain": "administration",
+  "question": "If a mentor teacher in the Peters Township Federation of Teachers worked from 2010-2011 to 2019-2020, what is the total stipend they would receive over these years?",
+  "answer": "$9,975",
+  "evidence_source": "formula",
+  "evidence_context": "$2010-2011$ & $\\$ 950$\n$2011-2012$ & $\\$ 950$\n$2012-2013$ & $\\$ 975$\n$2013-2014$ & $\\$ 975$\n$2014-2015$ & $\\$ 1000$\n$2015-2016$ & $\\$ 1,025$\n$2016-2017$ & $\\$ 1,025$\n$2017-2018$ & $\\$ 1,025$\n$2018-2019$ & $\\$ 1,050$\n$2019-2020$ & $\\$ 1,050$",
+  "evidence_page_no": 8,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "a5f81471-1ea8-4fb2-b8b7-b4102fb9fd80",
+  "doc_name": "administration/DUDE_2d071d2a3ef2e812c45e5c3fff0b502a",
+  "domain": "administration",
+  "question": "What is the copayment amount for an inpatient admission under the Reconstructive or Restorative Surgery benefit with Health New England?",
+  "answer": "$275/admission",
+  "evidence_source": "formula",
+  "evidence_context": "Inpatient Services & Yes & \\$275/admission $\\dagger$ ¢ &",
+  "evidence_page_no": 22,
+  "answer_form": "String"
+ },
+ {
+  "id": "ec854a9d-016e-443c-b8fd-bd4d12695a08",
+  "doc_name": "administration/DUDE_2d071d2a3ef2e812c45e5c3fff0b502a",
+  "domain": "administration",
+  "question": "If a Health New England member undergoes inpatient care and is readmitted to the hospital within 30 days of discharge, how many inpatient admission copays will they be charged if both admissions occur in the same Policy Year?",
+  "answer": "1",
+  "evidence_source": "formula",
+  "evidence_context": "If you have paid an inpatient Copay for an admission and are then readmitted to a hospital within 30 days of discharge from the previous admission, the Copay for the readmission can be waived if both admissions occur during the same Policy Year.",
+  "evidence_page_no": 21,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "b7d0d025-fb23-46f6-8e13-b157069e225c",
+  "doc_name": "administration/DUDE_60c907ab29fe748b1b5cd30aff56c628",
+  "domain": "administration",
+  "question": "How did the crude birth rate in Hong Kong change from 2010 to 2014, and what is the relationship to the total fertility rate in that period?",
+  "answer": "Crude birth rate decreased from 12.6 to 8.6; total fertility rate increased from 1127 to 1235.",
+  "evidence_source": "multi",
+  "evidence_context": "Crude birth rate (per 1000 population) & 12.6 & 8.6\nThe birth rate remained low (12.6 live births per 1000 population in 2010 to $8.6^{#}$ in 2014).",
+  "evidence_page_no": [
+   0,
+   1
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "99b8461a-283f-4aba-a2c7-3f6039510fa4",
+  "doc_name": "administration/DUDE_f86d073b0d735ac873a65d906ba82758",
+  "domain": "administration",
+  "question": "What is the total number of shares held by the top ten shareholders as of 31st March 2007?",
+  "answer": "2,60,00,60,434",
+  "evidence_source": "table",
+  "evidence_context": "1. | Tobacco Manufacturers (India) Limited | 99,27,82,440 | 26.39\n2. | Life Insurance Corporation of India* | 47,79,57,681 | 12.70\n3. | Unit Trust of India* | 44,86,47,169 | 11.93\n4. | Myddleton Investment Co. Limited | 16,21,03,980 | 4.31\n5. | The New India Assurance Company Limited | 9,37,56,835 | 2.49\n6. | General Insurance Corporation of India | 7,50,25,522 | 1.99\n7. | The Oriental Insurance Company Limited | 7,43,10,780 | 1.98\n8. | National Insurance Company Limited | 6,89,61,110 | 1.83\n9. | Citibank N.A. New York, NY ADR Department** | 5,56,13,501 | 1.48\n10. | Rothmans International Enterprises Limited | 5,16,51,630 | 1.37",
+  "evidence_page_no": 8,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "ec7d29d7-36ae-446b-b0bb-a0c0b7a74215",
+  "doc_name": "administration/DUDE_0657b292eb654213a00b57ac137f8666",
+  "domain": "administration",
+  "question": "Which shipping point in Oregon has the lowest ton-mile earnings in mils when the weight is 30,000 pounds?",
+  "answer": "Klamath Falls",
+  "evidence_source": "table",
+  "evidence_context": "Bond & 3,966 & 233 & 559.20 & 18.24 & 699.00 & 22.80 & 15.20\nKlamath Falls & 3,210 & 233 & 559.20 & 17.42 & 699.00 & 21.76 & 14.52\nPortland & 3,013 & 233 & 559.20 & 18.56 & 699.00 & 23.20 & 15.47",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "8d03dfbd-7ec1-455c-979e-502ad2131d77",
+  "doc_name": "administration/DUDE_1cfbe42dec72fffe1ef2df4f9d5bf077",
+  "domain": "administration",
+  "question": "Which municipalities in Iloilo and Antique were included in the Climate-Resiliency Field Schools (CrFS) initiative supported by the CCC?",
+  "answer": "Batad in Iloilo and Sibalom in Antique.",
+  "evidence_source": "table",
+  "evidence_context": "Iloilo & Batad \\ Antique & Sibalom",
+  "evidence_page_no": 8,
+  "answer_form": "List"
+ },
+ {
+  "id": "83a25e44-4419-4611-bd33-e4e757c7d553",
+  "doc_name": "administration/DUDE_492c67738d0444d67cb75e13ee1a5716",
+  "domain": "administration",
+  "question": "For the 2016-2017 Salary Schedule of Peters Township Federation of Teachers, what is the salary difference between Step 1 and Step 17 for the classification CL B+15?",
+  "answer": "55,779",
+  "evidence_source": "table",
+  "evidence_context": "1 & \\$48,300 & \\$49,000 & \\$50,750 & \\$51,200 & \\$51,750 & \\$52,100 \\\n17 & \\$104,074 & \\$104,779 & \\$106,483 & \\$107,181 & \\$107,878 & \\$108,664 \\",
+  "evidence_page_no": 12,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "81ccd268-0c26-4473-a418-6238078c3017",
+  "doc_name": "administration/DUDE_32ce4220381a83d67c1876c51c3107b1",
+  "domain": "administration",
+  "question": "In April 1957, what was the total number of hogs received at the public market in Chicago, Illinois?",
+  "answer": "199,545",
+  "evidence_source": "table",
+  "evidence_context": "Chicago, Ill........ & 156,494 & 190,532 & 199,545 & 249,526 & 165,074 & 212,996 & - & $\\cdots$",
+  "evidence_page_no": 6,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "99c8a4cf-ae65-4aca-9202-36189b179106",
+  "doc_name": "administration/DUDE_f86d073b0d735ac873a65d906ba82758",
+  "domain": "administration",
+  "question": "What is the total dividend declared for the financial year 1999-00 for ITC Limited, and on what date is the unclaimed dividend due for transfer to the IEPF?",
+  "answer": "1,84,06,11,780.00,15th September, 2007",
+  "evidence_source": "table",
+  "evidence_context": "1999-00 & 70th & 28th July, 2000 & 1,84,06,11,780.00 & 1,26,32,087.00 & 0.69 & 15th September, 2007*",
+  "evidence_page_no": 12,
+  "answer_form": "List"
+ },
+ {
+  "id": "80678ee3-88e0-4d93-9c5a-7bc04c831ff4",
+  "doc_name": "administration/DUDE_0972a4be11bc507228a3bc4a9f5665c9",
+  "domain": "administration",
+  "question": "What is the permit issuance date for the permit number 13216B issued to Anthony Gaglio?",
+  "answer": "September 25, 2013",
+  "evidence_source": "table",
+  "evidence_context": "13216B & Anthony Gaglio & 78 FR 50083; August 16, 2013 & September 25, 2013.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "8d2ad974-4a86-4655-8a9d-499ca2698c2d",
+  "doc_name": "administration/DUDE_93fc82a8092c55a4e1ca5dac63e1966a",
+  "domain": "administration",
+  "question": "What is the percentage increase in the house price cap for Wellington and Queenstown under the proposed changes?",
+  "answer": "5.88",
+  "evidence_source": "table",
+  "evidence_context": "Wellington \\& Queenstown \\$425,000\n\\multirow{4}{*}{\\$450,000}",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "94ba747a-0912-486c-b253-8701045df2ca",
+  "doc_name": "administration/DUDE_e6d91c551d367127c11fffd7f077c210",
+  "domain": "administration",
+  "question": "What is the total number of appeals processed by the Office of Inspector General (OIG) that were either affirmed in part or reversed in part?",
+  "answer": "7",
+  "evidence_source": "table",
+  "evidence_context": "Affirmed in part / Reversed in part & 2 & 3 & 7 & 12",
+  "evidence_page_no": 3,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "b6ef8763-1f3f-44d1-b91d-4c7d89d22606",
+  "doc_name": "administration/DUDE_32ce4220381a83d67c1876c51c3107b1",
+  "domain": "administration",
+  "question": "Which market had the lowest number of horses and mules in the year when Denver, Colorado had 71,272 salable receipts?",
+  "answer": "Billings, Mont",
+  "evidence_source": "table",
+  "evidence_context": "Denver, Colo & 76,049 & 71,272 & 121,038 & 137,012 & 70,503 & 96,062 & 25,892 & 10,831\nBillings, Mont & 1 & --",
+  "evidence_page_no": [
+   7,
+   9
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "b707a017-ddcf-445e-9a7a-3da4b7077a32",
+  "doc_name": "administration/DUDE_a316f9cb668a61d1ed54668e176f6254",
+  "domain": "administration",
+  "question": "According to the Chairman of the Committee on Agriculture, Nutrition, and Forestry, which two products were implicated in recent outbreaks of foodborne illnesses in the United States?",
+  "answer": "Spinach and peanut products",
+  "evidence_source": "text",
+  "evidence_context": "TOM HARKIN, Iowa, Chairman\nEverything from spinach and lettuce and peppers to beef products and now peanut products has been implicated.",
+  "evidence_page_no": [
+   1,
+   4
+  ],
+  "answer_form": "List"
+ },
+ {
+  "id": "b70a5331-1840-4e51-ba39-35e7dab3bd89",
+  "doc_name": "administration/DUDE_a316f9cb668a61d1ed54668e176f6254",
+  "domain": "administration",
+  "question": "Did the FDA take any action after the department of agriculture of the state that Senator Saxby Chambliss represents in the Committee on Agriculture, Nutrition, and Forestry problems at the Blakely plant in 2007 and 2008?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "SAXBY CHAMBLISS, Georgia\nThe State of Georgia investigating or inspecting under our authority found infractions where they discussed these with the firm and the firm took corrective actions. So when the report goes back to the FDA from the State of Georgia, we make a determination of whether or not those violations were corrected, and if they were, then we would schedule them for a regular reinspection.",
+  "evidence_page_no": [
+   1,
+   12
+  ],
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "01139f6f-ec0a-4b3d-8bf5-e9fa5b54dfb1",
+  "doc_name": "administration/DUDE_2b4e174de43ed5cb6ccf233d3cf2fd05",
+  "domain": "administration",
+  "question": "On what date did both the Board of Directors and W. K. McInvale finalize and validate the transaction involving the sale of THE IMPERIAL FLORIDA OIL COMPANY's assets?",
+  "answer": "March 14, 1980",
+  "evidence_source": "text",
+  "evidence_context": "the foregoing resolutions were adopted by unanimous consent by a quorum of the Board of Directors and the sole shareholder on March 14, 1980, and have not been repealed or modified but are now in full force and effect\nWitness my hand and Notarial Seal subscribed and affixed in said County and State, on March $\\qquad$ 1980.",
+  "evidence_page_no": [
+   2,
+   3
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "b62a5539-d8db-41e0-a127-b6a7f087d96b",
+  "doc_name": "administration/DUDE_6a20828592382b248eeaa7a9b20ce8ec",
+  "domain": "administration",
+  "question": "What is the total area of Lot #65 located at Shubenacadie in the county of the province where the mortgage document signed on March 28, 2001, was acknowledged?",
+  "answer": "11,200 square feet",
+  "evidence_source": "text",
+  "evidence_context": "PROVINCE OF Nova Scotia COUNTY/REGIONAL MUNICIPALITY OF Halifax\nSaid lot of land containing eleven thousand two hundred (11,200) square feet and being a portion of lands conveyed from the Nova Scotia Farm Loan Board to Jacob Folkertsm at ux by deed dated the 1st day of October, A. D. 1971 and recorded at the Registry of Deeds, Windsor, in Book 292, Page 32.",
+  "evidence_page_no": [
+   2,
+   8
+  ],
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "9a27d858-88c1-42ad-afbf-c19ee8f6cf32",
+  "doc_name": "administration/DUDE_1bba72124aa766ae2a052ef7e3f33997",
+  "domain": "administration",
+  "question": "What are the three options Curtis Waltman has for receiving records from the Philadelphia Police Department, and which option did he select?",
+  "answer": "Copies,Inspect the records,Certified copies of records,Copies",
+  "evidence_source": "text",
+  "evidence_context": "DO YOU WANT COPIES? Y YES ☐ NO\nDO YOU WANT TO INSPECT THE RECORDS? ☐ YES ☐ NO\nDO YOU WANT CERTIFIED COPIES OF RECORDS? ☐ YES ☐ NO",
+  "evidence_page_no": 0,
+  "answer_form": "List"
+ },
+ {
+  "id": "91ad92a0-a820-43e2-9813-db5e2cc293a5",
+  "doc_name": "administration/DUDE_81eb94417b16e69c93c22f9cc70fe3b9",
+  "domain": "administration",
+  "question": "What percentage of the total land area of the United States is held by various Federal departments, agencies, or commissions?",
+  "answer": "34 percent",
+  "evidence_source": "text",
+  "evidence_context": "Various Federal departments, agencies or commissions hold title to about 771 million acres or about 34 percent of the gross area of the United States.",
+  "evidence_page_no": 4,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "b6d6ebc7-e60c-42ab-8751-1dab17a9fb49",
+  "doc_name": "administration/DUDE_d02c71efb2744b583514b4cf65fb9c82",
+  "domain": "administration",
+  "question": "What is the Lessee's responsibility regarding environmental protection if damage occurs from their activities in the situation where the Lessee has a certain action when the Grantor updates the existing Master Master Plan affecting the premises during the lease term?",
+  "answer": "The Lessee shall be liable to restore the damaged resources.",
+  "evidence_source": "text",
+  "evidence_context": "During the term of the lease, the Grantor will notify the Lessee of any updates to the existing project Master Plan affecting the premises and the Lessee may provide comments.\nThe Lessee, including the Lessee's subtenants/successors or assigns, employees, agents, contractors and invitees of any of them, will use all reasonable means available to protect the environmental and natural resources and where damage nonetheless occurs from activities of the Lessee, including the Lessee's subtenant/successors or assigns, employees, agents, contractors and invitees of any of them, the Lessee shall be liable to restore the damaged resources.",
+  "evidence_page_no": [
+   2,
+   10
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "b79c2dce-62c8-49dd-b427-0a1a6432a56f",
+  "doc_name": "administration/DUDE_2b2b79bdd3b40f8cdb638363579f2b68",
+  "domain": "administration",
+  "question": "What is the relationship between Lender and Borrower according to the loan documents, and does this affect Lender's liability for borrower actions?",
+  "answer": "Creditor and debtor; No.",
+  "evidence_source": "text",
+  "evidence_context": "Borrower absolutely and unconditionally assigns and transfers to Lender all of Borrower's right, title and interest in, to and under the Leases, including Borrower's right, power and authority to modify the terms of any such Lease, or extend or terminate any such Lease.\nThe relationship between Lender and Borrower will be solely that of creditor and debtor, respectively, and nothing contained in this Instrument will create any other relationship between Lender and Borrower.",
+  "evidence_page_no": [
+   12,
+   18
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "916079ab-f988-4152-b148-cc2b38a606dd",
+  "doc_name": "administration/DUDE_51eff2469ca1333116cbe7a45696e13f",
+  "domain": "administration",
+  "question": "What are the roles of Steven C. Rutledge at Farmers Mutual Hail Insurance Company of Iowa?",
+  "answer": "President, CEO, and Chairman of the Board",
+  "evidence_source": "text",
+  "evidence_context": "Rutledge, Steven C., President, CEO, and Chairman of the Board, Farmers Mutual Hail Insurance Company of Iowa, West Des Moines, IA; on behalf of Crop Insurance and Reinsurance Bureau, Iowa",
+  "evidence_page_no": 2,
+  "answer_form": "List"
+ },
+ {
+  "id": "a3daaea2-60df-4e04-a0d1-d4084da9b98e",
+  "doc_name": "administration/DUDE_c820376a9e6a7f81477a85e39be05322",
+  "domain": "administration",
+  "question": "How many parking spaces are planned for the cellar level in the proposed senior housing development at 1024 Fulton Street, Brooklyn?",
+  "answer": "8",
+  "evidence_source": "text",
+  "evidence_context": "Current plans include eight parking spaces to be provided at the cellar level.",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "ec879ee1-aa74-4531-9871-4d1622aa00d8",
+  "doc_name": "administration/DUDE_6a6374f8b53363c758c48a1be04e2643",
+  "domain": "administration",
+  "question": "What was the total amount of FHA claim payments received by Wells Fargo for judicially foreclosed-upon properties during the review period?",
+  "answer": "$1.7 billion",
+  "evidence_source": "text",
+  "evidence_context": "Wells Fargo used a flawed process to submit FHA conveyance claims for judicially foreclosed-upon properties during the review period and received FHA claim payments of more than $1.7 billion.",
+  "evidence_page_no": 5,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "8d039066-5f65-43f0-8567-1eb9d9ecbc63",
+  "doc_name": "administration/DUDE_1cfbe42dec72fffe1ef2df4f9d5bf077",
+  "domain": "administration",
+  "question": "How many local government units (LGUs) participated in the training workshops conducted by the CCC, and how many entity-level GHG inventories were produced?",
+  "answer": "39 LGUs participated, and 27 entity-level GHGIs were produced.",
+  "evidence_source": "text",
+  "evidence_context": "Training workshops for 39 participating LGUs produced 27 entity-level GHGIs and four community-level GHGIs.",
+  "evidence_page_no": 8,
+  "answer_form": "List"
+ },
+ {
+  "id": "b8808190-7def-4b35-848d-86d218ac92b7",
+  "doc_name": "administration/DUDE_1f31d620634896d8c87d7665e8ca1e13",
+  "domain": "administration",
+  "question": "Under what circumstances might the Buyer be subject to charges as per their agreement with TransCanada, related to the Net Consumption Minimum?",
+  "answer": "If the loss of a sold facility causes energy consumption to drop below the Net Consumption Minimum.",
+  "evidence_source": "text",
+  "evidence_context": "If the interests and obligations are not assigned to the New Owner, and loss of the Sold Facility causes the aggregate Energy of Buyer to fall below the Net Consumption Minimum as set out in any Confirmation, then Buyer may be subject to charges.\nThe Supply Term applicable for each account specified in Section 4 of this Confirmation: shall begin coincident with the first meter read date after January 1, 2016.",
+  "evidence_page_no": [
+   5,
+   7
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "952b9f00-293b-4efc-b557-7cfc50a74e99",
+  "doc_name": "administration/DUDE_aee605ea2f6dec0a0086ebf1bebd081d",
+  "domain": "administration",
+  "question": "What specific medical examinations are required for new personnel in radiation work to determine their normal condition at the time of employment?",
+  "answer": "Complete blood count, determination of erythrocyte and leukocyte levels, and a differential white cell count.",
+  "evidence_source": "text",
+  "evidence_context": "The preplacement examination should include a complete blood count, with determination of erythrocyte and leukocyte levels and a differential white cell count. It should be recognized that the examination is directed toward determining the 'normal' condition of the worker at the time of employment, and toward noting any abnormalities that might later be confused with radiation damage.",
+  "evidence_page_no": 16,
+  "answer_form": "List"
+ },
+ {
+  "id": "a9d017bd-9ca0-4f7e-872a-c70e6b2db508",
+  "doc_name": "law/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+  "domain": "law",
+  "question": "What is the HEX code for the color Glacier?",
+  "answer": "00ABBE",
+  "evidence_source": "chart",
+  "evidence_context": "\n\nName & Pantone \\\\\n\nMorado & 2104 \\\\\nGlacier & 3125 \\\\\n\n\\multicolumn{2}{|c|}{CMYK} \\\\\n\nC:92 M:94 Y:0 K:0 & C:100 M:0 Y:29 K:0 \\\\\n\n\\multicolumn{2}{|c|}{RGB} \\\\\n\nR:72 G:54 B:152 & R:0 G:171 B:190 \\\\\n\n\\multicolumn{2}{|c|}{HEX} \\\\\n\n483698 & 00ABBE \\\\\n\n\\end{tabular}\n</chart>",
+  "evidence_page_no": 37,
+  "answer_form": "String"
+ },
+ {
+  "id": "1775336d-71ea-4d05-89a3-e80e966e1277",
+  "doc_name": "law/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+  "domain": "law",
+  "question": "What percentage of the remaining revenue does Party B receive after deductions for bad debt provisions and fee collection expenses?",
+  "answer": "40%",
+  "evidence_source": "formula",
+  "evidence_context": "After the bad debt provisions and the part allocated to the fee collection agent are deducted from the total revenue, Party B will obtain $40 \\%$ of the remaining revenue (total revenue $*(1-\\mathrm{bad}$ debt rate $) *(1-$ sharing percentage for fee collection channel $) *$ $40 \\%)$",
+  "evidence_page_no": 13,
+  "answer_form": "String"
+ },
+ {
+  "id": "b4930cee-4bf1-40c2-a5f4-5205df948481",
+  "doc_name": "law/DUDE_8c8f5a5a1488c3aa27dafb5d5a7b1f56",
+  "domain": "law",
+  "question": "Which parties did Alexander Kolodin and Christopher Viskovic represent in the Supreme Court of Arizona case involving Karen Fann and Cyber Ninjas, Inc.?",
+  "answer": "Alexander Kolodin and Christopher Viskovic represented Cyber Ninjas, Inc.",
+  "evidence_source": "multi",
+  "evidence_context": "Also appearing were Alexander Kolodin and Christopher Viskovic on behalf of Defendant CyberNinjas Inc.\nAlexander Kolodin\nChristopher A. Viskovic",
+  "evidence_page_no": [
+   0,
+   2
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "a50ef594-e548-42f5-ad82-692d7eadcabd",
+  "doc_name": "law/DUDE_2b2129b334e2acd2a4dce3238419819f",
+  "domain": "law",
+  "question": "What is the toll-free number for contacting the Child Support Enforcement office in Texas?",
+  "answer": "1-800-252-8014",
+  "evidence_source": "table",
+  "evidence_context": "Texas & 1-800-252-8014 & (512) 463-2181",
+  "evidence_page_no": 5,
+  "answer_form": "String"
+ },
+ {
+  "id": "859872db-3817-4e4d-90cf-ceced08b908f",
+  "doc_name": "law/DUDE_9bd004110e42eab4c5dfbef2a93b9f2a",
+  "domain": "law",
+  "question": "What is the deadline for Jacob Queern to file the financial affidavit as per the ORDER issued on 09/04/2020?",
+  "answer": "14 days from the date of the order",
+  "evidence_source": "table",
+  "evidence_context": "The Plaintiff must complete the financial affidavit and file it with the court within 14 days from the date of this order.",
+  "evidence_page_no": 1,
+  "answer_form": "String"
+ },
+ {
+  "id": "14dfffd5-9d9f-4090-baf9-439753a34be0",
+  "doc_name": "law/BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1)",
+  "domain": "law",
+  "question": "How many months after the Effective Date is the Target Date for achieving Milestone 3: CB1 Strain Optimization?",
+  "answer": "42 months",
+  "evidence_source": "table",
+  "evidence_context": "Milestone 3: CB1 Strain Optimization & 42 months after Effective Date & US $500,000.00",
+  "evidence_page_no": 2,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "3195d8f1-8f71-40d5-9d30-c8f40ca1de22",
+  "doc_name": "law/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+  "domain": "law",
+  "question": "Who is the President and CEO of Roanoke Gas Company as of the signing date of the agreement?",
+  "answer": "John S. D'Orazio",
+  "evidence_source": "text",
+  "evidence_context": "By /s/ John S. D'Orazio\nJohn S. D'Orazio, President and CEO",
+  "evidence_page_no": 2,
+  "answer_form": "String"
+ },
+ {
+  "id": "a203b291-6793-46a9-a7ab-4d37799d0336",
+  "doc_name": "law/DUDE_8c8f5a5a1488c3aa27dafb5d5a7b1f56",
+  "domain": "law",
+  "question": "What was the outcome of the request for an emergency stay in the case involving the Arizona Democratic Party and Katie Hobbs?",
+  "answer": "The request for an emergency stay was denied.",
+  "evidence_source": "text",
+  "evidence_context": "IT IS ORDERED the request for an emergency stay is denied.",
+  "evidence_page_no": 1,
+  "answer_form": "String"
+ },
+ {
+  "id": "25cc2478-276d-4e19-b924-e06aaef5baef",
+  "doc_name": "law/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+  "domain": "law",
+  "question": "What is the weighted average gravity value for Shipper C in the Grand Isle Gathering System Common Stream HLS Crude?",
+  "answer": "4.953",
+  "evidence_source": "text",
+  "evidence_context": "Weighted average GRAVITY value: $1486.00 / 300=4.953$",
+  "evidence_page_no": 24,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "34878791-2114-4ebc-8c84-2bc2ab636bbf",
+  "doc_name": "law/ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement",
+  "domain": "law",
+  "question": "What is the minimum coverage amount required for third-party liability insurance that Party B must purchase for transportation vehicles according to the agreement?",
+  "answer": "RMB1 million",
+  "evidence_source": "text",
+  "evidence_context": "The coverage of third-party liability insurance shall not be lower than RMB1 million.",
+  "evidence_page_no": 2,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "b739277e-6821-4ec8-b297-d39cb9285d6e",
+  "doc_name": "law/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+  "domain": "law",
+  "question": "How often will Sponsor measure Total Revenue and compare it to the Revenue Floor under the agreement where Excite may terminate if Sponsor fails to correct the causes of errors, failures, or outages within the fifteen (15) day notice period?",
+  "answer": "Every three months",
+  "evidence_source": "text",
+  "evidence_context": "expiration of the fifteen (15) day notice period that the cause(s) of the errors, failures or outages have been corrected; or\nTotal Revenue will be measured at the end of every three months after the Commencement Date. This three-month Total Revenue amount will be compared to an amount equal to two (2) times the corresponding three-month share of the applicable sponsorship fee described in Sections 6(c) and 6(d) (each pro rata share a 'Revenue Floor').",
+  "evidence_page_no": [
+   6,
+   4
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "16ea9d5d-3987-49a0-98d0-b8c8304ec17f",
+  "doc_name": "law/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+  "domain": "law",
+  "question": "What is the minimum width of the logo in digital formats?",
+  "answer": "100 pixels",
+  "evidence_source": "text",
+  "evidence_context": "In digital formats, the minimum width is 100 pixels at 72 dpi.",
+  "evidence_page_no": 37,
+  "answer_form": "String"
+ },
+ {
+  "id": "8a7cc885-f52a-4bff-883b-36b1aa6c91ff",
+  "doc_name": "law/DUDE_23e1a6a3ab002ce5e17718e5c2309110",
+  "domain": "law",
+  "question": "What jurisdiction does the contractor consent to in the professional services agreement?",
+  "answer": "The State Civil Courts of the Parish of Orleans",
+  "evidence_source": "text",
+  "evidence_context": "The undersigned Contractor does further hereby consent and yield to the jurisdiction of the State Civil Courts of the Parish of Orleans and does hereby formally waive any pleas of jurisdiction on account of the residence elsewhere of the undersigned Contractor.",
+  "evidence_page_no": 13,
+  "answer_form": "String"
+ },
+ {
+  "id": "2675917f-cf0f-479d-8d08-2ac6b5d4c3f4",
+  "doc_name": "law/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+  "domain": "law",
+  "question": "Is a deduction made for evaporation, interface losses, and normal losses during transportation at receipt locations where custody transfer measurement is by Lease Automatic Custody Transfer unit?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "For receipt locations where custody transfer measurement is by Lease Automatic Custody Transfer (\"LACT\") unit or by allocation process, a deduction of twenty-five hundredths of one percent $(0.25 \\%)$ will be made to cover evaporation, interface losses and normal losses during transportation.",
+  "evidence_page_no": 11,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "b83746bf-d040-40e0-85e5-402199b0264d",
+  "doc_name": "law/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+  "domain": "law",
+  "question": "What actions can Party A take if Party B breaches terms related to the use of trademarks or logos, and how can any losses be compensated?",
+  "answer": "Party A can freeze Party B's settlement account and deduct from payments, and Party B must compensate for any losses.",
+  "evidence_source": "text",
+  "evidence_context": "Upon a notice to Party B, Party A shall have the right to freeze Party B's settlement account, and Party B will take responsibilities toward such third person and indemnify Party A or any of its affiliated companies or entities for all costs and expenses thus incurred.\nParty A shall have the right to deduct the relevant amount directly from any settlement payment or performance bond.",
+  "evidence_page_no": [
+   16,
+   20
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "358a4939-58db-460f-a9f1-23022160af29",
+  "doc_name": "law/SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+  "domain": "law",
+  "question": "Can a policyholder proceed directly against AIG to enforce the Company's rights if the Company defaults in any claim or payment owed to the policyholder?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "such policyholder may proceed directly against AIG to enforce the Company's rights under paragraphs 1,4 and 5 of this Agreement;",
+  "evidence_page_no": 2,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "3934e03c-38df-407f-b14a-51398e924aa1",
+  "doc_name": "law/VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",
+  "domain": "law",
+  "question": "Does Sutro have the authority to enter into the Supply Agreement and fulfill its obligations?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "Sutro has all requisite power and authority to enter into this Supply Agreement and has the requisite skill, knowledge, staffing, financial resources, capacity and ability to carry out its obligations hereunder.",
+  "evidence_page_no": 20,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "8e57207d-cbb7-4335-8a97-ec6b40913c23",
+  "doc_name": "law/DUDE_1a1e3c10c247e83b96f00fe8b926b844",
+  "domain": "law",
+  "question": "What legal defense does Philippe Jones use to argue for the dismissal of Elizabeth Alexis's complaint?",
+  "answer": "Unclean hands and estoppel",
+  "evidence_source": "text",
+  "evidence_context": "Plaintiff is barred from their current action because of unclean hands and estoppel.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "27649a62-b02d-452c-9b05-0db28ee4fd02",
+  "doc_name": "law/AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT",
+  "domain": "law",
+  "question": "Is it required to execute a general release in a form prescribed by AIRSOPURE as a condition of renewal of the Franchise?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "You shall execute a general release in a form prescribed by AIRSOPURE releasing AIRSOPURE and its affiliates, directors, officers, employees and agents from all known and unknown claims and liabilities to the extent permitted by state and federal law.",
+  "evidence_page_no": 1,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "2f595bc0-dad1-4c2b-9656-1c9429efcdfc",
+  "doc_name": "law/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+  "domain": "law",
+  "question": "What is the maximum number of Impressions per Channel page that will count towards delivery of guaranteed Impressions according to the agreement between Excite and Sponsor?",
+  "answer": "Three (3) Impressions",
+  "evidence_source": "text",
+  "evidence_context": "More than one Impression may appear on a page, except, however, not more than three (3) Impressions per Channel page will count towards delivery of guaranteed Impressions and, of these 3 Impressions, at least two (2) will link to pages in the Sponsor Site offering Music Products;",
+  "evidence_page_no": 1,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "2728806c-d70b-4671-a0b6-d54703fed939",
+  "doc_name": "law/AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT",
+  "domain": "law",
+  "question": "How long must the franchisee maintain and preserve books, records, and accounts according to the Franchise Agreement with AIRSOPURE?",
+  "answer": "At least five years from the date of their preparation",
+  "evidence_source": "text",
+  "evidence_context": "During the term of this Agreement, You shall maintain and preserve, for at least five years from the date of their preparation, full, complete, and accurate, books, records and accounts in the form and manner prescribed by AIRSOPURE from time to time in the Operations Manual or otherwise in writing.",
+  "evidence_page_no": 5,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "9e4f55e5-6cf2-4ece-b911-f9d7af1b0f0f",
+  "doc_name": "law/DUDE_9739045cbfd4c77922f844295ab3a302",
+  "domain": "law",
+  "question": "What is the size of the former King Fuels site located along King Road in Troy, New York?",
+  "answer": "16 acres",
+  "evidence_source": "text",
+  "evidence_context": "The site is approximately 16 acres in size and is currently owned by the TLDC.",
+  "evidence_page_no": 2,
+  "answer_form": "String"
+ },
+ {
+  "id": "25e4979d-6f6d-4f79-affe-2554e5aef699",
+  "doc_name": "law/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+  "domain": "law",
+  "question": "Is a shipper allowed to request volume or quality adjustments for periods beyond the most previous twenty-four months?",
+  "answer": "No",
+  "evidence_source": "text",
+  "evidence_context": "Any shipper request for volume or quality adjustments prior to the most previous twenty-four (24) Month time frame will not be considered.",
+  "evidence_page_no": 10,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "b826b59c-0d9e-47b6-aa5e-8c025358a38f",
+  "doc_name": "law/DUDE_f4ae53cfb28429bf8508dc90d812c458",
+  "domain": "law",
+  "question": "How are intangible properties like established service areas valued differently compared to permits for the Village?",
+  "answer": "Service Areas: $580,000, Permits: Not valued.",
+  "evidence_source": "text",
+  "evidence_context": "intangible property-- which includes but is not limited to: ... i. Certificated or established service areas ... j. Permits\nThe established service area... The approximate value estimate may be $580,000. j. Permits---The IDNR water allocation and the IEPA water and wastewater permits, as well as the licenses for the system operations and",
+  "evidence_page_no": [
+   0,
+   4
+  ],
+  "answer_form": "String"
+ },
+ {
+  "id": "36e11fc9-5642-40e6-8fc2-df16dad107d7",
+  "doc_name": "law/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+  "domain": "law",
+  "question": "What is the effective date of the Business Affiliate Agreement between Dr. George D. Green and UNION DENTAL CORP.?",
+  "answer": "October 15, 2004",
+  "evidence_source": "text",
+  "evidence_context": "This Business Affiliate Agreement (\"Agreement\") dated January 28, 2005, effective as of October 15, 2004, (\"Effective Date\") is entered into by and between Dr. George D. Green (the \"Business Affiliate\") and UNION DENTAL CORP., a Florida corporation (\"UDC\")",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "2b65e81a-75a0-4dcb-9366-3b23031d604b",
+  "doc_name": "law/ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+  "domain": "law",
+  "question": "What is the governing law for the agreement between the Seller and Buyer?",
+  "answer": "The laws of the State of Illinois and the United States of America",
+  "evidence_source": "text",
+  "evidence_context": "This Agreement and all claims or causes of action arising out of or related to this Agreement shall be governed in all respects, including as to validity, interpretation and effect, by the laws of the State of Illinois and the United States of America, without giving effect to its principles or rules of conflict of laws.",
+  "evidence_page_no": 12,
+  "answer_form": "String"
+ },
+ {
+  "id": "15f0a2ae-6488-466f-820d-bcda5161a86b",
+  "doc_name": "law/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+  "domain": "law",
+  "question": "What is the duration of the TV promotion spot provided by CNET to Cyberian Outpost, Inc. on its syndicated weekly TV program, TV.COM?",
+  "answer": "15 seconds",
+  "evidence_source": "text",
+  "evidence_context": "CNET will provide the Company one 15 second 'spot' for Promotions on its syndicated weekly TV program, TV.COM.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "343c02bb-56ff-4ca6-8929-c17291ac5d85",
+  "doc_name": "law/TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement",
+  "domain": "law",
+  "question": "Does the agreement specify that theglobe must provide a media and promotional plan to Boxlot before the launch of the service?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "theglobe Pre-Launch Deliverables: In addition to developing the Page Templates, theglobe shall provide to Boxlot a media and promotional plan and a plan for doing the production/design services related to the Service's integration into theglobe Site.",
+  "evidence_page_no": 5,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "8e6265bb-a483-412c-aea0-db2aff76c16d",
+  "doc_name": "law/DUDE_1a1e3c10c247e83b96f00fe8b926b844",
+  "domain": "law",
+  "question": "Under the Florida Residential Landlord and Tenant Act, what obligation did the Plaintiff violate in its performance of the rental agreement with the Defendant?",
+  "answer": "The obligation of good faith",
+  "evidence_source": "text",
+  "evidence_context": "Pursuant to Fla. Stat. $\\S 83.44$, a landlord has an obligation of good faith in its performance of the rental agreement between landlord and tenant.",
+  "evidence_page_no": 3,
+  "answer_form": "String"
+ },
+ {
+  "id": "9aa909f1-5adf-4d04-b0d2-27180dd35d11",
+  "doc_name": "law/DUDE_dd814385b004d770a820cf236db667ff",
+  "domain": "law",
+  "question": "What is the address of the Department of Human Rights in Chicago, Illinois?",
+  "answer": "100 West Randolph Street, Suite 10-100, Chicago, IL 60601",
+  "evidence_source": "text",
+  "evidence_context": "100 West Randolph Street, Suite 10-100, Chicago, IL 60601, (312) 814-6200 (Voice), (866) 740-3953 (TY), (800) 662-3942 (HousingLine) 222 South College Street, Room 101, Springfield, IL 62704, (217) 785-5100",
+  "evidence_page_no": 10,
+  "answer_form": "String"
+ },
+ {
+  "id": "1c9c6f09-33c7-4c2c-a9bc-0aad0c703c63",
+  "doc_name": "law/KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+  "domain": "law",
+  "question": "Does Dexcel need any governmental or regulatory approval to execute and deliver the Agreement and perform its obligations?",
+  "answer": "No",
+  "evidence_source": "text",
+  "evidence_context": "No approval, consent, order, authorization or license by, giving notice to or taking any other action with respect to, any governmental or regulatory authority is required in connection with the execution and delivery of this Agreement by Dexcel and the performance by Dexcel of its obligations hereunder.",
+  "evidence_page_no": 13,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "237f91cb-cc28-4e3d-9db0-2d929f141ca2",
+  "doc_name": "law/AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT",
+  "domain": "law",
+  "question": "According to the agreement, which sections will survive and continue in full force and effect for a period of two years from the expiration or termination of the agreement between The Deerskin Companies, Inc. and Hanover Direct, Inc.?",
+  "answer": "Sections 6.3, 7, 9 and 10",
+  "evidence_source": "text",
+  "evidence_context": "Sections $6.3,7,9$ and 10 of this Agreement shall survive and continue in full force and effect for a period of two years from the expiration or termination of this Agreement.",
+  "evidence_page_no": 3,
+  "answer_form": "String"
+ },
+ {
+  "id": "96ed7ca5-f059-438b-8cb7-29b207e2e26b",
+  "doc_name": "law/DUDE_3cc88affca79359d0a2307fcb6308f95",
+  "domain": "law",
+  "question": "What is the address for Roger P. Sugarman, who is listed as an Attorney At Law?",
+  "answer": "6025 Cranberry Ct., Columbus, OH 43213",
+  "evidence_source": "text",
+  "evidence_context": "Roger P. Sugarman (0012007) \nAttorney At Law \n6025 Cranberry Ct. \nColumbus, OH 43213 \n(614) 578-6456 \nrogemsugamanogmal com",
+  "evidence_page_no": 12,
+  "answer_form": "String"
+ },
+ {
+  "id": "b731385b-d289-430c-9632-222b3367ea34",
+  "doc_name": "law/OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT",
+  "domain": "law",
+  "question": " If COMWARE purchases the minimum amount required to activate the agreement with INTERNATIONAL TEST SYSTEMS, INC. by April 15, 2000, what is the total maximum amount COMWARE can spend on additional Products at the initial discounts? ",
+  "answer": "$45,420.00",
+  "evidence_source": "text",
+  "evidence_context": "COMWARE must purchase no less than $\\$ 22,710.00$ worth of Products, in any combination, by April 15, 2000.\nProvided COMWARE purchases the initial products as in (a) above, COMWARE shall have the right to purchase additional Products up to a total of $\\$ 45,420.00$ at the following discounts:",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "2bedcda1-972f-4943-ae18-1dca104993c7",
+  "doc_name": "law/ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement ",
+  "domain": "law",
+  "question": "Which company is responsible for manufacturing Rabies Hyperimmune Plasma under the Plasma Supply Agreement effective January 20, 2009?",
+  "answer": "Biotest Pharmaceuticals Corporation (BPC)",
+  "evidence_source": "text",
+  "evidence_context": "WHEREAS, BPC and Sanofi Pasteur are Parties to that certain Plasma Supply Agreement, effective January 20, 2009, as amended (the \"Plasma Supply Agreement\"), for the production of human Rabies Hyperimmune Plasma (\"Rabies Plasma\") by BPC for Sanofi Pasteur to be used in the manufacturing of Rabies Immunoglobulin;",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "68f49b51-f3fa-4613-90ed-41f464aba3f6",
+  "doc_name": "textbook/GTM272-Operator_Theoretic_Aspects_of_Ergodic_Theory2015.pdf_68",
+  "domain": "textbook",
+  "question": "For a compact topological space $K$, what is the functional $\\delta_{x}$ associated to any $x$ in $K$ and how is it defined?",
+  "answer": "$\\delta_{x}: C(K) \to \\mathbb{C}, \\qquad \\langle f, \\delta_{x} \rangle := f(x) \\qquad (f \\in C(K))$",
+  "evidence_source": "formula",
+  "evidence_context": "To $x \\in K$, we associate the functional $$\\delta_{x}: C(K) \to \\mathbb{C}, \\qquad \\langle f, \\delta_{x} \rangle := f(x) \\qquad (f \\in C(K))$$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "6fd4d110-b7de-4de9-ac26-cf5b77082bdc",
+  "doc_name": "textbook/biz-821.pdf_543",
+  "domain": "textbook",
+  "question": "What is the difference in sales between the Board Games Division and the Computer Games Division in Game Products, Inc.?",
+  "answer": "$5,000",
+  "evidence_source": "formula",
+  "evidence_context": "Sales & \\$20,000 & \\$34,000 & \\$29,000 \\\\",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "75a86ab6-49a2-4f85-8174-332e8325c0be",
+  "doc_name": "textbook/math-134115.pdf_670",
+  "domain": "textbook",
+  "question": "Which property of exponential functions is used to set the exponents equal to one another in solving exponential equations?",
+  "answer": "one-to-one property",
+  "evidence_source": "formula",
+  "evidence_context": "Recall that the one-to-one property of exponential functions tells us that, for any real numbers $b, S,$ and $T_{i}$ where $b > 0, b \neq 1, b^{S} = b^{T}$ if and only if $S = T$.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "7381999b-ce33-4eef-96a2-f117c048e306",
+  "doc_name": "textbook/Mathematical_Methods_in_the_Physical_Sciences-Third_Edition.pdf_301",
+  "domain": "textbook",
+  "question": "For a rotating rigid body as described in the document, what is the formula for the angular momentum \\(\\mathbf{L}\\) of a particle about point \\(O\\)?",
+  "answer": "\\(\\mathbf{L} = m \\mathbf{r} \times (\boldsymbol{\\omega} \times \\mathbf{r})\\)",
+  "evidence_source": "formula",
+  "evidence_context": "\\(\\mathbf{L} = m \\mathbf{r} \times (\boldsymbol{\\omega} \times \\mathbf{r})\\).",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "75e693b6-b952-4fba-b97c-e787f01688e4",
+  "doc_name": "textbook/textbook_needrop_en_3204",
+  "domain": "textbook",
+  "question": "Given that for commutative rings $R \\subseteq S$, $g \\in S$ such that $g^2, g^3 \\in R$, what is the simplified form of $P_r P_s$ in terms of $r$ and $s$?",
+  "answer": "P_r P_s = (1 + (r + s)g, g^2)",
+  "evidence_source": "formula",
+  "evidence_context": "Therefore, $$P_{r} P_{s} = (1 + (r + s)g, g^{2}, r g^{3}, s g^{3}).$$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "6b3a1d8d-2d4e-4ddc-b640-f7056bd2ab3d",
+  "doc_name": "textbook/UTX_-_Analysis_II.pdf_385",
+  "domain": "textbook",
+  "question": "What is the upper bound for the Fourier norm \\(N_{r}(\\hat{f})\\) as shown in the document?",
+  "answer": "$N_{r}(\\hat{f}) \\leq c_{r}^{\\prime}N_{r+2}(f)$",
+  "evidence_source": "formula",
+  "evidence_context": "We finally have $N_{r}(\\hat{f}) \\leq c_{r}^{\\prime}N_{r+2}(f)$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "6e9dbe50-5cb8-434e-9998-ab12e3c33aee",
+  "doc_name": "textbook/Functional_Analysis_Spectral_Theory(Sunder).pdf_104",
+  "domain": "textbook",
+  "question": "What is the norm inequality for the bounded operator L_x on the inner product space V, expressed in terms of norms in A?",
+  "answer": "||L_{x}||_{\\mathcal{L}(V)} \\leq ||x||_{A}",
+  "evidence_source": "formula",
+  "evidence_context": "We claim now that each $L_{x}$ is a bounded operator on the inner product space $V$ and that $||L_{x}||_{\\mathcal{L}(V)} \\leq ||x||_{A}$.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "6dec9a46-9297-4e6c-a04d-350f260aeef2",
+  "doc_name": "textbook/(Graduate_Studies_in_Mathematics,201)_Lee,_Dan_A._-_Geometric_relativity_(2019,_American_Mathematical_Society).pdf_289",
+  "domain": "textbook",
+  "question": "According to Theorem 8.21 (Witten), how is the squared hypersurface Dirac operator $\tilde{\\mathcal{D}}^2$ expressed in terms of $\tilde{\nabla}_i^\u0007st$, $\tilde{\nabla}_i$, $\\mu$, and $J$ on a spin initial data set $(M,g,k)$ for $\\psi \\in C^{\\infty}(\tilde{S}(M))$?",
+  "answer": "$\\tilde{D}^{2}\\psi=\\tilde{\\nabla}_{i}^{\\ast}\\tilde{\\nabla}_{i}\\psi+\\frac{1}{2}(\\mu+J e_{0})\\cdot\\psi$",
+  "evidence_source": "formula",
+  "evidence_context": "$\\tilde{D}^{2}\\psi=\\tilde{\\nabla}_{i}^{\\ast}\\tilde{\\nabla}_{i}\\psi+\\frac{1}{2}(\\mu+J e_{0})\\cdot\\psi,$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "ecdc8117-7c3c-40a0-bb4a-e89e58cb5d0c",
+  "doc_name": "textbook/omnidocbench_notes_9e951846094758afac08c620144e3a76_14",
+  "domain": "textbook",
+  "question": "What is the area ratio of triangle MAD to the sum of triangle MAD and quadrilateral ABCD?",
+  "answer": "16/25",
+  "evidence_source": "formula",
+  "evidence_context": "$\\frac{S_{\\triangle MAD} }{S_{\\triangle MAD}+S_{四边形ABCD} } =\\frac{16}{25}$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "759cc90a-ac7d-4d40-88d7-8014f90117c9",
+  "doc_name": "textbook/[Sin-Itiro_Tomonaga]_Quantum_Mechanics_Vol.2(BookZZ.org).pdf_220",
+  "domain": "textbook",
+  "question": "What is the expression for $\u000barDelta p$ if $\\delta$ is a factor in the uncertainty relation involving $h$ and $\\pi$?",
+  "answer": "$\\varDelta p=\\left(\\frac{h}{2\\pi}\\right)\\frac{1}{\\delta\\sqrt{2}}\\,.$",
+  "evidence_source": "formula",
+  "evidence_context": "${{\\varDelta p=\\left(\\frac{h}{2\\pi}\\right)\\frac{1}{\\delta\\sqrt{2}}\\,.}}",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "75ced87e-4e98-4ff0-8ad0-e8008909625a",
+  "doc_name": "textbook/textbook_needrop_en_3204",
+  "domain": "textbook",
+  "question": "For commutative rings $R$ and $S$, where $R \\subseteq S$, and an element $g \\in S$ is such that $g^2, g^3 \\in R$, what are the generators of the $R$-submodule $P_r$ for any $r \\in R$?",
+  "answer": "(1 + r g, g^{2})",
+  "evidence_source": "formula",
+  "evidence_context": "For $r \\in R, let P_{r} = (1 + r g, g^{2}) be the $R$-submodule of $S$ generated by the indicated elements.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "7234a9f6-17ed-45e1-a687-24f4a7e2a1fc",
+  "doc_name": "textbook/2003_Book_ReadingWritingAndProving.pdf_325",
+  "domain": "textbook",
+  "question": "What is the expression for the last non-zero remainder \\(r_k\\) when computed recursively in the Euclidean algorithm?",
+  "answer": "r_{k} = x_{0}m + y_{0}n",
+  "evidence_source": "formula",
+  "evidence_context": "We label the last non-zero remainder \\(r_{k}\\) and solve for \\(r_{k}\\) as follows: \\(r_{k} = x_{0}m + y_{0}n\\)",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "ecdd001e-6ad8-464d-b8c5-ee78d214f218",
+  "doc_name": "textbook/omnidocbench_notes_9e951846094758afac08c620144e3a76_14",
+  "domain": "textbook",
+  "question": "What are the lengths of sides QD, QC, and CD in triangle DQC?",
+  "answer": "QD=4, QC=2, CD=5",
+  "evidence_source": "formula",
+  "evidence_context": "在 $\\triangle DQC$中 $\\begin{cases}QD=4\\\\QC=2\\\\CD=5\\end{cases}$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "664ceba8-a4ef-4def-a4cb-0b4e3825a7e1",
+  "doc_name": "textbook/Goursat_E._-_A_course_in_mathematical_analysis._-_part.1_Variation_Of_Solutions_;Partial_Differential_Equations_Of_The_Second_Order._Vol.3-Ginn_(1916).pdf_304",
+  "domain": "textbook",
+  "question": "What is the relation between $a$ and $b$ for the particular integrals of the form $e^{a x + b y}$?",
+  "answer": "$b=a^{2}$",
+  "evidence_source": "formula",
+  "evidence_context": "the relation between $a$ and $b$ is, in this case, $b=a^{2}$.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "7531b0bf-2871-4114-a013-76e276819845",
+  "doc_name": "textbook/textbook_needrop_en_1514",
+  "domain": "textbook",
+  "question": "What is the formula for the symplectic pairing function $e(x,y)$ used to check when $\\mathbf{Im}(x/y)$ is positive, zero, or negative?",
+  "answer": "$e(x,y)=\\operatorname{sgn}(x,y)\\cdot{\\frac{a(\\mathbb{Z}x+\\mathbb{Z}y)}{a(L)}}$",
+  "evidence_source": "formula",
+  "evidence_context": "$$e(x,y)=\\operatorname{sgn}(x,y)\\cdot{\\frac{a(\\mathbb{Z}x+\\mathbb{Z}y)}{a(L)}}.$$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "889ce881-fa7f-4bc5-9c14-aa1b2511544a",
+  "doc_name": "textbook/DUDE_8149dd3df914efe0c23823acad64299a",
+  "domain": "textbook",
+  "question": "What is the total monthly cost for renting a one-bedroom apartment (A7) with one pet, including all mandatory fees and services?",
+  "answer": "2515",
+  "evidence_source": "multi",
+  "evidence_context": "A7 & 1012 & \\$2,360\n- Valet Trash: $\\$ 25$ - Not Optional\n- Pest Control: $\\$ 2-$ Not Optional\n- Pet Rent: \\$20*",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "90ec73c3-c550-427e-8c1f-e66509785886",
+  "doc_name": "textbook/DUDE_0710a140022e161547f520a6bf68ff02",
+  "domain": "textbook",
+  "question": "What is the first activity scheduled at Wikicamp after breakfast?",
+  "answer": "Setting goals for the day",
+  "evidence_source": "table",
+  "evidence_context": "09:00 - 09:30 | Setting goals for the day<br>Inspiring stories on set targets and how to accomplish them ♦ My weak and strong points ♦ Question of the day! Who am I? ♦ Colorful boxes ♦ Everyone should have a goal",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "91022525-d9d9-4aa2-9abf-f3ff0cc4bf42",
+  "doc_name": "textbook/omnidocbench_docstructbench_dianzishu_zhongwenzaixian-o.O-63710191.pdf_336",
+  "domain": "textbook",
+  "question": "What was the total outward FDI stock of China in developed countries by the end of 2017?",
+  "answer": "229.13",
+  "evidence_source": "table",
+  "evidence_context": "Total & 229.13 & 100.0",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "90ba90a5-636b-4d91-8b45-614881e4e90b",
+  "doc_name": "textbook/DUDE_7612210e7d99dfeea6f75d1a2632349c",
+  "domain": "textbook",
+  "question": "How much would it cost to purchase 7 copies of the 'Tract on the Coming Millennium' by R. Owen?",
+  "answer": "0 6",
+  "evidence_source": "text",
+  "evidence_context": "Tract on the Coming Millennium. (January, 1855.) Two Series. 1d. each series; & 7 copies for & 0 6",
+  "evidence_page_no": 5,
+  "answer_form": "String"
+ },
+ {
+  "id": "9e850bbc-305f-4d94-bcea-ec4cbae9fbec",
+  "doc_name": "textbook/GNHK_eng_EU_144",
+  "domain": "textbook",
+  "question": "What activity involving the scooter occurred at 1.09 pm?",
+  "answer": "Chinese restaurant role play with scooter",
+  "evidence_source": "text",
+  "evidence_context": "1.09 pm Chinese restaurant role play with scooter",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "ecad7486-a7c9-4f24-8938-710bff0c2ff3",
+  "doc_name": "textbook/GNHK_eng_AF_022",
+  "domain": "textbook",
+  "question": "Does the document mention a Right to Freedom of movement?",
+  "answer": "Yes",
+  "evidence_source": "text",
+  "evidence_context": "7 Right to Freedom of movement",
+  "evidence_page_no": 0,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "9ecbcf97-c201-4f5a-8527-6f0fecbdaec9",
+  "doc_name": "textbook/GNHK_eng_EU_004",
+  "domain": "textbook",
+  "question": "What is the relationship between the senders and Nigel and Ying?",
+  "answer": "Cousins",
+  "evidence_source": "text",
+  "evidence_context": "Lot of love your cousins Caroline and James, Nicola and Tim x x x x x x congratulations",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "6fed84eb-fedb-452f-9cce-93d1e5c82361",
+  "doc_name": "textbook/UTX_-_Algebra_for_Computer_Science.pdf_19",
+  "domain": "textbook",
+  "question": "Who was the first to prove the quadratic reciprocity theorem and in which year?",
+  "answer": "Gauss in 1801",
+  "evidence_source": "text",
+  "evidence_context": "This result, first proved by Gauss in 1801, is one of the most famous and beautiful results in number theory.",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "a285743e-2044-48d1-88c7-2ee8a69e49b2",
+  "doc_name": "textbook/omnidocbench_notes_f7f010b78016aeebd76e56d9283eb67f_112",
+  "domain": "textbook",
+  "question": "What is the percentage increase in the output of July compared to January in the factory mentioned in the document?",
+  "answer": "15%",
+  "evidence_source": "text",
+  "evidence_context": "The output of July in this factory increased by 15% connpared with that of January,",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "a4d4ee9b-9de7-4046-a2c8-6a4976ebbb2e",
+  "doc_name": "textbook/GNHK_eng_EU_051",
+  "domain": "textbook",
+  "question": "What specific topic in English did Ben Murray and the student work on today?",
+  "answer": "Action verbs and helping verbs",
+  "evidence_source": "text",
+  "evidence_context": "We went through the desination of action verbs and verbs helping to find them in sentences",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "7415d3bf-513f-402c-8e21-0d34e34267ea",
+  "doc_name": "textbook/UTM163-Differential_Geometry_of_Curves_and_Surfaces2016.pdf_142",
+  "domain": "textbook",
+  "question": "What is the function used to define a parametrized surface that wraps the plane infinitely many times around the cylinder?",
+  "answer": "σ(u,v) = (cos u, sin u, v)",
+  "evidence_source": "text",
+  "evidence_context": "For example, the function $σ:ℝ²→ℝ³$ defined as $σ(u,v) = (cos u, sin u, v)$ is a parametrized surface that wraps the plane infinitely many times around the cylinder;",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "90a68172-f944-4054-9f2a-17a58a34db0d",
+  "doc_name": "textbook/DUDE_7612210e7d99dfeea6f75d1a2632349c",
+  "domain": "textbook",
+  "question": "What year did Robert Owen first visit Lanark?",
+  "answer": "1797",
+  "evidence_source": "text",
+  "evidence_context": "1797-First visits Lanark.",
+  "evidence_page_no": 3,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "a7005e84-52db-4271-931d-a9205b6fc91a",
+  "doc_name": "textbook/omnidocbench_notes_f7f010b78016aeebd76e56d9283eb67f_46",
+  "domain": "textbook",
+  "question": "Can 'little' be used with countable nouns?",
+  "answer": "No",
+  "evidence_source": "text",
+  "evidence_context": "few 、a few 与可数名词连用或代替可数的事物，Little、 a little与不可数名词连用或代替不可数的事物。",
+  "evidence_page_no": 0,
+  "answer_form": "Yes/No"
+ },
+ {
+  "id": "9ffed6b4-08e7-4296-9a68-73a010b657f7",
+  "doc_name": "textbook/DUDE_31c6e2399b4a71753448fd76c09975bf",
+  "domain": "textbook",
+  "question": "How many megalithic monuments are currently preserved in Germany and Denmark combined?",
+  "answer": "3217",
+  "evidence_source": "text",
+  "evidence_context": "Germany: $\\sim 5800$ documented ( $\\sim 1150$ preserved)\nDenmark: ~6000 documented (2067 preserved)",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "9e9559db-c977-48df-a53e-6619a89b3e94",
+  "doc_name": "textbook/GNHK_eng_AF_010",
+  "domain": "textbook",
+  "question": "What specific quality of the person does the speaker highlight as their favorite?",
+  "answer": "The person is evolving",
+  "evidence_source": "text",
+  "evidence_context": "Did i tell you that you are awesome just the way you are and that what i love most about you is that you are Well... I just did. EVOLVING?",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "a3a0ac4b-89c1-440d-9050-5016515f09e0",
+  "doc_name": "textbook/DUDE_98a39b108a879d984dbac55a5b33aab2",
+  "domain": "textbook",
+  "question": "How many weeks after the Mandatory Kick-Off Presentation do the FRR Presentations for the final plan take place in the MEP Design Competition overseen by Cal Poly?",
+  "answer": "10",
+  "evidence_source": "text",
+  "evidence_context": "September $27^{\\text {th }}$ - Mandatory Kick-Off Presentation \\& Team Registration Opens\nWeek of December $2^{\\text {nd }}-$ FRR Presentations: Final plan",
+  "evidence_page_no": 0,
+  "answer_form": "Numeric"
+ },
+ {
+  "id": "688215ad-9a90-4f76-992c-0f5ad99fa0e9",
+  "doc_name": "textbook/An_Introduction_To_Stochastic_Partial_Differe.pdf_151",
+  "domain": "textbook",
+  "question": "What type of boundary condition is applied to the function u in the given elliptic equation within a bounded domain D?",
+  "answer": "u=0 on the boundary delta D",
+  "evidence_source": "text",
+  "evidence_context": "Consider  $$ \\left\\{\begin{array}{r l}{\\Delta u=f}&{\\mathrm{in} D}\\ {u=0}&{\\mathrm{on} \\delta D}\\end{array}\right.$$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ },
+ {
+  "id": "a3720ba2-9dde-4043-995a-8e99f9c201e2",
+  "doc_name": "textbook/DUDE_0da5da2608ed89cdddd52bd078beced8",
+  "domain": "textbook",
+  "question": "What are the frequencies of the narrowband spectral peaks mentioned in the Ku-Band Acquisition Signature that are not visible in Figure 6?",
+  "answer": "10.6 hertz and 13.1 hertz",
+  "evidence_source": "text",
+  "evidence_context": "not seen in this figure are two more narrowband spectral peaks at 10.6 hertz and 13.1 hertz.",
+  "evidence_page_no": 14,
+  "answer_form": "List"
+ },
+ {
+  "id": "6a2ac680-ca91-4dfb-b673-ff45ba4fa3cf",
+  "doc_name": "textbook/UTX_-_Introduction_to_Noncommutative_Algebra.pdf_185",
+  "domain": "textbook",
+  "question": "What is Lemma 6.35 known as, which relates $k e_k$ with a combination of other elementary symmetric polynomials and power sums?",
+  "answer": "Newton's formulas",
+  "evidence_source": "text",
+  "evidence_context": "Lemma 6.35 (Newton's formulas) For $k=1,\\ldots,n$ we have  $k e_{k}=\\sum_{j=1}^{k}(-1)^{j-1}e_{k-j}p_{j}.$",
+  "evidence_page_no": 0,
+  "answer_form": "String"
+ }
+]

@@ -1,0 +1,10 @@
+0.02.058.307 I srv  llama_server: initializing ...
+0.02.058.323 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.02.171.714 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.02.209.324 I srv    load_model: loading model 'C:\Users\janme\.ollama\models\blobs\sha256-3f15a3b08b26915f163fb7d3b78367de31afde31f26725155143dc84891c6fcb'
+0.03.530.786 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.10.088.262 I cmn          init: llama threadpool init, n_threads = 24
+0.10.418.840 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.10.419.420 I srv    load_model: prompt sharing between slots is enabled
+0.10.455.396 I srv  server_run_i: model loaded
+0.10.456.626 I srv  server_on_li: listening on http://localhost:8081

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# downloaded files, too large for git
+tools/
+ohr_raw/
+data/

@@ -1,0 +1,47 @@
+# Everything that defines an experiment lives here. Change it before building the subset;
+# after that the subset is frozen (ohr.subset refuses to overwrite it).
+
+data_dir: data              # must contain qas_v2.json and retrieval_base/
+out_dir: runs/phase1
+seed: 0
+
+# --- Subset -------------------------------------------------------------
+# Domain names must match the folder names under retrieval_base/<condition>/
+domains: [law, administration, textbook]
+n_eval: 600
+n_dev: 100                  # used only for debugging prompts; never reported
+
+# --- Retrieval (paper: BGE-M3, chunk 1024, no overlap, top-2) --------------
+retriever: bge-m3           # bge-m3 | bm25
+embedder_revision: null     # after the first download, pin the commit hash here
+chunk_chars: 1024           # ASSUMPTION: the paper does not say whether 1024 is characters or tokens
+top_k: 2
+
+# --- Knowledge-base conditions = folder names under data/retrieval_base/ ----
+# "none" (no retrieval) is added automatically. Check the real names with: ls data/retrieval_base
+conditions:
+  - gt
+  - formatting_noise_mild
+  - formatting_noise_moderate
+  - formatting_noise_severe
+  - semantic_noise_MinerU_mild
+  - semantic_noise_MinerU_moderate
+  - semantic_noise_MinerU_severe
+
+# --- Generation ---------------------------------------------------------
+temperature: 0.0
+max_tokens: 128             # answers are 1-3 words; a leaked reasoning trace gets cut off and shows up in the report
+
+# Each model is a llama-server you start yourself (see README). Order here = oldest to newest.
+models:
+  qwen2-7b:
+    url: http://127.0.0.1:8081/v1/chat/completions
+    gguf: "Qwen2-7B-Instruct Q4_K_M"
+  llama3.1-8b:
+    url: http://127.0.0.1:8082/v1/chat/completions
+    gguf: "Llama-3.1-8B-Instruct Q4_K_M"
+  qwen3.5-9b:
+    url: http://127.0.0.1:8083/v1/chat/completions
+    gguf: "Qwen3.5-9B Q4_K_M"
+    # Thinking is switched off when starting the server (--reasoning off). If a model ever needs it per request,
+    # use the TOP-LEVEL field, e.g.  extra_body: {reasoning_effort: "off"}  (vLLM spells it "none").

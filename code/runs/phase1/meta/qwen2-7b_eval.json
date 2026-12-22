@@ -1,0 +1,124 @@
+{
+ "model_label": "qwen2-7b",
+ "model_config": {
+  "url": "http://127.0.0.1:8081/v1/chat/completions",
+  "gguf": "Qwen2-7B-Instruct Q4_K_M"
+ },
+ "server_reports": {
+  "models": [
+   {
+    "name": "C:\\Users\\janme\\.ollama\\models\\blobs\\sha256-3f15a3b08b26915f163fb7d3b78367de31afde31f26725155143dc84891c6fcb",
+    "model": "C:\\Users\\janme\\.ollama\\models\\blobs\\sha256-3f15a3b08b26915f163fb7d3b78367de31afde31f26725155143dc84891c6fcb",
+    "modified_at": "",
+    "size": "",
+    "digest": "",
+    "type": "model",
+    "description": "",
+    "tags": [
+     ""
+    ],
+    "capabilities": [
+     "completion"
+    ],
+    "parameters": "",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "",
+     "families": [
+      ""
+     ],
+     "parameter_size": "",
+     "quantization_level": ""
+    }
+   }
+  ],
+  "object": "list",
+  "data": [
+   {
+    "id": "C:\\Users\\janme\\.ollama\\models\\blobs\\sha256-3f15a3b08b26915f163fb7d3b78367de31afde31f26725155143dc84891c6fcb",
+    "aliases": [
+     "C:\\Users\\janme\\.ollama\\models\\blobs\\sha256-3f15a3b08b26915f163fb7d3b78367de31afde31f26725155143dc84891c6fcb"
+    ],
+    "tags": [],
+    "object": "model",
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "created": 1797906604,
+    "owned_by": "llamacpp",
+    "meta": {
+     "vocab_type": 2,
+     "n_vocab": 152064,
+     "n_ctx": 4096,
+     "n_ctx_train": 32768,
+     "n_embd": 3584,
+     "n_params": 7615616512,
+     "size": 4677120000,
+     "ftype": "Q4_K - Medium"
+    }
+   }
+  ]
+ },
+ "written_at": "2026-12-22T02:30:04.893134+00:00",
+ "settings": {
+  "seed": 0,
+  "temperature": 0.0,
+  "max_tokens": 128,
+  "retriever": "bge-m3",
+  "embedder_revision": null,
+  "chunk_chars": 1024,
+  "top_k": 2,
+  "domains": [
+   "law",
+   "administration",
+   "textbook"
+  ],
+  "conditions": [
+   "gt",
+   "formatting_noise_mild",
+   "formatting_noise_moderate",
+   "formatting_noise_severe",
+   "semantic_noise_MinerU_mild",
+   "semantic_noise_MinerU_moderate",
+   "semantic_noise_MinerU_severe"
+  ]
+ },
+ "subset_meta": {
+  "seed": 0,
+  "domains": [
+   "law",
+   "administration",
+   "textbook"
+  ],
+  "pool_size_after_filters": 3345,
+  "dropped": {
+   "cjk": 984
+  },
+  "n_eval": 602,
+  "n_dev": 102,
+  "eval_by_domain_and_evidence": {
+   "administration/chart": 23,
+   "administration/formula": 23,
+   "administration/multi": 6,
+   "administration/table": 61,
+   "administration/text": 88,
+   "law/chart": 2,
+   "law/formula": 4,
+   "law/multi": 1,
+   "law/table": 18,
+   "law/text": 176,
+   "textbook/formula": 89,
+   "textbook/multi": 1,
+   "textbook/table": 11,
+   "textbook/text": 99
+  },
+  "eval_ids_sha256": "5d6c91e1845cbc252142bda621a8c8cecfc08d0c512647c2c1e21a98f62ee88e",
+  "note": "English-only: questions or answers containing CJK characters were dropped."
+ }
+}

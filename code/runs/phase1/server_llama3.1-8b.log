@@ -1,0 +1,9 @@
+0.00.785.106 I srv  llama_server: initializing ...
+0.00.785.129 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.911.433 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.941.974 I srv    load_model: loading model 'C:\Users\janme\.ollama\models\blobs\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29'
+0.09.582.415 I cmn          init: llama threadpool init, n_threads = 24
+0.09.808.138 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.09.808.510 I srv    load_model: prompt sharing between slots is enabled
+0.09.833.723 I srv  server_run_i: model loaded
+0.09.833.889 I srv  server_on_li: listening on http://localhost:8082
