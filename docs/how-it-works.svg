@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How the system works</title>
+  <desc id="d">Pages are read with Tesseract, scored for reliability, and the riskiest 20 percent are read again with PaddleOCR-VL. The question is matched to two passages, a language model drafts an answer, and the answer is either given or replaced by "cannot answer" depending on its risk.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker>
+    <style>
+      .panel{fill:#f5f7fa;stroke:#dde2e8}
+      .step{fill:#fff;stroke:#257de0;stroke-width:2}
+      .io{fill:#e6ebf1;stroke:#8a96a3;stroke-width:1.5}
+      .h{font-size:20px;font-weight:bold;fill:#191919}
+      .b{font-size:17px;font-weight:bold;fill:#191919}
+      .s{font-size:14px;fill:#444}
+      .m{text-anchor:middle}
+      .arrow{fill:none;stroke:#555;stroke-width:2;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="960" fill="#fff"/>
+  <text x="30" y="46" font-size="27" font-weight="bold" fill="#191919">How it works: from a scanned page to a checked answer</text>
+
+  <!-- A: read the documents -->
+  <rect class="panel" x="30" y="70" width="1140" height="310" rx="12"/>
+  <text class="h" x="60" y="104">A. Read the documents</text>
+  <g class="m">
+    <rect class="io" x="60" y="125" width="230" height="110" rx="10"/>
+    <text class="b" x="175" y="174">PDF pages</text><text class="s" x="175" y="199">turned into images</text>
+    <rect class="step" x="343" y="125" width="230" height="110" rx="10"/>
+    <text class="b" x="458" y="162">1. Fast OCR</text><text class="s" x="458" y="187">Tesseract reads</text><text class="s" x="458" y="207">every page</text>
+    <rect class="step" x="626" y="125" width="230" height="110" rx="10"/>
+    <text class="b" x="741" y="162">2. Reliability score</text><text class="s" x="741" y="187">How likely is it that this</text><text class="s" x="741" y="207">page was badly read?</text>
+    <rect class="step" x="909" y="125" width="230" height="110" rx="10"/>
+    <text class="b" x="1024" y="162">3. Second reading</text><text class="s" x="1024" y="187">PaddleOCR-VL re-reads</text><text class="s" x="1024" y="207">the riskiest pages</text>
+    <rect class="io" x="343" y="305" width="796" height="52" rx="10"/>
+    <text class="b" x="741" y="337">Searchable text, cut into passages</text>
+  </g>
+  <path class="arrow" d="M290 180H341"/><path class="arrow" d="M573 180H624"/><path class="arrow" d="M856 180H907"/>
+  <path class="arrow" d="M741 235V303"/><path class="arrow" d="M1024 235V303"/>
+  <text class="s" x="753" y="274">other 80% kept as they are</text>
+  <text class="s" x="1036" y="274">riskiest 20%</text>
+
+  <!-- B: answer the question -->
+  <rect class="panel" x="30" y="420" width="1140" height="190" rx="12"/>
+  <text class="h" x="60" y="454">B. Answer a question</text>
+  <g class="m">
+    <rect class="io" x="60" y="475" width="230" height="110" rx="10"/>
+    <text class="b" x="175" y="536">Question</text>
+    <rect class="step" x="343" y="475" width="230" height="110" rx="10"/>
+    <text class="b" x="458" y="512">4. Find passages</text><text class="s" x="458" y="537">BGE-M3 picks the best two;</text><text class="s" x="458" y="557">risky pages rank a bit lower</text>
+    <rect class="step" x="626" y="475" width="230" height="110" rx="10"/>
+    <text class="b" x="741" y="512">5. Language model</text><text class="s" x="741" y="537">Llama 3.1, Qwen2 or</text><text class="s" x="741" y="557">Qwen3.5, run locally</text>
+    <rect class="io" x="909" y="475" width="230" height="110" rx="10"/>
+    <text class="b" x="1024" y="536">Draft answer</text>
+  </g>
+  <path class="arrow" d="M290 530H341"/><path class="arrow" d="M573 530H624"/><path class="arrow" d="M856 530H907"/>
+  <path class="arrow" d="M458 357V473"/>
+
+  <!-- C: check the answer -->
+  <rect class="panel" x="30" y="650" width="1140" height="280" rx="12"/>
+  <text class="h" x="200" y="684">C. Check it before replying</text>
+  <path class="arrow" d="M1024 585V630H175V738"/>
+  <g class="m">
+    <rect class="step" x="60" y="740" width="230" height="110" rx="10"/>
+    <text class="b" x="175" y="777">6. Support check</text><text class="s" x="175" y="802">MiniCheck: do the passages</text><text class="s" x="175" y="822">back up the answer?</text>
+    <rect class="step" x="343" y="740" width="230" height="110" rx="10"/>
+    <text class="b" x="458" y="777">7. Risk score</text><text class="s" x="458" y="802">support + search match</text><text class="s" x="458" y="822">+ page reliability</text>
+    <rect x="750" y="705" width="389" height="80" rx="10" fill="#e3f6ee" stroke="#0a8f6c" stroke-width="2"/>
+    <text class="b" x="944" y="739">Give the answer</text><text class="s" x="944" y="763">about 80% of questions</text>
+    <rect x="750" y="817" width="389" height="80" rx="10" fill="#fdebe2" stroke="#d1541a" stroke-width="2"/>
+    <text class="b" x="944" y="851">Say "cannot answer"</text><text class="s" x="944" y="875">instead of risking a wrong answer</text>
+  </g>
+  <path class="arrow" d="M290 795H341"/>
+  <path class="arrow" d="M573 795H640V745H748"/><path class="arrow" d="M573 795H640V857H748"/>
+  <text class="s" x="655" y="735">lower risk</text><text class="s" x="655" y="879">higher risk</text>
+</svg>
