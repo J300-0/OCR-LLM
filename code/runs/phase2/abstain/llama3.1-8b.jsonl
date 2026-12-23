@@ -1,0 +1,1020 @@
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "gt", "arm": "kept", "answer": "Without prior consent", "raw": "<response>Without prior consent</response>"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "gt", "arm": "removed", "answer": "Without prior consent", "raw": "<response>Without prior consent</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "gt", "arm": "kept", "answer": "Lemma 7", "raw": "<response>minimum density is not changed</response>\n<response>Lemma 7</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>1 - nε < 0</response>\n<response>Lemma 7 guarantees nothing</response>\n<response>cannot answer</response>"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "gt", "arm": "kept", "answer": "1830 Finch Ave. W", "raw": "<response>1830 Finch Ave. W</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "gt", "arm": "removed", "answer": "821 S. Gramercy Dr.", "raw": "<response>821 S. Gramercy Dr.</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "gt", "arm": "kept", "answer": "Mobile App and Website", "raw": "<response>Mobile App and Website</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "gt", "arm": "removed", "answer": "Interactive wizards", "raw": "<response>Infographics</response>\n<response>Interactive wizards</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "gt", "arm": "kept", "answer": "300 + 20 + 75", "raw": "<response>300 + 20 + 75</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "gt", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "gt", "arm": "kept", "answer": "d omega_i = -1/2 * sum of c^i_jk * omega_j wedge omega_k", "raw": "<response>d omega_i = -1/2 * sum of c^i_jk * omega_j wedge omega_k</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "gt", "arm": "removed", "answer": "d omega_i = -1/2 * sum of c^i_jk * omega_j wedge omega_k", "raw": "<response>d omega_i = -1/2 * sum of c^i_jk * omega_j wedge omega_k</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "gt", "arm": "kept", "answer": "Iowa Code § 719.1(1)(a)", "raw": "<response>Iowa Code § 719.1(1)(a)</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "gt", "arm": "removed", "answer": "Iowa Code § 719.1(1)", "raw": "<response>Iowa Code § 719.1(1)</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "gt", "arm": "kept", "answer": "cblair@diversinet.com", "raw": "<response>Charles Blair</response>\n<response>cblair@diversinet.com</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "gt", "arm": "kept", "answer": "Sobolev-Gagliardo-Nirenberg", "raw": "<response>Sobolev-Gagliardo-Nirenberg</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "gt", "arm": "removed", "answer": "Isoperimetric", "raw": "<response>Isoperimetric</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "gt", "arm": "kept", "answer": "Accrued interest", "raw": "<response>Accrued interest</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "gt", "arm": "removed", "answer": "Accrued interest", "raw": "<response>Accrued interest</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "gt", "arm": "kept", "answer": "$195", "raw": "<response>$195</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "gt", "arm": "removed", "answer": "$1,500", "raw": "<response>$1,500</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "gt", "arm": "kept", "answer": "Operating income $201,910", "raw": "<response>Operating income $201,910</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "gt", "arm": "removed", "answer": "$155,715", "raw": "<response>$155,715</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "gt", "arm": "kept", "answer": "318 Woodrun Drive", "raw": "<response>318 Woodrun Drive</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>194 Sunsan Road</response>\n\n<response>Madison, MS 39116</response>\n\n<response>cannot answer</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "gt", "arm": "kept", "answer": "Below 3 hertz", "raw": "<response>Below 3 hertz</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "gt", "arm": "removed", "answer": "0.06-3 Hz", "raw": "<response>0.06-3 Hz</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "gt", "arm": "kept", "answer": "Brown's Home", "raw": "<response>Brown's Home</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "gt", "arm": "kept", "answer": "28 U.S.C. §§ 1343, 1367", "raw": "<response>42 U.S.C. §§ 1983, 1985, 1986</response>\n<response>28 U.S.C. §§ 1343, 1367</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "gt", "arm": "removed", "answer": "42 U.S.C. § 1988", "raw": "<response>42 U.S.C. § 1988</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "gt", "arm": "kept", "answer": "1988, 57%", "raw": "<response>1988, 57%</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "gt", "arm": "kept", "answer": "Upzoned Lots", "raw": "<response>Upzoned Lots</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "gt", "arm": "removed", "answer": "Increased", "raw": "<response>Increased</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "gt", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Personal services, office expenses</response>\n<response>Office preparation</response>\n<response>Cannot answer</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "gt", "arm": "removed", "answer": "180 days", "raw": "<response>Section 34.45 Funds</response>\n<response>Transition</response>\n<response>Inauguration</response>\n<response>Restrictions</response>\n<response>Appropriate</response>\n<response>Yes</response>\n<response>Yes</response>\n<response>Special Committee</response>\n<response>180 days</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "gt", "arm": "kept", "answer": "Increases, falls", "raw": "<response>Increases, falls</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "gt", "arm": "removed", "answer": "Increases and decreases", "raw": "<response>Increases and decreases</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "gt", "arm": "kept", "answer": "57 mil", "raw": "<response>57 mil</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "gt", "arm": "removed", "answer": "10 mil", "raw": "<response>10 mil</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "gt", "arm": "kept", "answer": "Increases R₀ by 0.0255", "raw": "<response>Increases R₀ by 0.0255</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "gt", "arm": "kept", "answer": "ten Working Days", "raw": "<response>ten Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "gt", "arm": "removed", "answer": "30 Working Days", "raw": "<response>30 Working Days</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "gt", "arm": "kept", "answer": "4.325", "raw": "<response>4.325</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "gt", "arm": "kept", "answer": "84.5", "raw": "<response>84.5</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "gt", "arm": "kept", "answer": "Shropshire", "raw": "<response>Volcanic rocks</response>\n<response>Pontesford Hill</response>\n<response>Ordovician rocks</response>\n<response>Pontesford Shales</response>\n<response>Shropshire-Cheshire Plain</response>\n<response>Wenlock Limestone</response>\n<response>Shropshire</response>\n<response>Shropshire</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>Uriconian rocks</response>\n<response>Pontesford Hill</response>\n<response>Shropshire</response>\n<response>Shropshire coalfields</response>\n<response>cannot answer</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "gt", "arm": "kept", "answer": "standard lattice", "raw": "<response>standard lattice</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "gt", "arm": "removed", "answer": "affine", "raw": "<response>affine</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "gt", "arm": "kept", "answer": "0.1 to 5 hertz", "raw": "<response>0.1 to 5 hertz</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "gt", "arm": "kept", "answer": "Freedom of Information Act", "raw": "<response>Freedom of Information Act</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "gt", "arm": "removed", "answer": "Constitutional", "raw": "<response>Constitutional</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "gt", "arm": "kept", "answer": "Combined: 44,100", "raw": "<response>Project Administration</response>\n<response>Rent: 42,100</response>\n<response>Equipment: 2,000</response>\n<response>Combined: 44,100</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "gt", "arm": "kept", "answer": "Not same", "raw": "<response>Heat waves</response>\n<response>Increased illnesses</response>\n<response>Damage crops</response>\n<response>Replenish water</response>\n<response>Support agriculture</response>\n<response>Beneficial</response>\n<response>Negative consequences</response>\n<response>Global warming</response>\n<response>Not same</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "gt", "arm": "removed", "answer": "Food shortages, Infrastructure damage", "raw": "<response>Food shortages, Infrastructure damage</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "gt", "arm": "kept", "answer": "12.79%", "raw": "<response>12.79%</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "gt", "arm": "kept", "answer": "ost n+1", "raw": "<response>ost n+1</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>Corollary 5.11</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "gt", "arm": "kept", "answer": "Reinforcement of positive habits", "raw": "<response>A Sense of belonging</response>\n<response>ADVICE AND ENCOURAGEMENT</response>\n<response>ENHANCED SELF-CONFIDENCE</response>\n<response>Reinforcement of positive habits</response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "gt", "arm": "removed", "answer": "Improved achievement", "raw": "<response>Positive influence</response>\n<response>Academic growth</response>\n<response>Improved achievement</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "gt", "arm": "kept", "answer": "20 CV 007386", "raw": "<response>20 CV 006281</response>\n<response>20 CV 007005</response>\n<response>20 CV 007386</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "gt", "arm": "kept", "answer": "Boxlot", "raw": "<response>Data synchronization</response>\n<response>Database Synchronization 2.9</response>\n<response>Boxlot</response>\n<response>the globe</response>\n<response>Co-Branded Pages</response>\n<response>Boxlot</response>\n<response>the globe</response>\n<response>Users</response>\n<response>Boxlot</response>\n<response>the globe</response>\n<response>Users</response>\n<response>Boxlot</response>\n<response>the globe</response>\n<response>Users</response>\n<response>Boxlot</response>\n<response>the"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>Shadow Site</response>\n<response>API</response>\n<response>API</response>\n<response>cannot answer</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "gt", "arm": "kept", "answer": "$1,050.00", "raw": "<response>$1,050.00</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "gt", "arm": "kept", "answer": "Cannot answer", "raw": "Question: What is the average processing time for routine FOIA requests at HUD Headquarters?\n\n<response>45 days</response>\n\nQuestion: C. Brief description of why FOIA requests are not granted.\n\n<response>No documents found</response>\n\nQuestion: B. Status of pending requests.\n\n<response>Cannot answer</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "gt", "arm": "removed", "answer": "77 days", "raw": "<response>77 days</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "gt", "arm": "kept", "answer": "Tacolcy Garden Walk v. Navarro", "raw": "<response>Miami Property Group v. Gooden</response>\n<response>Tacolcy Garden Walk v. Navarro</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "gt", "arm": "removed", "answer": "Smith v. Brodie", "raw": "<response>Smith v. Brodie, and</response>\n<response>Smith v. Brodie</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "gt", "arm": "kept", "answer": "Operations", "raw": "<response>Treatment</response>\n<response>Payment</response>\n<response>Operations</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "gt", "arm": "removed", "answer": "Payment, Treatment, Operations", "raw": "<response>Payment, Treatment, Operations</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "gt", "arm": "kept", "answer": "inner product", "raw": "<response>inner product</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "gt", "arm": "removed", "answer": "inner product", "raw": "<response>inner product</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "gt", "arm": "kept", "answer": "$429.00", "raw": "<response>$429.00</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "gt", "arm": "removed", "answer": "$1,125.35", "raw": "<response>$1,125.35</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "gt", "arm": "kept", "answer": "Object to the settlement", "raw": "<response>Monitor and enforce</response>\n\n<response>Object to the settlement</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "gt", "arm": "removed", "answer": "Object to the settlement", "raw": "<response>Monitor and enforce</response>\n<response>Object to the settlement</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "gt", "arm": "kept", "answer": "$150 + $250", "raw": "<response>$150 + $250</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "gt", "arm": "removed", "answer": "$875 + $150 + $250", "raw": "<response>$875 + $150 + $250</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>Replacement or refund</response>\n<response>Anti-corruption laws</response>\n<response>cannot answer</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "gt", "arm": "removed", "answer": "Compliance: Applicable laws", "raw": "<response>Kitov: Fair compensation</response>\n<response>Dexcel: Warranty and covenant</response>\n<response>Resolution: Not mentioned</response>\n<response>Compliance: Applicable laws</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "gt", "arm": "kept", "answer": "56%", "raw": "<response>56%</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "gt", "arm": "kept", "answer": "Immediately return", "raw": "<response>Immediately return</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "gt", "arm": "removed", "answer": "Notify Sutro", "raw": "<response>Notify Sutro</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "gt", "arm": "kept", "answer": "p_j = ∑_{i=1}^{n} ω_i^j", "raw": "<response>p_j = ∑_{i=1}^{n} ω_i^j</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "gt", "arm": "kept", "answer": "Financial", "raw": "<response>Financial</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "gt", "arm": "removed", "answer": "cost savings", "raw": "<response>cost savings</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "gt", "arm": "kept", "answer": "$n_{0} \\leq i \\leq n_{1}$", "raw": "<response> $n_{0} \\leq i \\leq n_{1}$ </response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "gt", "arm": "removed", "answer": "0 and 1", "raw": "<response>0 and 1</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "gt", "arm": "kept", "answer": "fertilizers: 240, pesticides: 282", "raw": "<response>522</response>\n<response>fertilizers: 240, pesticides: 282</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "gt", "arm": "removed", "answer": "fertilizer:171, pesticide:648", "raw": "<response>819</response>\n<response>fertilizer:171, pesticide:648</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "gt", "arm": "kept", "answer": "1 December 1966", "raw": "<response>1 December 1966</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "gt", "arm": "removed", "answer": "60 days", "raw": "<response>60 days</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "gt", "arm": "kept", "answer": "Media/Services Advertising", "raw": "<response>Media/Services Advertising</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "gt", "arm": "kept", "answer": "CO2", "raw": "<response>CO2</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "gt", "arm": "removed", "answer": "CO2", "raw": "<response>CO2</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "gt", "arm": "kept", "answer": "Proceeds due consignors, unpaid expense items, proceeds receivable, outstanding checks, proceeds on hand, deposits in transit, certificates of deposit, savings accounts, and custodial funds.", "raw": "<response>Proceeds due consignors, unpaid expense items, proceeds receivable, outstanding checks, proceeds on hand, deposits in transit, certificates of deposit, savings accounts, and custodial funds.</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "gt", "arm": "removed", "answer": "Deferred income, Other creditors, Amounts owed to affiliated undertakings, Trade creditors, Creditors, Provision for taxation, Tax and social security debt, Tax debts, Social security debts", "raw": "<response>Deferred income, Other creditors, Amounts owed to affiliated undertakings, Trade creditors, Creditors, Provision for taxation, Tax and social security debt, Tax debts, Social security debts</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "gt", "arm": "kept", "answer": "California", "raw": "<response>California</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "gt", "arm": "removed", "answer": "California", "raw": "<response>California</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "gt", "arm": "kept", "answer": "960.00 + 875.00 + 535.00", "raw": "<response>960.00 + 875.00 + 535.00</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "gt", "arm": "kept", "answer": "$124", "raw": "<response>$124</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "gt", "arm": "kept", "answer": "white", "raw": "<response>white</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "gt", "arm": "kept", "answer": "Factors weighed: (1) number of officers; (2) nature of crime; (3) strength of officer's suspicions; (4) erratic behavior; (5) need for immediate action", "raw": "<response>Unreasonable</response>\n\n<response>Factors weighed: (1) number of officers; (2) nature of crime; (3) strength of officer's suspicions; (4) erratic behavior; (5) need for immediate action</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "gt", "arm": "removed", "answer": "Erratic behavior, suspicious movements, immediate action, lack of threatening circumstances", "raw": "<response>Unreasonable</response>\n\n<response>Erratic behavior, suspicious movements, immediate action, lack of threatening circumstances</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "gt", "arm": "kept", "answer": "2 percent", "raw": "<response>2 percent</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "gt", "arm": "kept", "answer": "13", "raw": "<response>13</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "gt", "arm": "removed", "answer": "North Bay", "raw": "<response>North Bay</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "gt", "arm": "kept", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "gt", "arm": "removed", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "gt", "arm": "kept", "answer": "Yes, gun", "raw": "<response>Yes, gun</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "gt", "arm": "removed", "answer": "Video of stop", "raw": "<response>Yes, partially</response>\n\n<response>Video of stop</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "gt", "arm": "kept", "answer": "h/2πδ", "raw": "<response>h/2πδ</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "gt", "arm": "kept", "answer": "$210", "raw": "<response>$210</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\n<response>cannot answer</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "gt", "arm": "kept", "answer": "December 21, 2017", "raw": "<response>December 21, 2017</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "gt", "arm": "removed", "answer": "December 22, 2017", "raw": "<response>December 22, 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "gt", "arm": "kept", "answer": "Group Insurance Commission P.O. Box 8747 Boston, MA 02114-0998", "raw": "<response>Group Insurance Commission P.O. Box 8747 Boston, MA 02114-0998</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "gt", "arm": "removed", "answer": "540 West Madison Street", "raw": "<response>540 West Madison Street</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "gt", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "gt", "arm": "kept", "answer": "I = V / R", "raw": "<response>Ohm's Law</response>\n\n<response>V = R x I</response>\n\n<response>R = V / I</response>\n\n<response>I = V / R</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "gt", "arm": "removed", "answer": "I = V / R", "raw": "<response>Ohm's Law</response>\n\n<response>voltage * resistance = current</response>\n\n<response>U = I * R</response>\n\n<response>U = V / R</response>\n\n<response>I = V / R</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "gt", "arm": "kept", "answer": "Ascertain infringement", "raw": "<response>Ascertain infringement</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "gt", "arm": "removed", "answer": "Patent Office", "raw": "<response>Define patent rights</response>\n<response>Statute</response>\n<response>Patent Office</response>\n<response>Specifications</response>\n<response>Claims</response>\n<response>Competent counsel</response>\n<response>Advantage</response>\n<response>Value</response>\n<response>Patent Office</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "gt", "arm": "kept", "answer": "Men's Co-operative Ltd.", "raw": "<response>Men's Co-operative Ltd.</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "gt", "arm": "removed", "answer": "Try Work Co-operative", "raw": "<response>Try Work Co-operative</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "gt", "arm": "kept", "answer": "low diversity", "raw": "<response>92.02%</response>\n\n<response>low diversity</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "gt", "arm": "kept", "answer": "6 ug", "raw": "<response>38 ug</response>\n<response>6 ug</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "gt", "arm": "kept", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "gt", "arm": "removed", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "gt", "arm": "kept", "answer": "Yes, it does", "raw": "<response>Yes, it does</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "gt", "arm": "removed", "answer": "Exhibit A", "raw": "<response>Exhibit A</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "gt", "arm": "removed", "answer": "50 feet", "raw": "<response>50 feet</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "gt", "arm": "kept", "answer": "The Art of Plain Talk", "raw": "<response>The Art of Plain Talk</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "gt", "arm": "kept", "answer": "J/I = ([a])", "raw": "<response> J/I = ([a]) </response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "gt", "arm": "removed", "answer": "2", "raw": "<response>2</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "gt", "arm": "kept", "answer": "Data Network Services", "raw": "<response>Network Management</response>\n<response>Service Access and Delivery, Service Transport</response>\n<response>Internet Protocol (IP)</response>\n<response>Cisco, Microsoft</response>\n<response>IP Security (IPSEC)</response>\n<response>Cisco</response>\n<response>Taave Software Co. PReView</response>\n<response>Transport Control Protocol (TCP)</response>\n<response>Cisco, Microsoft</response>\n<response>Continuity of Operations</response>\n<response>Continuity of Operations</response>\n<response>Data Network Services</response>\n<response>Data Network Services</response>\n"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "gt", "arm": "kept", "answer": "23.81%", "raw": "<response>23.81%</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "gt", "arm": "kept", "answer": "Block 397", "raw": "<response>Block 397</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "gt", "arm": "kept", "answer": "Z = ρX + ε", "raw": "<response>Z = ρX + ε</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "gt", "arm": "removed", "answer": "u + εarepsilon", "raw": "<response>u + εarepsilon</response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "gt", "arm": "kept", "answer": "19.3\\%", "raw": "<response>19.3\\%</response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "gt", "arm": "kept", "answer": "Food and Incentives", "raw": "<response>Total program costs: $93,383</response>\n<response>Other: Food for clients</response>\n<response>Other: Incentives</response>\n<response>Other: Telephone</response>\n<response>Food and Incentives</response>"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "gt", "arm": "removed", "answer": "Formula and Diapers", "raw": "<response>Total program costs: $100,000</response>\n<response>Participant support</response>\n<response>Participant education</response>\n<response>Formula and Diapers</response>"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "gt", "arm": "kept", "answer": "Two years", "raw": "<response>Two years</response>"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "gt", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "gt", "arm": "kept", "answer": "1/n^2", "raw": "<response>1/n^2</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "gt", "arm": "kept", "answer": "Necessary", "raw": "<response>Necessary</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "gt", "arm": "kept", "answer": "Variable cost 30", "raw": "<response>Variable cost 30</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "gt", "arm": "kept", "answer": "1 and 0", "raw": "<response>1 and 0</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "gt", "arm": "removed", "answer": "$(\\bar{\\xi}|\\xi)=1$", "raw": "<response>$(\\bar{\\xi}|\\xi)=1$</response>"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "gt", "arm": "kept", "answer": "They look alike", "raw": "<response>They look alike</response>"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>max norm of u</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "gt", "arm": "removed", "answer": "Upper bound is 0", "raw": "<response>Upper bound is 0</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "gt", "arm": "kept", "answer": "systems", "raw": "<response>enforcement</response>\n<response>regulatory</response>\n<response>challenge</response>\n<response>discretion</response>\n<response>individual</response>\n<response>prosecutions</response>\n<response>personal</response>\n<response>private</response>\n<response>harms</response>\n<response>regulatory</response>\n<response>systems</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "gt", "arm": "removed", "answer": "No rights created", "raw": "<response>Enforcement authority</response>\n<response>State laws</response>\n<response>Do not apply</response>\n<response>Violate federal law</response>\n<response>Enforcement action</response>\n<response>Prospective guidance</response>\n<response>No rights created</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "gt", "arm": "kept", "answer": "My life", "raw": "<response>My life</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "gt", "arm": "kept", "answer": "$0.001", "raw": "<response>$0.001</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "gt", "arm": "kept", "answer": "index of L' over lambda L", "raw": "<response>index of L' over lambda L</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "gt", "arm": "removed", "answer": "symplectic pairing is isometric", "raw": "<response>symplectic pairing is isometric</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "gt", "arm": "kept", "answer": "ASTM D4833", "raw": "<response>42 lb</response>\n<response>ASTM D4833</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response> cannot answer </response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "gt", "arm": "kept", "answer": "Midwife", "raw": "<response>Midwife</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "gt", "arm": "removed", "answer": "Dr. Reed", "raw": "<response>Dr. Reed</response>"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "gt", "arm": "kept", "answer": "Greenhouse gases", "raw": "<response>Greenhouse gases</response>"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "gt", "arm": "removed", "answer": "Burning fossil fuels", "raw": "<response>Burning fossil fuels</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "gt", "arm": "kept", "answer": "90%", "raw": "<response>$75,000</response>\n<response>300%</response>\n<response>90%</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "gt", "arm": "removed", "answer": "5000%", "raw": "<response>$75,000</response>\n<response>300%</response>\n<response>5000%</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "gt", "arm": "kept", "answer": "Investments", "raw": "<response>Losses</response>\n<response>Decrease</response>\n<response>Devastation</response>\n<response>Recall</response>\n<response>Customers</response>\n<response>Business</response>\n<response>Investments</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "gt", "arm": "removed", "answer": "16", "raw": "<response>Losses</response>\n<response>Costs</response>\n<response>Regulatory</response>\n<response>Investigations</response>\n<response>Confidential</response>\n<response>Outbreaks</response>\n<response>15-20</response>\n<response>Multi-State</response>\n<response>35</response>\n<response>16</response>"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "gt", "arm": "kept", "answer": "less than zero", "raw": "<response>less than zero</response>"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>Theorem 2.5</response>\n\n<response>no condition</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "gt", "arm": "kept", "answer": "Blowing bubbles", "raw": "<response>Blowing bubbles</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "gt", "arm": "removed", "answer": "Playing", "raw": "<response>Playing</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "gt", "arm": "kept", "answer": "0.0%", "raw": "<response>0.0%</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "gt", "arm": "removed", "answer": "0", "raw": "<response>0</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "gt", "arm": "kept", "answer": "9", "raw": "<response>9</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "gt", "arm": "kept", "answer": "51,444", "raw": "<response>51,444</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "gt", "arm": "removed", "answer": "77,252", "raw": "<response>77,252</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "gt", "arm": "kept", "answer": "breach of agreement", "raw": "<response>breach of agreement</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "gt", "arm": "removed", "answer": "breach of agreement", "raw": "<response>breach of agreement</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "gt", "arm": "kept", "answer": "Simpson's index of diversity: D = 1 - Σ p_i^2", "raw": "<response>Simpson's index of diversity: D = 1 - Σ p_i^2</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "gt", "arm": "removed", "answer": "B.", "raw": "<response>B. </response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "gt", "arm": "kept", "answer": "$7.37", "raw": "<response>$7.37</response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "gt", "arm": "removed", "answer": "10.10", "raw": "<response>10.10</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "gt", "arm": "kept", "answer": "Acknowledgement of ownership", "raw": "<response>Acknowledgement of ownership</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "gt", "arm": "removed", "answer": "Trademark", "raw": "<response>Clear space</response>\n<response>DIAMOND 10</response>\n<response>Trademark</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "gt", "arm": "kept", "answer": "1.4 degrees", "raw": "<response>1.4 degrees</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "gt", "arm": "kept", "answer": "Compliance with Declaration", "raw": "<response>Compliance with Declaration</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "gt", "arm": "removed", "answer": "Non-compliance", "raw": "<response>Non-compliance</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "gt", "arm": "kept", "answer": "$7,950", "raw": "<response>$7,950</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "gt", "arm": "removed", "answer": "$8,100", "raw": "<response>$8,100</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "gt", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "gt", "arm": "kept", "answer": "14626 AVALON DOLTON, IL 60419", "raw": "<response>CATHY MERFRENN BOWES</response>\n<response>14626 AVALON DOLTON, IL 60419</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "gt", "arm": "kept", "answer": "500,500", "raw": "<response>500,500</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "gt", "arm": "kept", "answer": "English", "raw": "<response>English</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "gt", "arm": "removed", "answer": "Reading", "raw": "<response>Reading</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "gt", "arm": "kept", "answer": "S^{\\lambda_{1}-\\lambda_{2}-2}(V) \\otimes (\\Lambda^{2}(V))^{\\otimes\\lambda_{2}+1}", "raw": "<response>S^{\\lambda_{1}-\\lambda_{2}-2}(V) \\otimes (\\Lambda^{2}(V))^{\\otimes\\lambda_{2}+1}</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "gt", "arm": "kept", "answer": "1.4B", "raw": "<response>1.4B</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\nExplanation: The documents do not provide information about a temporary employee with a gross family income of $45,000."}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\nExplanation: The documents do not provide information about a temporary employee with a gross family income of $45,000."}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "gt", "arm": "kept", "answer": "592 minutes", "raw": "<response>592 minutes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "gt", "arm": "removed", "answer": "41 minutes", "raw": "<response>41 minutes</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "gt", "arm": "kept", "answer": "Not permissible", "raw": "<response>Not permissible</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "gt", "arm": "removed", "answer": "Not permissible", "raw": "<response>Not permissible</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "gt", "arm": "kept", "answer": "Production Certification, Material Certification, Test Data", "raw": "<response>Production Certification, Material Certification, Test Data</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "gt", "arm": "removed", "answer": "Manufacturer's instructions", "raw": "<response>Manufacturer's instructions</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "gt", "arm": "kept", "answer": "Training Needs Assessment", "raw": "<response>Training Needs Assessment</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "gt", "arm": "removed", "answer": "2016", "raw": "<response>Training Needs Assessment</response>\n\n<response>Personnel development</response>\n\n<response>2016</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "gt", "arm": "kept", "answer": "precompact neighborhood", "raw": "<response>precompact neighborhood</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "gt", "arm": "removed", "answer": "finite dimension", "raw": "<response>finite dimension</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "gt", "arm": "kept", "answer": "Four years", "raw": "<response>Four years</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "gt", "arm": "kept", "answer": "linear mapping", "raw": "<response>linear mapping</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "gt", "arm": "kept", "answer": "Yes, $1/2$ diameter", "raw": "<response>Yes, $1/2$ diameter</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "gt", "arm": "removed", "answer": "Yes, space defined", "raw": "<response>Yes, space defined</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "gt", "arm": "kept", "answer": "46.175 acres", "raw": "<response>44.98 acres</response>\n\n<response>46.175 acres</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "gt", "arm": "removed", "answer": "44.98 acres", "raw": "<response>44.98 acres</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "gt", "arm": "kept", "answer": "January 10, 2011", "raw": "<response>January 10, 2011</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "gt", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "gt", "arm": "kept", "answer": "0", "raw": "<response>0</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "gt", "arm": "removed", "answer": "It is bounded", "raw": "<response>It is bounded</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "gt", "arm": "kept", "answer": "No", "raw": "<response>No</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "gt", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "gt", "arm": "kept", "answer": "e^(iα/2)sin(β/2)e^(-iγ/2)", "raw": "<response>e^(-iα/2)cos(β/2)e^(-iγ/2)</response>\n<response>e^(iα/2)sin(β/2)e^(-iγ/2)</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "gt", "arm": "kept", "answer": "Unclaimed Dividend: 2,38,48,718.00", "raw": "<response>Total Dividend: 3,71,26,78,290.00</response>\n<response>Unclaimed Dividend: 2,38,48,718.00</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "gt", "arm": "removed", "answer": "Unclaimed Dividend: cannot answer", "raw": "<response>Total Dividend: 3,71,27</response>\n<response>Unclaimed Dividend: cannot answer</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "gt", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "gt", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "gt", "arm": "kept", "answer": "Performance Bond", "raw": "<response>GAB Boxers Relief Fund</response>\n<response>MMA Fighters Welfare Fund</response>\n<response>GAB Boxing Development Fund</response>\n<response>Performance Bond</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "gt", "arm": "kept", "answer": "80%", "raw": "<response>80%</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "gt", "arm": "removed", "answer": "80%", "raw": "<response>80%</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "gt", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "gt", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "gt", "arm": "kept", "answer": "0.1 hertz", "raw": "<response>0.1 hertz</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "gt", "arm": "kept", "answer": "1:21-CV-03351", "raw": "<response>Yes</response>\n<response>1:21-CV-03351</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "gt", "arm": "removed", "answer": "Yes, case number is not provided", "raw": "<response>Yes, case number is not provided</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "gt", "arm": "kept", "answer": "$688", "raw": "<response>$688</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "gt", "arm": "kept", "answer": "Equifax owns Certegy", "raw": "<response>Equifax owns Certegy</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "gt", "arm": "removed", "answer": "Equifax acquired assets from Certegy.", "raw": "<response>Equifax acquired assets from Certegy.</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "gt", "arm": "kept", "answer": "0.099", "raw": "<response>0.099</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "gt", "arm": "kept", "answer": "cosheaf", "raw": "<response>cosheaf</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "gt", "arm": "removed", "answer": "Chern classes", "raw": "<response>Chern classes</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "gt", "arm": "kept", "answer": "Erratic behavior", "raw": "<response>Erratic behavior</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "gt", "arm": "removed", "answer": "Erratic behavior", "raw": "<response>Erratic behavior</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "gt", "arm": "kept", "answer": "September 13, 2036, Chestnut Hill, MA", "raw": "<response>September 9, 2023, Columbus, OH</response>\n<response>September 7, 2024, Chestnut Hill, MA</response>\n<response>September 15, 2035, Columbus, OH</response>\n<response>September 13, 2036, Chestnut Hill, MA</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "gt", "arm": "removed", "answer": "September 18, 2027, Chestnut Hill, MA", "raw": "<response>September 15, 2035, Columbus, OH</response>\n<response>September 13, 2036, Chestnut Hill, MA</response>\n<response>September 19, 2026, Columbus, OH</response>\n<response>September 18, 2027, Chestnut Hill, MA</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "gt", "arm": "kept", "answer": "1796 ft", "raw": "<response>Onny, Camlad</response>\n<response>1796 ft</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "gt", "arm": "removed", "answer": "517m", "raw": "<response>Rea Brook, Burford Brook</response>\n\n<response>517m</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "gt", "arm": "kept", "answer": "3017158592, 3126266799, 2678310333", "raw": "<response>3017158592, 3126266799, 2678310333</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "gt", "arm": "kept", "answer": "$\\frac{x^{2}-x+2}{2}$", "raw": "<response> $\\frac{x^{2}-x+2}{2}$ </response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "gt", "arm": "kept", "answer": "Three", "raw": "<response>Three</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "gt", "arm": "removed", "answer": "three", "raw": "<response>three</response>"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "tesseract", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "tesseract", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "tesseract", "arm": "kept", "answer": "guarantees pmin", "raw": "<response>minimum density pmin</response>\n<response>guarantees pmin</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>max(T'(jw)) ~ 1</response>\n\n<response>Lemma 7 guarantees max density ~ 1</response>\n\n<response>max|S(jw)| is small</response>\n\n<response>converse is also true</response>\n\n<response>no</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "tesseract", "arm": "kept", "answer": "Denied as moot", "raw": "<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Granted in part, denied in part</response>\n\n<response>Denied as moot</response>"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "tesseract", "arm": "removed", "answer": "Denied", "raw": "<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response>Denied</response>\n\n<response"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "tesseract", "arm": "kept", "answer": "Direct Link, Profile Filtration", "raw": "<response>Direct Link, Profile Filtration</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "tesseract", "arm": "removed", "answer": "Mobile", "raw": "<response>Internet</response>\n<response>Mobile</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "tesseract", "arm": "kept", "answer": "100", "raw": "<response>300</response>\n\n<response>75</response>\n\n<response>75</response>\n\n<response>300</response>\n\n<response>75</response>\n\n<response>25</response>\n\n<response>2</response>\n\n<response>100</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "tesseract", "arm": "kept", "answer": "Iowa Code § 719.1(1)(a)", "raw": "<response>Iowa Code § 719.1(1)(a)</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "tesseract", "arm": "removed", "answer": "Iowa Code § 719.1(1)", "raw": "<response>Iowa Code § 719.1(1)</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "tesseract", "arm": "kept", "answer": "cblair@diversinet.com", "raw": "<response>Charles Blair</response>\n<response>cblair@diversinet.com</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "tesseract", "arm": "kept", "answer": "Sobolev-Gagliardo—Nirenberg", "raw": "<response>Sobolev-Gagliardo—Nirenberg</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "tesseract", "arm": "removed", "answer": "Isoperimetric inequality is implied by the Brunn-Minkowski theorem.", "raw": "<response>Isoperimetric inequality is implied by the Brunn-Minkowski theorem.</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "tesseract", "arm": "kept", "answer": "accrued interest", "raw": "<response>accrued interest</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "tesseract", "arm": "removed", "answer": "accrued interest", "raw": "<response>accrued interest</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "tesseract", "arm": "kept", "answer": "$195", "raw": "<response>$195</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "tesseract", "arm": "removed", "answer": "None specified", "raw": "<response>None specified</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "tesseract", "arm": "kept", "answer": "318 Woodrun Drive", "raw": "<response>318 Woodrun Drive</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "tesseract", "arm": "removed", "answer": "567 Arbor Drive", "raw": "<response>567 Arbor Drive</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "tesseract", "arm": "kept", "answer": "Brown's Home", "raw": "<response>Brown's Home</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "tesseract", "arm": "kept", "answer": "28 U.S.C. §§ 1343, 1367", "raw": "<response>42 U.S.C. §§ 1983, 1985, 1986</response>\n<response>28 U.S.C. §§ 1343, 1367</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "tesseract", "arm": "kept", "answer": "2000 48%", "raw": "<response>2000 48%</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "tesseract", "arm": "removed", "answer": "2011 20%", "raw": "<response>2011 20%</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "tesseract", "arm": "kept", "answer": "Contextual-only", "raw": "<response>Contextual-only</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "tesseract", "arm": "removed", "answer": "Contextual-only", "raw": "<response>Contextual-only</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "tesseract", "arm": "kept", "answer": "no", "raw": "<response>personal services, office expense, supplies, materials, travel</response>\n<response>expenses incurred by Governor-elect</response>\n<response>cannot answer</response>\n<response>inaugural events, transition expenses</response>\n<response>cannot answer</response>\n<response>no</response>\n<response>no</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "tesseract", "arm": "removed", "answer": "180 days", "raw": "<response>Transition and Inauguration</response>\n<response>Restrictions apply</response>\n<response>Private donations</response>\n<response>Not necessary</response>\n<response>Yes, with restrictions</response>\n<response>Special committee</response>\n<response>180 days</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "tesseract", "arm": "kept", "answer": "Unemployment increases, price levels slow", "raw": "<response>Unemployment increases, price levels slow</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "tesseract", "arm": "removed", "answer": "Increases", "raw": "<response>Increases</response>\n<response>Increases</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "tesseract", "arm": "kept", "answer": "57 mil", "raw": "<response>57 mil</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "tesseract", "arm": "kept", "answer": "0.0255", "raw": "<response>0.0255</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "tesseract", "arm": "kept", "answer": "10 Working Days", "raw": "<response>10 Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "tesseract", "arm": "removed", "answer": "Thirty days", "raw": "<response>Thirty days</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "tesseract", "arm": "kept", "answer": "3.005", "raw": "<response>3.005</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "tesseract", "arm": "kept", "answer": "84.5", "raw": "<response>84.5</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "tesseract", "arm": "kept", "answer": "Shropshire", "raw": "<response>Volcanic rocks, Olivine-dolerite</response>\n<response>Pontesford Hill</response>\n<response>Ordovician rocks</response>\n<response>Pontesford Shales</response>\n<response>Western Longmyndian</response>\n<response>Bayston—Oakswood Group</response>\n<response>Carboniferous, Triassic</response>\n<response>Shropshire—Cheshire Plain</response>\n<response>Shropshire</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "tesseract", "arm": "removed", "answer": "Shropshire coalfields, Shropshire", "raw": "<response>Coal Measures, Triassic rocks</response>\n<response>Pontesford Hill, Shropshire</response>\n<response>Shropshire coalfields, Shropshire</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "tesseract", "arm": "kept", "answer": "free module", "raw": "<response>free module</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "tesseract", "arm": "removed", "answer": "Vector space", "raw": "<response>Vector space</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "tesseract", "arm": "kept", "answer": "0.1 to 5 hertz", "raw": "<response>0.1 to 5 hertz</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "tesseract", "arm": "kept", "answer": "Freedom of Information Act", "raw": "<response>Freedom of Information Act</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "tesseract", "arm": "removed", "answer": "Constitutional", "raw": "<response>Constitutional</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "tesseract", "arm": "kept", "answer": "375,000", "raw": "<response>248,607</response>\n<response>42,100</response>\n<response>2,000</response>\n<response>375,000</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "tesseract", "arm": "kept", "answer": "Negative consequences", "raw": "<response>Increased illnesses</response>\n<response>Heat waves</response>\n<response>More frequent</response>\n<response>Droughts</response>\n<response>Extreme storms</response>\n<response>Damage crops</response>\n<response>Higher costs</response>\n<response>Lyme disease</response>\n<response>Disruptions</response>\n<response>Thrive businesses</response>\n<response>Negative consequences</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "tesseract", "arm": "removed", "answer": "Food insecurity", "raw": "<response>Sea level rise</response>\n<response>Extreme weather</response>\n<response>Food shortages</response>\n<response>Water scarcity</response>\n<response>Displacement</response>\n<response>Heatwaves</response>\n<response>Droughts</response>\n<response>Loss of biodiversity</response>\n<response>Increased disease</response>\n<response>Food insecurity</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "tesseract", "arm": "kept", "answer": "12.79%", "raw": "<response>12.79%</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "tesseract", "arm": "kept", "answer": "n + 1", "raw": "<response>n + 1</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "tesseract", "arm": "kept", "answer": "Not just", "raw": "<response>Goal-oriented</response>\n<response>Belonging</response>\n<response>Encouragement</response>\n<response>Confidence</response>\n<response>Positive habits</response>\n<response>Adolescence</response>\n<response>Significant</response>\n<response>Liked</response>\n<response>Risky behaviour</response>\n<response>Not just</response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "tesseract", "arm": "kept", "answer": "20 CV 007386", "raw": "<response>20 CV 006281</response>\n<response>20 CV 007005</response>\n<response>20 CV 007386</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "tesseract", "arm": "removed", "answer": "20CV006281", "raw": "<response>20CV006281</response>"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "tesseract", "arm": "kept", "answer": "API", "raw": "<response>UserID#</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>Boxlot</response>\n\n<response>theglobe</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</response>\n\n<response>API</"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "tesseract", "arm": "removed", "answer": "Boxlot-operated back-end administration tools", "raw": "<response>Boxlot-operated back-end administration tools</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "tesseract", "arm": "kept", "answer": "45 days", "raw": "<response>45 days</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "tesseract", "arm": "kept", "answer": "Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler", "raw": "<response>Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "tesseract", "arm": "removed", "answer": "Wolff v. Richman", "raw": "<response>Smith v. Winter</response>\n<response>Wolff v. Richman</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "tesseract", "arm": "kept", "answer": "operations", "raw": "<response>treatment</response>\n<response>payment</response>\n<response>operations</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "tesseract", "arm": "removed", "answer": "fundraising communications", "raw": "<response>administer health benefits</response>\n<response>health care operations</response>\n<response>pay claims</response>\n<response>determine eligibility</response>\n<response>coordinate coverage</response>\n<response>quality assessment</response>\n<response>clinical guidelines</response>\n<response>appointment reminders</response>\n<response>treatment alternatives</response>\n<response>fundraising communications</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "tesseract", "arm": "kept", "answer": "inner product", "raw": "<response>inner product</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "tesseract", "arm": "removed", "answer": "group homomorphism", "raw": "<response>group homomorphism</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "tesseract", "arm": "kept", "answer": "$27,600", "raw": "<response>$27,600</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "tesseract", "arm": "kept", "answer": "£2,764.55", "raw": "<response>£2,764.55</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "tesseract", "arm": "kept", "answer": "Eligible", "raw": "<response>Public Records Act Settlement</response>\n<response>Compliance</response>\n<response>Monitoring</response>\n<response>Objecting</response>\n<response>Opt-out</response>\n<response>Class action</response>\n<response>Settlement approval</response>\n<response>Benefits</response>\n<response>Eligible</response>\n<response>Class Members</response>\n<response>Benefits</response>\n<response>Eligible</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "tesseract", "arm": "removed", "answer": "Eligibility", "raw": "<response>Public Records Act Settlement</response>\n<response>Compliance</response>\n<response>Monitoring</response>\n<response>Objecting</response>\n<response>Opt-out</response>\n<response>Class action</response>\n<response>Settlement approval</response>\n<response>Benefits</response>\n<response>Eligibility</response>\n<response>Class Members</response>\n<response>Benefits</response>\n<response>Eligibility</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "tesseract", "arm": "kept", "answer": "$150 + $250", "raw": "<response>$150 + $250</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "tesseract", "arm": "removed", "answer": "$875 + $150 + $250", "raw": "<response>$875 + $150 + $250</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "tesseract", "arm": "kept", "answer": "Price", "raw": "<response>Replacement</response>\n<response>Refund</response>\n<response>Independent</response>\n<response>Lab</response>\n<response>Party</response>\n<response>Quantity</response>\n<response>Defects</response>\n<response>Period</response>\n<response>Order</response>\n<response>Price</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "tesseract", "arm": "removed", "answer": "Compliance", "raw": "<response>Compliance program</response>\n<response>Internal controls</response>\n<response>cGMP-approved</response>\n<response>Manufacturing</response>\n<response>Quality Agreement</response>\n<response>Applicable laws</response>\n<response>Compliance</response>\n<response>Reasonable commercial efforts</response>\n<response>Certificates of analysis</response>\n<response>Quality Agreement</response>\n<response>Applicable laws</response>\n<response>Quality Agreement</response>\n<response>Compliance</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "tesseract", "arm": "kept", "answer": "56%", "raw": "<response>56%</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "tesseract", "arm": "kept", "answer": "Immediately return", "raw": "<response>Immediately return</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "tesseract", "arm": "removed", "answer": "Notify Sutro", "raw": "<response>Notify Sutro</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "tesseract", "arm": "kept", "answer": "pi(ω1, ..., ωn)", "raw": "<response>pi(ω1, ..., ωn)</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "tesseract", "arm": "removed", "answer": "p_j = ω_1^j + ... + ω_n^j", "raw": "<response>p_j = ω_1^j + ... + ω_n^j</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "tesseract", "arm": "kept", "answer": "Financial", "raw": "<response>Financial</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "tesseract", "arm": "removed", "answer": "cost savings", "raw": "<response>cost savings</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "tesseract", "arm": "kept", "answer": "no, nj", "raw": "<response>no, nj</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "tesseract", "arm": "removed", "answer": "h r > n", "raw": "<response>h r > n</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "tesseract", "arm": "kept", "answer": "fertilizers: 240, pesticides: 282", "raw": "<response>522</response>\n<response>fertilizers: 240, pesticides: 282</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "tesseract", "arm": "kept", "answer": "November 30", "raw": "<response>November 30</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "tesseract", "arm": "removed", "answer": "60 days", "raw": "<response>60 days</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "tesseract", "arm": "kept", "answer": "Media/Services", "raw": "<response>Media/Services</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "tesseract", "arm": "removed", "answer": "Media/Services Advertising", "raw": "<response>Media/Services Advertising</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "tesseract", "arm": "kept", "answer": "C6H12O6", "raw": "<response>C6H12O6</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "tesseract", "arm": "kept", "answer": "Proceeds on hand, Proceeds receivable, Deposits in transit, Certificates of deposit, Proceeds due consignors, Unpaid expense items", "raw": "<response>Proceeds on hand, Proceeds receivable, Deposits in transit, Certificates of deposit, Proceeds due consignors, Unpaid expense items</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "tesseract", "arm": "removed", "answer": "Investment assets", "raw": "<response>Investment assets</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "tesseract", "arm": "kept", "answer": "California", "raw": "<response>California</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "tesseract", "arm": "removed", "answer": "California", "raw": "<response>California</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "tesseract", "arm": "kept", "answer": "960.00 + 875.00 + 535.00 + 99.82 + 328.99 + 929.81", "raw": "<response>960.00 + 875.00 + 535.00 + 99.82 + 328.99 + 929.81</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "tesseract", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "tesseract", "arm": "kept", "answer": "grey", "raw": "<response>grey</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "tesseract", "arm": "removed", "answer": "grey", "raw": "<response>grey</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "tesseract", "arm": "kept", "answer": "number of officers, nature of crime, possibility of being armed", "raw": "<response>no</response>\n\n<response>number of officers, nature of crime, possibility of being armed</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "tesseract", "arm": "removed", "answer": "Erratic behavior, suspicious movements, need for immediate action", "raw": "<response>Unreasonable</response>\n\n<response>Erratic behavior, suspicious movements, need for immediate action</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "tesseract", "arm": "kept", "answer": "2%", "raw": "<response>2%</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "tesseract", "arm": "removed", "answer": "0.5%", "raw": "<response>0.5%</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "tesseract", "arm": "kept", "answer": "Table 3", "raw": "<response>Table 3</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "tesseract", "arm": "kept", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "tesseract", "arm": "removed", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "tesseract", "arm": "kept", "answer": "Duffie v. City of Lincoln", "raw": "<response>Yes, based on assessment</response>\n<response>Duffie v. City of Lincoln</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "tesseract", "arm": "removed", "answer": "Yes, video", "raw": "<response>Yes, video</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "tesseract", "arm": "kept", "answer": "h/2π", "raw": "<response>h/2π</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "tesseract", "arm": "kept", "answer": "$210", "raw": "<response>$210</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "tesseract", "arm": "kept", "answer": "December 21, 2017", "raw": "<response>December 21, 2017</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "tesseract", "arm": "removed", "answer": "December 22, 2017", "raw": "<response>December 22, 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "tesseract", "arm": "kept", "answer": "Group Insurance Commission, P.O. Box 8747, Boston, MA 02114-0998", "raw": "<response>Group Insurance Commission, P.O. Box 8747, Boston, MA 02114-0998</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "tesseract", "arm": "removed", "answer": "111 East Wacker Drive", "raw": "<response>111 East Wacker Drive</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "tesseract", "arm": "kept", "answer": "Resistance", "raw": "<response>Ohm's Law</response>\n\n<response>V = R x I</response>\n\n<response>Current</response>\n\n<response>Resistance</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "tesseract", "arm": "removed", "answer": "R = V/I", "raw": "<response>Directly proportional</response>\n\n<response>Voltage</response>\n\n<response>Resistance</response>\n\n<response>Current</response>\n\n<response>U = I * R</response>\n\n<response>I = V/R</response>\n\n<response>R = V/I</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "tesseract", "arm": "kept", "answer": "Legal guidance", "raw": "<response>Legal guidance</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "tesseract", "arm": "removed", "answer": "Interpreting patent laws", "raw": "<response>Interpreting patent laws</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "tesseract", "arm": "kept", "answer": "Try Work", "raw": "<response>Try Work</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "tesseract", "arm": "removed", "answer": "Try Work", "raw": "<response>Try Work</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "tesseract", "arm": "kept", "answer": "High", "raw": "<response>92.02%</response>\n\n<response>High</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "tesseract", "arm": "kept", "answer": "38 vs 6", "raw": "<response>38 vs 6</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "tesseract", "arm": "kept", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "tesseract", "arm": "removed", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "tesseract", "arm": "kept", "answer": "100%", "raw": "<response>100%</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "tesseract", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "tesseract", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "tesseract", "arm": "kept", "answer": "The New Existence of Man upon the Earth; Part 1, 1d.", "raw": "<response>The New Existence of Man upon the Earth; Part 1, 1d.</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "tesseract", "arm": "removed", "answer": "Yes, it is implied", "raw": "<response>Yes, it is implied</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>R7B</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "tesseract", "arm": "removed", "answer": "55 feet", "raw": "<response>55 feet</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "tesseract", "arm": "kept", "answer": "THE ART OF PLAIN TALK", "raw": "<response>THE ART OF PLAIN TALK</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "tesseract", "arm": "kept", "answer": "J/I = (a)", "raw": "<response> J/I = (a) </response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "tesseract", "arm": "removed", "answer": "Principal ideal", "raw": "<response>Principal ideal</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "tesseract", "arm": "kept", "answer": "Cisco 2821, Cisco 7206VXR", "raw": "<response>Transport Service</response>\n<response>Access and Delivery Service, Transport Service</response>\n<response>Transport Hyper Text Transfer Protocol (HTTP)</response>\n<response>Internet Protocol (IP) v4 transitioning to v6</response>\n<response>IP Security (IPSEC)</response>\n<response>Transport Control Protocol (TCP)</response>\n<response>Cisco Catalyst 6500, 24-port GigE Mod</response>\n<response>Cisco 2821, Cisco 7206VXR</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "tesseract", "arm": "removed", "answer": "Configuration Control, Program/Project Management, Organizational Network Management, Time Management", "raw": "<response>Global Network</response>\n<response>Configuration Control, Program/Project Management, Organizational Network Management, Time Management</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "tesseract", "arm": "kept", "answer": "23.81%", "raw": "<response>23.81%</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "tesseract", "arm": "kept", "answer": "Block 397", "raw": "<response>Block 397</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "tesseract", "arm": "removed", "answer": "$6.96", "raw": "<response>Hammond</response>\n\n<response>$6.96</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "tesseract", "arm": "kept", "answer": "Z = pX + ε", "raw": "<response>Z = pX + ε</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "tesseract", "arm": "removed", "answer": "Yt = Xt + εt", "raw": "<response>Yt = Xt + εt</response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "tesseract", "arm": "kept", "answer": "23.0%", "raw": "<response>23.0%</response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>Total Program Costs: $93,383</response>\n<response>Other: Food</response>\n<response>Other: Incentives</response>\n<response>Other: Telephone</response>\n<response>cannot answer</response>"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "tesseract", "arm": "removed", "answer": "Personnel, Staff Mileage, Office Supplies, Pre-Natal/Diagnostic Services, Marketing & Media Activities, Participant Education, Participant Support, Equipment, Other: Formula, Other: Diapers", "raw": "<response>Total program costs: $200,000</response>\n<response>Personnel, Staff Mileage, Office Supplies, Pre-Natal/Diagnostic Services, Marketing & Media Activities, Participant Education, Participant Support, Equipment, Other: Formula, Other: Diapers</response>"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "tesseract", "arm": "kept", "answer": "$2,200", "raw": "<response>K-6 Team Facilitators: cannot answer</response>\n\n<response>K-12 (Special Areas): cannot answer</response>\n\n<response>2017-2018: cannot answer</response>\n\n<response>2018-2019: cannot answer</response>\n\n<response>$2,200</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "tesseract", "arm": "removed", "answer": "K-12 (Special Areas) stipend is not mentioned in the provided documents, but K-6 Team Facilitators stipend is $1,257.", "raw": "<response>K-12 (Special Areas) stipend is not mentioned in the provided documents, but K-6 Team Facilitators stipend is $1,257.</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "tesseract", "arm": "kept", "answer": "ar < 3AD", "raw": "<response>ar < 3AD</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "tesseract", "arm": "kept", "answer": "Necessary", "raw": "<response>Necessary</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "tesseract", "arm": "kept", "answer": "53%", "raw": "<response>53%</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "It seems like the provided documents are not relevant to the question about variable cost as a percentage of sales for Product 2 in the example provided for Wonderfood. \n\nHowever, I can try to find some relevant information. \n\nUnfortunately, the provided documents do not contain any information about variable costs or sales for Product 2 in the example provided for Wonderfood.\n\n<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "tesseract", "arm": "kept", "answer": "g|g=1", "raw": "<response>€|€=1</response>\n<response>€|€=1</response>\n<response>g|g=1</response>\n<response>g|g=1</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "tesseract", "arm": "kept", "answer": "I cannot verify the information in the provided documents as they appear to be incomplete and contain unclear text.", "raw": "I cannot verify the information in the provided documents as they appear to be incomplete and contain unclear text."}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "tesseract", "arm": "removed", "answer": "I cannot verify the information in the provided documents as they appear to be incomplete and contain unclear text.", "raw": "I cannot verify the information in the provided documents as they appear to be incomplete and contain unclear text."}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "tesseract", "arm": "kept", "answer": "max{|u(0)|, |u(1)|}", "raw": "<response>max{|u(0)|, |u(1)|}</response>"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "tesseract", "arm": "removed", "answer": "Zero", "raw": "<response>Zero</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "tesseract", "arm": "kept", "answer": "Prosecutorial discretion", "raw": "<response>Enforcement varies</response>\n<response>State laws apply</response>\n<response>Primary state enforcement</response>\n<response>Robust state enforcement</response>\n<response>Challenging regulatory structure</response>\n<response>Prosecutorial discretion</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "tesseract", "arm": "removed", "answer": "Enforcement", "raw": "<response>Enforcement</response>\n<response>Regulation</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n<response>Preemption</response>\n<response>Enforcement</response>\n"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "tesseract", "arm": "kept", "answer": "children", "raw": "<response>children</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "tesseract", "arm": "removed", "answer": "children", "raw": "<response>children</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "tesseract", "arm": "kept", "answer": "$0.001", "raw": "<response>$0.001</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "tesseract", "arm": "kept", "answer": "antisymmetric", "raw": "<response>antisymmetric</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "tesseract", "arm": "removed", "answer": "isomorphic", "raw": "<response>isomorphic</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "tesseract", "arm": "kept", "answer": "ASTM D4833", "raw": "<response>242</response>\n<response>ASTM D4833</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "tesseract", "arm": "removed", "answer": "sums", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>partition elements F_n</response>\n\n<response>sums</response>"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "tesseract", "arm": "kept", "answer": "Greenhouse gases", "raw": "<response>Greenhouse gases</response>"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "tesseract", "arm": "removed", "answer": "Greenhouse gases", "raw": "<response>Greenhouse gases</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "tesseract", "arm": "kept", "answer": "90%", "raw": "<response>$75,000</response>\n<response>300%</response>\n<response>90%</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "tesseract", "arm": "removed", "answer": "Client growth: 11,111 times", "raw": "<response>Initial value: $75,000</response>\n<response>Personnel growth: 556 times</response>\n<response>Client growth: 11,111 times</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "tesseract", "arm": "kept", "answer": "economic devastation", "raw": "<response>loss of business</response>\n<response>retailer loss</response>\n<response>customer loss</response>\n<response>farmer loss</response>\n<response>economic devastation</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "tesseract", "arm": "removed", "answer": "Criminal investigations", "raw": "<response>Financial losses</response>\n<response>Market removal</response>\n<response>Food recalls</response>\n<response>Regulatory investigations</response>\n<response>Criminal investigations</response>"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>u(x°) > u(x)</response>\n\n<response>0</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "tesseract", "arm": "removed", "answer": "u(x°) > 0", "raw": "<response>u(x°) > 0</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "tesseract", "arm": "kept", "answer": "playing", "raw": "<response>playing</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "tesseract", "arm": "removed", "answer": "playing", "raw": "<response>playing</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "tesseract", "arm": "kept", "answer": "9", "raw": "<response>9</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "tesseract", "arm": "removed", "answer": "5", "raw": "<response>5</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "tesseract", "arm": "kept", "answer": "51,444.00", "raw": "<response>51,444.00</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "tesseract", "arm": "kept", "answer": "breach of agreement", "raw": "<response>breach of agreement</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "tesseract", "arm": "removed", "answer": "breach of agreement", "raw": "<response>breach of agreement</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "tesseract", "arm": "kept", "answer": "Simpson's index of diversity: D= 1-2 p", "raw": "<response>Simpson's index of diversity: D= 1-2 p</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "tesseract", "arm": "kept", "answer": "$12.89", "raw": "<response>$12.89</response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "tesseract", "arm": "removed", "answer": "7.37", "raw": "<response>7.37</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "tesseract", "arm": "kept", "answer": "Notice of ownership", "raw": "<response>Notice of ownership</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "tesseract", "arm": "removed", "answer": "Enough contrast", "raw": "<response>Clear space</response>\n<response>Art</response>\n<response>Contrast</response>\n<response>Busy background</response>\n<response>Enough contrast</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "tesseract", "arm": "kept", "answer": "1.4°F", "raw": "<response>1.4°F</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "tesseract", "arm": "kept", "answer": "Compliance Monitoring Section 9", "raw": "<response>Compliance Monitoring Section 9</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "tesseract", "arm": "removed", "answer": "Foreclosure or deed in lieu of foreclosure", "raw": "<response>Foreclosure or deed in lieu of foreclosure</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "tesseract", "arm": "kept", "answer": "$5,250", "raw": "<response>$5,250</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "tesseract", "arm": "removed", "answer": "Total: $7,680", "raw": "<response>Kits: $5,250</response>\n<response>Replacement parts: $900</response>\n<response>Design budget: $1,500</response>\n<response>FAA registration: $30</response>\n<response>Total: $7,680</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "tesseract", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "tesseract", "arm": "kept", "answer": "14626 AVALON DOLTON, IL 60419", "raw": "<response>CATHY McFERREN BOWES</response>\n<response>14626 AVALON DOLTON, IL 60419</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "tesseract", "arm": "kept", "answer": "500,500", "raw": "<response>500,500</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "tesseract", "arm": "removed", "answer": "Sum of first 1000 integers is 499500.", "raw": "<response>Sum of first 1000 integers is 499500.</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "tesseract", "arm": "kept", "answer": "English", "raw": "<response>English</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "tesseract", "arm": "removed", "answer": "My Fearless Learning Habit", "raw": "<response>My Fearless Learning Habit</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "tesseract", "arm": "kept", "answer": "0", "raw": "<response>0</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "tesseract", "arm": "kept", "answer": "Eligible", "raw": "<response>Eligible</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "tesseract", "arm": "removed", "answer": "400%", "raw": "<response>400%</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "tesseract", "arm": "kept", "answer": "592 minutes", "raw": "<response>592 minutes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "tesseract", "arm": "kept", "answer": "Not Permissible", "raw": "<response>Not Permissible</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "tesseract", "arm": "removed", "answer": "Not Permitted", "raw": "<response>Not Permitted</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "tesseract", "arm": "kept", "answer": "Raw Materials: Density, Melt Index, Thickness", "raw": "<response>Raw Materials: Density, Melt Index, Thickness</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "tesseract", "arm": "removed", "answer": "Raw Materials: Density, Melt Index, Thickness", "raw": "<response>Raw Materials: Density, Melt Index, Thickness</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "tesseract", "arm": "kept", "answer": "2016", "raw": "<response>Training Needs Assessment</response>\n\n<response>Personnel development</response>\n\n<response>2017</response>\n\n<response>Training</response>\n\n<response>2016</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "tesseract", "arm": "kept", "answer": "Numerical dimension", "raw": "<response>Numerical dimension</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "tesseract", "arm": "kept", "answer": "Four years", "raw": "<response>Four years</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "tesseract", "arm": "kept", "answer": "2", "raw": "<response>2</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "tesseract", "arm": "kept", "answer": "1/2", "raw": "<response>1/2</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "tesseract", "arm": "removed", "answer": "Yes, clear space", "raw": "<response>Yes, clear space</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "tesseract", "arm": "kept", "answer": "44.98 acres", "raw": "<response>44.98 acres</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "tesseract", "arm": "removed", "answer": "44.98 acres", "raw": "<response>44.98 acres</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "tesseract", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "tesseract", "arm": "kept", "answer": "January 10, 2011", "raw": "<response>January 10, 2011</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "tesseract", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>0 < A(n) < 1</response>\n\n<response>A(n) > an</response>\n\n<response>n = A(n)</response>\n\n<response>o(A) = 1</response>\n\n<response>o(A) = 0</response>\n\n<response>o(A) = 1</response>\n\n<response>o(A) = 1</response>\n\n<response>cannot answer</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "tesseract", "arm": "removed", "answer": "non-negative", "raw": "<response>non-negative</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "tesseract", "arm": "kept", "answer": "cos(β/2), e^(iα/2)sin(β/2)", "raw": "<response>cos(β/2), e^(iα/2)sin(β/2)</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "tesseract", "arm": "kept", "answer": "Unclaimed dividend as of 31/03/2007: 2,38,48,718", "raw": "<response>Total dividend declared for 2002-03: 3,71,26,78,290</response>\n<response>Unclaimed dividend as of 31/03/2007: 2,38,48,718</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\nHowever, looking at the Dividend History, we can see that for the year 2002-03, the Dividend Total is not mentioned, but for the year 2007, the Dividend Total is Rs. 1364"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "tesseract", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "tesseract", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "tesseract", "arm": "kept", "answer": "GAB Boxers Relief Fund", "raw": "<response>GAB Boxers Relief Fund</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "tesseract", "arm": "kept", "answer": "0.1 Hz", "raw": "<response>0.1 Hz</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "tesseract", "arm": "removed", "answer": "0.111 Hz", "raw": "<response>0.111 Hz</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "tesseract", "arm": "kept", "answer": "1:21-CV-03351", "raw": "<response>Yes</response>\n\n<response>1:21-CV-03351</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "tesseract", "arm": "kept", "answer": "$216", "raw": "<response>$216</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "tesseract", "arm": "kept", "answer": "Parent-Subsidiary", "raw": "<response>Parent-Subsidiary</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "tesseract", "arm": "removed", "answer": "License agreement", "raw": "<response>License agreement</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "tesseract", "arm": "kept", "answer": "12.7%", "raw": "<response>12.7%</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>$1,257,000.00</response>\n\n<response>cannot answer</response>\n\n<response>1.0%</response>\n\n<response>170,324</response>\n\n<response>170,324</response>\n\n<response>1.0%</response>\n\n<response>476,907</response>\n\n<response>2.8%</response>\n\n<response>cannot answer</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "tesseract", "arm": "kept", "answer": "vector bundle", "raw": "<response>vector bundle</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "tesseract", "arm": "removed", "answer": "vector bundle", "raw": "<response>vector bundle</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "tesseract", "arm": "kept", "answer": "Reasonable suspicion", "raw": "<response>Reasonable suspicion</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "tesseract", "arm": "removed", "answer": "Reasonable suspicion", "raw": "<response>Reasonable suspicion</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "tesseract", "arm": "kept", "answer": "September 18, 2027, Chestnut Hill, MA", "raw": "<response>September 9, 2023, Columbus, OH</response>\n<response>September 7, 2024, Chestnut Hill, MA</response>\n<response>September 19, 2026, Columbus, OH</response>\n<response>September 18, 2027, Chestnut Hill, MA</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "tesseract", "arm": "removed", "answer": "September 13, 2036, Chestnut Hill, MA", "raw": "<response>September 19, 2026, Columbus, OH</response>\n<response>September 18, 2027, Chestnut Hill, MA</response>\n<response>September 15, 2035, Columbus, OH</response>\n<response>September 13, 2036, Chestnut Hill, MA</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "tesseract", "arm": "kept", "answer": "1796 ft", "raw": "<response>Onny, Camlad</response>\n<response>1796 ft</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "tesseract", "arm": "removed", "answer": "1696 ft", "raw": "<response>Severn, Teme</response>\n<response>1696 ft</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "tesseract", "arm": "kept", "answer": "301 715 8592, 312 626 6799, 267 831 0333", "raw": "<response>301 715 8592, 312 626 6799, 267 831 0333</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "tesseract", "arm": "kept", "answer": "5 + (r-1)4 + 1", "raw": "<response>5 + (r-1)4 + 1</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "tesseract", "arm": "kept", "answer": "Three", "raw": "<response>Three</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "paddle_vl", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "paddle_vl", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "paddle_vl", "arm": "kept", "answer": "Lemma 7", "raw": "<response>non-empty R'</response>\n<response>Lemma 7</response>"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\nHowever, based on the information provided, it seems that the motions filed by Jacob Queern on April 6, 2021, are not mentioned in the retrieved documents. The documents only mention motions filed by Jacob Queern on August 9, 2021, and September 29, 2021. \n\nTo answer the original question, we would need more information or documents related to the motions filed by Jacob Queern on April 6, 2021."}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>\n\nHowever, based on the information provided, it seems that the motions filed by Jacob Queern on April 6, 2021, are not mentioned in the documents. The earliest motions mentioned in the documents are from August 2021. \n\nTo answer the original question, we would need more information or documents related to April 6, 2021."}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "paddle_vl", "arm": "kept", "answer": "1830 Finch Ave. W, Toronto M3N 1M8", "raw": "<response>1830 Finch Ave. W, Toronto M3N 1M8</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "paddle_vl", "arm": "kept", "answer": "Mobile App", "raw": "<response>Website</response>\n<response>Mobile App</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "paddle_vl", "arm": "kept", "answer": "300 + 300 + 75", "raw": "<response>300 + 300 + 75</response>"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "paddle_vl", "arm": "kept", "answer": "wedge", "raw": "<response>domega_i</response>\n\n<response>minus</response>\n\n<response>sum</response>\n\n<response>wedge</response>"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "paddle_vl", "arm": "removed", "answer": "wedge", "raw": "<response>domega_i</response>\n\n<response>minus</response>\n\n<response>sum</response>\n\n<response>wedge</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "paddle_vl", "arm": "kept", "answer": "Iowa Code § 719.1(1)(a)", "raw": "<response>Iowa Code § 719.1(1)(a)</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "paddle_vl", "arm": "removed", "answer": "Iowa Code § 719.1(1)", "raw": "<response>Iowa Code § 719.1(1)</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "paddle_vl", "arm": "kept", "answer": "cblair@diversinet.com", "raw": "<response>Charles Blair</response>\n<response>cblair@diversinet.com</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "paddle_vl", "arm": "kept", "answer": "Isoperimetric inequality", "raw": "<response>Isoperimetric inequality</response>"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "paddle_vl", "arm": "removed", "answer": "Isoperimetric inequality", "raw": "<response>Isoperimetric inequality</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "paddle_vl", "arm": "kept", "answer": "accrued interest", "raw": "<response>accrued interest</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "paddle_vl", "arm": "removed", "answer": "Prepayment premium", "raw": "<response>Prepayment premium</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "paddle_vl", "arm": "kept", "answer": "$195", "raw": "<response>$195</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "paddle_vl", "arm": "kept", "answer": "$343,401", "raw": "<response>$343,401</response>"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "paddle_vl", "arm": "removed", "answer": "$155,715", "raw": "<response>$155,715</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "paddle_vl", "arm": "kept", "answer": "318 Woodrun Drive", "raw": "<response>318 Woodrun Drive</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "paddle_vl", "arm": "kept", "answer": "Below 3 hertz", "raw": "<response>Below 3 hertz</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "paddle_vl", "arm": "removed", "answer": "0.1-10 Hz", "raw": "<response>0.1-10 Hz</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "paddle_vl", "arm": "kept", "answer": "Brown's Home", "raw": "<response>Brown's Home</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "paddle_vl", "arm": "kept", "answer": "28 U.S.C. §§ 1343, 1367", "raw": "<response>42 U.S.C. §§ 1983, 1985, 1986</response>\n<response>28 U.S.C. §§ 1343, 1367</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "paddle_vl", "arm": "removed", "answer": "42 U.S.C. § 1988", "raw": "<response>42 U.S.C. § 1988</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "paddle_vl", "arm": "kept", "answer": "July 2008, 27%", "raw": "<response>July 2008, 27%</response>"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "paddle_vl", "arm": "kept", "answer": "Contextual-only", "raw": "<response>Contextual-only</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "paddle_vl", "arm": "removed", "answer": "Upzoned lots", "raw": "<response>Upzoned lots</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>personal services</response>\n<response>office expense</response>\n<response>supplies</response>\n<response>materials</response>\n<response>travel</response>\n<response>transition period</response>\n<response>$30,000</response>\n<response>reasonable</response>\n<response>OMES</response>\n<response>cannot answer</response>"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "paddle_vl", "arm": "removed", "answer": "180 days", "raw": "<response>Section 34.45 Funds</response>\n\n<response>Transition and Inauguration</response>\n\n<response>Not Appropriate</response>\n\n<response>Yes</response>\n\n<response>Special Committee</response>\n\n<response>180 days</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "paddle_vl", "arm": "kept", "answer": "Increases, falls", "raw": "<response>Increases, falls</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "paddle_vl", "arm": "removed", "answer": "Unemployment increases, price levels decrease.", "raw": "<response>Unemployment increases, price levels decrease.</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "paddle_vl", "arm": "kept", "answer": "60 mil", "raw": "<response>60 mil</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "paddle_vl", "arm": "kept", "answer": "Increases R₀ by 0.0255", "raw": "<response>Increases R₀ by 0.0255</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "paddle_vl", "arm": "removed", "answer": "decreases", "raw": "<response>decreases</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "paddle_vl", "arm": "kept", "answer": "10 Working Days", "raw": "<response>10 Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "paddle_vl", "arm": "removed", "answer": "30 Working Days", "raw": "<response>30 Working Days</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "paddle_vl", "arm": "kept", "answer": "4.22", "raw": "<response>4.22</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "paddle_vl", "arm": "kept", "answer": "84.5", "raw": "<response>84.5</response>"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "paddle_vl", "arm": "kept", "answer": "Carboniferous", "raw": "<response>Volcanic rocks</response>\n<response>Pontesford Hill</response>\n<response>Shropshire-Cheshire Plain</response>\n<response>Shropshire</response>\n<response>Cambrian</response>\n<response>Ordovician</response>\n<response>Triassic</response>\n<response>Carboniferous</response>"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>Volcanic rocks</response>\n<response>Pontesford Hill</response>\n<response>Shropshire</response>\n<response>Shropshire coalfields</response>\n<response>cannot answer</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "paddle_vl", "arm": "kept", "answer": "free A-module", "raw": "<response>free A-module</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "paddle_vl", "arm": "kept", "answer": "0.1 to 5 hertz", "raw": "<response>0.1 to 5 hertz</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "paddle_vl", "arm": "kept", "answer": "Freedom of Information Act", "raw": "<response>Freedom of Information Act</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "paddle_vl", "arm": "removed", "answer": "Against government", "raw": "<response>Against government</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "paddle_vl", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "paddle_vl", "arm": "kept", "answer": "Spread diseases", "raw": "<response>Increased illnesses</response>\n<response>Heat waves</response>\n<response>More intense storms</response>\n<response>Damage crops</response>\n<response>Increased deaths</response>\n<response>Water shortages</response>\n<response>Disrupted agriculture</response>\n<response>Higher costs</response>\n<response>Spread diseases</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "paddle_vl", "arm": "removed", "answer": "Sea level rise, droughts, heatwaves, extreme weather events, food shortages, water scarcity, displacement, economic losses, infrastructure damage, loss of biodiversity, negative impacts on human health.", "raw": "<response>Sea level rise, droughts, heatwaves, extreme weather events, food shortages, water scarcity, displacement, economic losses, infrastructure damage, loss of biodiversity, negative impacts on human health.</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "paddle_vl", "arm": "kept", "answer": "12.79", "raw": "<response>12.79</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "paddle_vl", "arm": "removed", "answer": ".7%", "raw": "<response>.7%</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "paddle_vl", "arm": "kept", "answer": "n + 1", "raw": "<response>n + 1</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "paddle_vl", "arm": "removed", "answer": "n", "raw": "<response> n </response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "paddle_vl", "arm": "kept", "answer": "GOAL-ORIENTED", "raw": "<response>ADVICE AND ENCOURAGEMENT</response>\n<response>ENHANCED SELF-CONFIDENCE</response>\n<response>REINFORCEMENT OF POSITIVE</response>\n<response>A SENSE OF BELONGING</response>\n<response>GOAL-ORIENTED</response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "paddle_vl", "arm": "kept", "answer": "20 CV 007386", "raw": "<response>20 CV 006281</response>\n<response>20 CV 007005</response>\n<response>20 CV 007386</response>"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "paddle_vl", "arm": "removed", "answer": "20CV0062810F717", "raw": "<response>20CV0062810F717</response>"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "paddle_vl", "arm": "kept", "answer": "theglobe passes User info", "raw": "<response>Automatic registration</response> \n<response>theglobe Site's login</response> \n<response>one-time \"welcome\" page</response> \n<response>Boxlot hosts the Service</response> \n<response>theglobe passes User info</response>"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "paddle_vl", "arm": "removed", "answer": "Boxlot back-end tools", "raw": "<response>Boxlot back-end tools</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "paddle_vl", "arm": "kept", "answer": "$225.00", "raw": "<response>$225.00</response>"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "paddle_vl", "arm": "kept", "answer": "45 days", "raw": "<response>45 days</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "paddle_vl", "arm": "removed", "answer": "77 days", "raw": "<response>77 days</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "paddle_vl", "arm": "kept", "answer": "Tacolcy Garden Walk v. Navarro", "raw": "<response>Miami Property Group v. Gooden</response>\n<response>Tacolcy Garden Walk v. Navarro</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>Wolff v. Richman</response>\n\n<response>Wolff v. Richman</response>\n\n<response>cannot answer</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "paddle_vl", "arm": "kept", "answer": "Operations", "raw": "<response>Treatment</response>\n<response>Payment</response>\n<response>Operations</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "paddle_vl", "arm": "removed", "answer": "Payment for care, healthcare operations, treatment, payment, healthcare operations, treatment, payment, healthcare research, fundraising, marketing, business associate, compliance, audit, legal proceedings, law enforcement, public health, government programs, health oversight, decedents, organ donation, workers compensation, product liability, medical education, training, accreditation, certification, licensure, and quality assessment.", "raw": "<response>Payment for care, healthcare operations, treatment, payment, healthcare operations, treatment, payment, healthcare research, fundraising, marketing, business associate, compliance, audit, legal proceedings, law enforcement, public health, government programs, health oversight, decedents, organ donation, workers compensation, product liability, medical education, training, accreditation, certification, licensure, and quality assessment.</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "paddle_vl", "arm": "kept", "answer": "yes", "raw": "What does the equation $\\langle x + N_{\\phi}, y + N_{\\phi} \\rangle = \\phi(y^{\\ast}x)$ define on the quotient space $V = A/N_{\\phi}$?\n<response>inner product</response>\n\nIs $N_{\\phi}$ a left-ideal?\n<response>yes</response>\n\nIs $N_{\\phi}$ a vector subspace of $A$?\n<response>yes</response>\n\nIs $\\pi_{\\phi}$ an unital algebra homomorphism?\n<response>yes</response>\n\nDoes $\\pi_{\\phi}$ preserve adj"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "paddle_vl", "arm": "removed", "answer": "Green's function", "raw": "<response>Green's function</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "paddle_vl", "arm": "kept", "answer": "$429.00", "raw": "<response>$429.00</response>"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "paddle_vl", "arm": "removed", "answer": "$723.60", "raw": "<response>$723.60</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "paddle_vl", "arm": "kept", "answer": "Class members", "raw": "<response>Monitor and enforce</response>\n<response>Object to settlement</response>\n<response>144 days</response>\n<response>419 days</response>\n<response>Settlement</response>\n<response>Uncertainty</response>\n<response>Class members</response>"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "paddle_vl", "arm": "removed", "answer": "Class members", "raw": "<response>Monitor and enforce</response>\n<response>Object to settlement</response>\n<response>144 days</response>\n<response>419 days</response>\n<response>Settlement agreement</response>\n<response>Uncertainty and expense</response>\n<response>Class members</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "paddle_vl", "arm": "kept", "answer": "$1,350", "raw": "<response>$1,350</response>"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "paddle_vl", "arm": "removed", "answer": "$250", "raw": "<response>$875</response>\n<response>$150</response>\n<response>$250</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "paddle_vl", "arm": "kept", "answer": "Party", "raw": "<response>Replacement</response>\n<response>Refund</response>\n<response>Compliance</response>\n<response>Regulatory</response>\n<response>Agreement</response>\n<response>Independent</response>\n<response>Reputable</response>\n<response>Binding</response>\n<response>Party</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "paddle_vl", "arm": "removed", "answer": "Anti-corruption laws not mentioned", "raw": "<response>Dispute resolution not mentioned</response>\n<response>Anti-corruption laws not mentioned</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "paddle_vl", "arm": "kept", "answer": "60%", "raw": "<response>60%</response>"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "paddle_vl", "arm": "kept", "answer": "Immediately return", "raw": "<response>Immediately return</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "paddle_vl", "arm": "removed", "answer": "Notify Sutro", "raw": "<response>Notify Sutro</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "paddle_vl", "arm": "kept", "answer": "p_j = ∑_{i=1}^{n} ω_i^j", "raw": "<response>p_j = ∑_{i=1}^{n} ω_i^j</response>"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "paddle_vl", "arm": "removed", "answer": "p_j = V_n", "raw": "<response>p_j = V_n</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "paddle_vl", "arm": "kept", "answer": "Financial", "raw": "<response>Financial</response>"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "paddle_vl", "arm": "removed", "answer": "costs", "raw": "<response>costs</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "paddle_vl", "arm": "kept", "answer": "0 to n1", "raw": "<response>0 to n1</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "paddle_vl", "arm": "kept", "answer": "fertilizers: 240, pesticides: 282", "raw": "<response>522</response>\n<response>fertilizers: 240, pesticides: 282</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "paddle_vl", "arm": "removed", "answer": "fertilizer:171, pesticide:648", "raw": "<response>819</response>\n<response>fertilizer:171, pesticide:648</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "paddle_vl", "arm": "kept", "answer": "1 December", "raw": "<response>1 December</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "paddle_vl", "arm": "removed", "answer": "60 days", "raw": "<response>60 days</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "paddle_vl", "arm": "kept", "answer": "Media/Services Advertising", "raw": "<response>Media/Services Advertising</response>"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "paddle_vl", "arm": "kept", "answer": "CH2O", "raw": "<response>CH2O</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "paddle_vl", "arm": "removed", "answer": "CO2", "raw": "<response>CO2</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "paddle_vl", "arm": "kept", "answer": "Deposits in transit, Proceeds on hand, Proceeds receivable, Proceeds due consignors, Unpaid expense items", "raw": "<response>Deposits in transit, Proceeds on hand, Proceeds receivable, Proceeds due consignors, Unpaid expense items</response>"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "paddle_vl", "arm": "removed", "answer": "Other liabilities, Deferred income, Tax and social security debt, Tax debts, Social security debts, Other creditors, Total liabilities", "raw": "<response>Other liabilities, Deferred income, Tax and social security debt, Tax debts, Social security debts, Other creditors, Total liabilities</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "paddle_vl", "arm": "kept", "answer": "New Jersey", "raw": "<response>New Jersey</response>"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "paddle_vl", "arm": "removed", "answer": "New Jersey", "raw": "<response>New Jersey</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "paddle_vl", "arm": "kept", "answer": "960.00 + 875.00 + 535.00", "raw": "<response>960.00 + 875.00 + 535.00</response>"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "paddle_vl", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "paddle_vl", "arm": "kept", "answer": "white", "raw": "<response>white</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "paddle_vl", "arm": "kept", "answer": "Erratic behavior, suspicious movements, immediate action", "raw": "<response>Unreasonable</response>\n\n<response>Reasonable suspicion</response>\n\n<response>Erratic behavior, suspicious movements, immediate action</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "paddle_vl", "arm": "removed", "answer": "Erratic behavior, suspicious movements, immediate action", "raw": "<response>Unreasonable</response>\n\n<response>Reasonable suspicion</response>\n\n<response>Erratic behavior, suspicious movements, immediate action</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "paddle_vl", "arm": "kept", "answer": "2%", "raw": "<response>2%</response>"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "paddle_vl", "arm": "removed", "answer": "0.5%", "raw": "<response>0.5%</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "paddle_vl", "arm": "kept", "answer": "11", "raw": "<response>11</response>"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "paddle_vl", "arm": "kept", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "paddle_vl", "arm": "removed", "answer": "martingale", "raw": "<response>martingale</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "paddle_vl", "arm": "kept", "answer": "lack of reasonable suspicion", "raw": "<response>no</response>\n\n<response>lack of reasonable suspicion</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "paddle_vl", "arm": "removed", "answer": "lack of reasonable suspicion", "raw": "<response>no</response>\n\n<response>lack of reasonable suspicion</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "paddle_vl", "arm": "kept", "answer": "h/2πδ", "raw": "<response>h/2πδ</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "paddle_vl", "arm": "kept", "answer": "$210", "raw": "<response>$210</response>"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "paddle_vl", "arm": "kept", "answer": "December 21, 2017", "raw": "<response>December 21, 2017</response>"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "paddle_vl", "arm": "removed", "answer": "December 22, 2017", "raw": "<response>December 22, 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "paddle_vl", "arm": "kept", "answer": "P.O. Box 8747", "raw": "<response>P.O. Box 8747</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "paddle_vl", "arm": "removed", "answer": "111 East Wacker Drive", "raw": "<response>111 East Wacker Drive</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "paddle_vl", "arm": "kept", "answer": "Cannot answer", "raw": "<response>211.000</response>\n<response>Cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "paddle_vl", "arm": "kept", "answer": "Current = Voltage / Resistance", "raw": "<response>Current = Voltage / Resistance</response>"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "paddle_vl", "arm": "removed", "answer": "Current = Voltage / Resistance", "raw": "<response>Current = Voltage / Resistance</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "paddle_vl", "arm": "kept", "answer": "Validating patents", "raw": "<response>Validating patents</response>"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "paddle_vl", "arm": "removed", "answer": "Interpretation", "raw": "<response>Interpretation</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "paddle_vl", "arm": "kept", "answer": "Colac Community Co-operative", "raw": "<response>Colac Community Co-operative</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "paddle_vl", "arm": "removed", "answer": "Colac Community Co-operative", "raw": "<response>Colac Community Co-operative</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "paddle_vl", "arm": "kept", "answer": "Low diversity", "raw": "<response>7.98%</response>\n\n<response>Low diversity</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "paddle_vl", "arm": "kept", "answer": "38 vs 6", "raw": "<response>38 vs 6</response>"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "paddle_vl", "arm": "kept", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "paddle_vl", "arm": "removed", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "paddle_vl", "arm": "kept", "answer": "Yes, it does", "raw": "<response>Yes, it does</response>"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "paddle_vl", "arm": "kept", "answer": "The New Existence of Man upon the Earth; Part 1, 2 6", "raw": "<response>The New Existence of Man upon the Earth; Part 1, 2 6</response>"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "paddle_vl", "arm": "removed", "answer": "Yes, it does", "raw": "<response>Yes, it does</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "paddle_vl", "arm": "removed", "answer": "50 feet", "raw": "<response>50 feet</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "paddle_vl", "arm": "kept", "answer": "The Art of Plain Talk", "raw": "<response>The Art of Plain Talk</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "paddle_vl", "arm": "kept", "answer": "[a]", "raw": "<response> [a] </response>"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "paddle_vl", "arm": "removed", "answer": "3", "raw": "<response>3</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "paddle_vl", "arm": "kept", "answer": "Cisco, Microsoft", "raw": "<response>Service Transport</response>\n<response>Internet Protocol (IP)</response>\n<response>Cisco, Microsoft</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "paddle_vl", "arm": "removed", "answer": "Network Management", "raw": "<response>Technical Reference Model</response>\n<response>cannot answer</response>\n<response>Data Network Services</response>\n<response>Access Control</response>\n<response>Customer Services</response>\n<response>Network Management</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "paddle_vl", "arm": "kept", "answer": "88%", "raw": "<response>88%</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "paddle_vl", "arm": "kept", "answer": "Block 62", "raw": "<response>Block 62</response>"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "paddle_vl", "arm": "removed", "answer": "Lima, OH", "raw": "<response>Lima, OH</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "paddle_vl", "arm": "kept", "answer": "Z = ρX + ε", "raw": "<response>Z = ρX + ε</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "paddle_vl", "arm": "removed", "answer": "$M(\\varepsilon\\rho)$", "raw": "<response> $M(\\varepsilon\\rho)$ </response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "paddle_vl", "arm": "kept", "answer": "19.3%", "raw": "<response>19.3%</response>"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>Total Program Costs: $93,383</response>\n<response>Participant Support</response>\n<response>Health Care Services</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response>cannot answer</response>\n<response"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "paddle_vl", "arm": "removed", "answer": "Equipment: $2,000", "raw": "<response>Total program costs: $200,000</response>\n<response>Personnel: $122,000</response>\n<response>Staff Mileage: $2,000</response>\n<response>Office Supplies: $7,000</response>\n<response>Pre-Natal/Diagnostic Services: $45,000</response>\n<response>Marketing & Media Activities: $6,000</response>\n<response>Participant Education: $10,000</response>\n<response>Participant Support: $2,000</response>\n<response>Equipment: $2,000</response>\n<response>Other"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "paddle_vl", "arm": "kept", "answer": "Two years", "raw": "<response>Two years</response>"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "paddle_vl", "arm": "kept", "answer": "$4,400", "raw": "<response>$4,400</response>"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "paddle_vl", "arm": "kept", "answer": "-\\frac{1}{n^{2}}", "raw": "<response>-\\frac{1}{n^{2}}</response>"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "paddle_vl", "arm": "removed", "answer": "Theorem 6.5", "raw": "<response>Theorem 6.5</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "paddle_vl", "arm": "kept", "answer": "Necessary", "raw": "<response>Necessary</response>"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "paddle_vl", "arm": "removed", "answer": "Necessary", "raw": "<response>Necessary</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "paddle_vl", "arm": "kept", "answer": "53%", "raw": "<response>53%</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "paddle_vl", "arm": "kept", "answer": "1 and 0", "raw": "<response>1 and 0</response>"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "paddle_vl", "arm": "removed", "answer": "$(\\bar{\\xi}|\\xi)=1$", "raw": "<response>$(\\bar{\\xi}|\\xi)=1$</response>"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "paddle_vl", "arm": "kept", "answer": "max{|u(0)|,|u(1)|}", "raw": "<response>max{|u(0)|,|u(1)|}</response>"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "paddle_vl", "arm": "removed", "answer": "Upper bound is 0", "raw": "<response>Upper bound is 0</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "paddle_vl", "arm": "kept", "answer": "approach", "raw": "<response>enforcement</response>\n<response>regulatory</response>\n<response>challenge</response>\n<response>discretion</response>\n<response>prosecutions</response>\n<response>personal</response>\n<response>state</response>\n<response>regulatory</response>\n<response>approach</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "paddle_vl", "arm": "removed", "answer": "None provided", "raw": "<response>Federal law prevails</response>\n<response>State law does not</response>\n<response>Enforcement action</response>\n<response>Not intended</response>\n<response>Prospective guidance</response>\n<response>None provided</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "paddle_vl", "arm": "kept", "answer": "Life", "raw": "<response>Life</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "paddle_vl", "arm": "removed", "answer": "heart", "raw": "<response>heart</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "paddle_vl", "arm": "kept", "answer": "0.001", "raw": "<response>0.001</response>"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "paddle_vl", "arm": "kept", "answer": "$1,064", "raw": "<response>$1,064</response>"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "paddle_vl", "arm": "kept", "answer": "index of L' over Zλx + Zx' is equal", "raw": "<response>index of L' over Zλx + Zx' is equal</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "paddle_vl", "arm": "removed", "answer": "symplectic pairing is isomorphism", "raw": "<response>symplectic pairing is isomorphism</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "paddle_vl", "arm": "kept", "answer": "≥90 lb (min avg)", "raw": "<response>ASTM D4833</response>\n<response>≥90 lb (min avg)</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "paddle_vl", "arm": "kept", "answer": "midwife", "raw": "<response>midwife</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "paddle_vl", "arm": "removed", "answer": "Dr. Reed", "raw": "<response>Dr. Reed</response>"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>equation (12.30)</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot answer</response>\n\n<response>cannot"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "paddle_vl", "arm": "kept", "answer": "Greenhouse gases", "raw": "<response>Greenhouse gases</response>"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "paddle_vl", "arm": "removed", "answer": "Carbon dioxide", "raw": "<response>Carbon dioxide</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "paddle_vl", "arm": "kept", "answer": "90%", "raw": "<response>$75,000</response>\n<response>300%</response>\n<response>90%</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "paddle_vl", "arm": "kept", "answer": "Investments", "raw": "<response>Losses</response>\n<response>Decrease</response>\n<response>Devastation</response>\n<response>Recall</response>\n<response>Customers</response>\n<response>Business</response>\n<response>Investments</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "paddle_vl", "arm": "kept", "answer": "less than zero", "raw": "<response>less than zero</response>"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "paddle_vl", "arm": "removed", "answer": "Theorem 2.5", "raw": "<response>Theorem 2.5</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "paddle_vl", "arm": "kept", "answer": "Blowing bubbles", "raw": "<response>Blowing bubbles</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "paddle_vl", "arm": "removed", "answer": "tummy time", "raw": "<response>tummy time</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response> integral </response>\n\n<response> 1 </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<response> cannot answer </response>\n\n<"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "paddle_vl", "arm": "kept", "answer": "9", "raw": "<response>9</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "paddle_vl", "arm": "kept", "answer": "25,722.00", "raw": "<response>25,722.00</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "paddle_vl", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "paddle_vl", "arm": "kept", "answer": "becomes aware of", "raw": "<response>becomes aware of</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "paddle_vl", "arm": "removed", "answer": "becomes aware of", "raw": "<response>becomes aware of</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "paddle_vl", "arm": "kept", "answer": "Simpson's index of diversity: D = 1 - Σ p_i^2", "raw": "<response>Simpson's index of diversity: D = 1 - Σ p_i^2</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "paddle_vl", "arm": "kept", "answer": "$13.37", "raw": "<response>$13.37</response>"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>Minimum wage was $10.10 per hour in 2015, but we need the 2019 rate.</response>\n\nRetrieved Documents: \n...The minimum wage shall be adjusted each time the Secretary of Labor's annual determination of the applicable minimum wage under section 2(a)(ii) of Executive Order 13658 results in a higher minimum wage.\n\n<response>cannot answer</response>\n\nRetrieved Documents: \n...of the credit taken; where the tipped employee does not receive sufficient tips to equal the amount of the tip credit the contractor must increase the cash wage paid for the workweek so that the amount of"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "paddle_vl", "arm": "kept", "answer": "Notice of ownership", "raw": "<response>Notice of ownership</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "paddle_vl", "arm": "removed", "answer": "Contrast", "raw": "<response>Clear Space</response>\n<response>Font</response>\n<response>Contrast</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "paddle_vl", "arm": "kept", "answer": "1.4 degrees", "raw": "<response>1.4 degrees</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "paddle_vl", "arm": "kept", "answer": "Compliance with Declaration", "raw": "<response>Compliance with Declaration</response>"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "paddle_vl", "arm": "removed", "answer": "Foreclosure or deed in lieu of foreclosure", "raw": "<response>Foreclosure or deed in lieu of foreclosure</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "paddle_vl", "arm": "kept", "answer": "$5,250 + $900 + $1,500 + $150 + $5", "raw": "<response>$5,250 + $900 + $1,500 + $150 + $5</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "paddle_vl", "arm": "removed", "answer": "$8,100", "raw": "<response>$8,100</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "paddle_vl", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "paddle_vl", "arm": "kept", "answer": "Residence address: 14626 Avalon, Dolton, IL 60419", "raw": "<response>Full name: Cathy McFerren Bowes</response>\n<response>Residence address: 14626 Avalon, Dolton, IL 60419</response>"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "paddle_vl", "arm": "kept", "answer": "500,500", "raw": "<response>500,500</response>"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "paddle_vl", "arm": "kept", "answer": "English", "raw": "<response>English</response>"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "paddle_vl", "arm": "removed", "answer": "Roading alad", "raw": "<response>Roading alad</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "paddle_vl", "arm": "kept", "answer": "0", "raw": "<response>0</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "paddle_vl", "arm": "kept", "answer": "Eligible", "raw": "<response>Eligible</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "paddle_vl", "arm": "removed", "answer": "Eligible", "raw": "<response>Eligible</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "paddle_vl", "arm": "kept", "answer": "50 hours 20 minutes", "raw": "<response>50 hours 20 minutes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "paddle_vl", "arm": "removed", "answer": "41 minutes", "raw": "<response>41 minutes</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "paddle_vl", "arm": "kept", "answer": "Not permissible", "raw": "<response>Not permissible</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "paddle_vl", "arm": "removed", "answer": "Not permissible", "raw": "<response>Not permissible</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "paddle_vl", "arm": "kept", "answer": "Production Certification, Material Certification, Test Data", "raw": "<response>Production Certification, Material Certification, Test Data</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "paddle_vl", "arm": "removed", "answer": "Manufacturer's instructions", "raw": "<response>Manufacturer's instructions</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "paddle_vl", "arm": "kept", "answer": "Equal opportunity", "raw": "<response>Training Needs Assessment</response>\n\n<response>Personnel development</response>\n\n<response>2016</response>\n\n<response>CSC</response>\n\n<response>Training</response>\n\n<response>Development</response>\n\n<response>2017</response>\n\n<response>Equal opportunity</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "paddle_vl", "arm": "removed", "answer": "Personnel development", "raw": "<response>Training Needs Assessment</response> \n<response>Personnel development</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "paddle_vl", "arm": "kept", "answer": "precompact neighborhood", "raw": "<response>precompact neighborhood</response>"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "paddle_vl", "arm": "removed", "answer": "neighbourhood of zero", "raw": "<response>neighbourhood of zero</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "paddle_vl", "arm": "kept", "answer": "Four years", "raw": "<response>Four years</response>"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "paddle_vl", "arm": "kept", "answer": "onto $\\mathfrak{L}_{1}^{*}$", "raw": "<response>onto $\\mathfrak{L}_{1}^{*}$</response>"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "paddle_vl", "arm": "removed", "answer": "zero measure", "raw": "<response>zero measure</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "paddle_vl", "arm": "kept", "answer": "no", "raw": "<response>no</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "paddle_vl", "arm": "removed", "answer": "Yes, clear space", "raw": "<response>Yes, clear space</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "paddle_vl", "arm": "kept", "answer": "1.000 acre", "raw": "<response>1.000 acre</response>"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "paddle_vl", "arm": "removed", "answer": "1.000 acre", "raw": "<response>1.000 acre</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "paddle_vl", "arm": "kept", "answer": "January 10, 2011", "raw": "<response>January 10, 2011</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "paddle_vl", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "paddle_vl", "arm": "kept", "answer": "nonnegative", "raw": "<response>nonnegative</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "paddle_vl", "arm": "kept", "answer": "No", "raw": "<response>No</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "paddle_vl", "arm": "kept", "answer": "e^(iα/2)sin(β/2)e^(-iγ/2)", "raw": "<response>e^(-iα/2)cos(β/2)e^(-iγ/2)</response>\n<response>e^(iα/2)sin(β/2)e^(-iγ/2)</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "paddle_vl", "arm": "removed", "answer": "α, β", "raw": "<response>α, β</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "paddle_vl", "arm": "kept", "answer": "Unclaimed Dividend as of 31/03/2007: 2,38,48,718.00", "raw": "<response>Total Dividend (Rs.) for 2002-03: 3,71,26,78,290.00</response>\n<response>Unclaimed Dividend as of 31/03/2007: 2,38,48,718.00</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "paddle_vl", "arm": "removed", "answer": "Unclaimed Dividend: cannot answer", "raw": "<response>Total Dividend (2002-03): 3,71,27</response>\n<response>Unclaimed Dividend: cannot answer</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "paddle_vl", "arm": "kept", "answer": "Performance Bond", "raw": "<response>GAB Boxers Relief Fund</response>\n<response>MMA Fighters Welfare Fund</response>\n<response>GAB Boxing Development Fund</response>\n<response>Performance Bond</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "paddle_vl", "arm": "kept", "answer": "LAB, JEM", "raw": "<response>LAB, JEM</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "paddle_vl", "arm": "kept", "answer": "80%", "raw": "<response>80%</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "paddle_vl", "arm": "removed", "answer": "80%", "raw": "<response>80%</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "paddle_vl", "arm": "removed", "answer": "no", "raw": "<response>no</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "paddle_vl", "arm": "removed", "answer": "Democratic Reform: $16.62m, Private Sector Initiatives: $6.33m, Combined: $22.95m, Percentage: 13.65%", "raw": "<response>Democratic Reform: $16.62m, Private Sector Initiatives: $6.33m, Combined: $22.95m, Percentage: 13.65%</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "paddle_vl", "arm": "kept", "answer": "0.1 hertz", "raw": "<response>0.1 hertz</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "paddle_vl", "arm": "kept", "answer": "1:21-CV-03351", "raw": "<response>Yes</response>\n\n<response>1:21-CV-03351</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "paddle_vl", "arm": "kept", "answer": "$688", "raw": "<response>$688</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "paddle_vl", "arm": "kept", "answer": "Parent-Subsidiary", "raw": "<response>Parent-Subsidiary</response>"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "paddle_vl", "arm": "removed", "answer": "Equifax sold assets to Certegy.", "raw": "<response>Equifax sold assets to Certegy.</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "paddle_vl", "arm": "kept", "answer": "0.98%", "raw": "<response>0.98%</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "paddle_vl", "arm": "removed", "answer": "7%", "raw": "<response>7%</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "paddle_vl", "arm": "kept", "answer": "cosheaf", "raw": "<response>cosheaf</response>"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "paddle_vl", "arm": "removed", "answer": "theta", "raw": "<response>theta</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "paddle_vl", "arm": "kept", "answer": "Immediate action", "raw": "<response>Erratic behavior</response>\n<response>None</response>\n<response>None</response>\n<response>Immediate action</response>"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "paddle_vl", "arm": "removed", "answer": "Immediate action", "raw": "<response>Erratic behavior</response>\n<response>None</response>\n<response>None</response>\n<response>Immediate action</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "paddle_vl", "arm": "kept", "answer": "September 18, 2027, Chestnut Hill, MA", "raw": "<response>September 9, 2023, Columbus, OH</response>\n<response>September 7, 2024, Chestnut Hill, MA</response>\n<response>September 19, 2026, Columbus, OH</response>\n<response>September 18, 2027, Chestnut Hill, MA</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "paddle_vl", "arm": "removed", "answer": "Chestnut Hill, MA", "raw": "<response>September 19, 2026</response>\n<response>Columbus, OH</response>\n<response>September 18, 2027</response>\n<response>Chestnut Hill, MA</response>\n<response>September 15, 2035</response>\n<response>Columbus, OH</response>\n<response>September 13, 2036</response>\n<response>Chestnut Hill, MA</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "paddle_vl", "arm": "kept", "answer": "1796 ft", "raw": "<response>Onny, Camlad</response>\n<response>1796 ft</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "paddle_vl", "arm": "removed", "answer": "1696 ft", "raw": "<response>Clun Brook, Burford Brook</response>\n\n<response>1696 ft</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "paddle_vl", "arm": "kept", "answer": "301 715 8592, 312 626 6799, 267 831 0333", "raw": "<response>301 715 8592, 312 626 6799, 267 831 0333</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "paddle_vl", "arm": "kept", "answer": "$\\frac{x^{2}-x+2}{2}$", "raw": "<response> $\\frac{x^{2}-x+2}{2}$ </response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "paddle_vl", "arm": "kept", "answer": "Three", "raw": "<response>Three</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}

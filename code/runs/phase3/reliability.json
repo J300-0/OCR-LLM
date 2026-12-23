@@ -1,0 +1,37 @@
+{
+ "trained_on": {
+  "documents": 454,
+  "pages": 611
+ },
+ "tested_on": {
+  "documents": 293,
+  "pages": 2327,
+  "badly_read_share": 0.18091963902019767
+ },
+ "auroc": 0.9104253850199271,
+ "auroc_by_domain": {
+  "law": 0.9180912999650271,
+  "administration": 0.8880673781663881,
+  "textbook": 0.9108766233766235
+ },
+ "bad_test_pages_reread": 0.6912114014251781,
+ "test_pages_reread": 0.200164744645799,
+ "second_engine": "paddle_vl",
+ "word_recall_on_bad_training_pages": {
+  "tesseract": 0.2570081986019426,
+  "ppocr": 0.49792779035978874,
+  "paddle_vl": 0.6947105376921753
+ },
+ "pages_total": 3206,
+ "pages_reread": 642,
+ "weights": {
+  "log_words": -0.873,
+  "known_words": -1.201,
+  "single_characters": 1.363,
+  "mixed_tokens": 0.61,
+  "symbol_tokens": 1.228,
+  "word_length": -1.21,
+  "number_tokens": 0.675
+ },
+ "answers_tested_in_sweep": 324
+}

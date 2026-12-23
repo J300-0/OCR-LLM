@@ -1,0 +1,31 @@
+engine,domain,doc,page,blank,cer,wer,word_recall
+paddle_vl,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",65,True,1.0,1.0,0.0
+paddle_vl,textbook,textbook/GNHK_eng_NA_114,0,False,0.7777777777777778,1.0,0.0
+paddle_vl,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",54,True,1.0,1.0,0.0
+paddle_vl,law,"law/WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",19,False,0.9362549800796812,1.0,0.0
+paddle_vl,administration,administration/DUDE_58e83686e3b6496d2d03c010293d39cb,3,False,6.705882352941177,9.5,0.0
+paddle_vl,law,law/AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,4,True,1.0,1.0,0.0
+paddle_vl,law,"law/VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",33,True,1.0,1.0,0.0
+paddle_vl,textbook,textbook/GNHK_eng_EU_241,0,True,1.0,1.0,0.0
+paddle_vl,administration,administration/DUDE_2d071d2a3ef2e812c45e5c3fff0b502a,116,True,1.0,1.0,0.0
+paddle_vl,textbook,textbook/GNHK_eng_NA_092,0,False,0.9080459770114943,1.0,0.0
+ppocr,administration,administration/DUDE_2d071d2a3ef2e812c45e5c3fff0b502a,115,True,1.0,1.0,0.0
+ppocr,textbook,textbook/GNHK_eng_EU_186,0,False,0.8013698630136986,1.0,0.0
+ppocr,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",36,True,1.0,1.0,0.0
+ppocr,textbook,textbook/GNHK_eng_NA_054,0,False,0.8413284132841329,1.0,0.0
+ppocr,textbook,textbook/GNHK_eng_AF_010,0,False,0.7318840579710145,1.0,0.0
+ppocr,administration,administration/DUDE_58e83686e3b6496d2d03c010293d39cb,3,False,16.705882352941178,25.5,0.0
+ppocr,administration,administration/DUDE_5f8259d8637310da8c501d4262bbf9ec,0,False,2.0689655172413794,3.5714285714285716,0.0
+ppocr,textbook,textbook/GNHK_eng_NA_092,0,False,0.8160919540229885,1.0,0.0
+ppocr,textbook,textbook/GNHK_eng_AF_127,0,False,0.899135446685879,1.0,0.0
+ppocr,law,law/DUDE_3c0c04e9af041ec0835ab4899a827cd0,1,False,3.0,3.0,0.0
+tesseract,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",17,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_EU_027,0,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AS_084,0,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AS_083,0,False,0.725,1.0,0.0
+tesseract,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",36,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AS_022,0,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AS_036,0,False,0.9614243323442137,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AF_076,0,False,1.0389610389610389,3.6,0.0
+tesseract,law,"law/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",54,True,1.0,1.0,0.0
+tesseract,textbook,textbook/GNHK_eng_AS_013,0,True,1.0,1.0,0.0

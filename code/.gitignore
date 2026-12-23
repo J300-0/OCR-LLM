@@ -5,3 +5,11 @@ __pycache__/
 tools/
 ohr_raw/
 data/
+.venv-paddle/
+# Phase 2 and 3 logs and trial runs
+runs/phase[23]/*.log
+runs/phase[23]/*.err
+runs/phase[23]/*.pid
+runs/phase2/rest.ps1
+runs/phase2/pilot/
+runs/phase2/ppocr_failed_1/

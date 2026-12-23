@@ -1,0 +1,1020 @@
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "gt", "arm": "kept", "answer": "No", "raw": "No"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "gt", "arm": "removed", "answer": "No", "raw": "No"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "gt", "arm": "kept", "answer": "The condition for recursively calling the same procedure is when $R^{\\prime}\\neq\\emptyset$. Lemma 7 guarantees that the minimum density $\\rho_{\\mathrm{min}}^{\\prime}$ in such a recursive call satisfies $\\rho_{\\mathrm{min}}^{\\prime}=\\rho_{\\mathrm{min}}$.", "raw": "The condition for recursively calling the same procedure is when $R^{\\prime}\\neq\\emptyset$. Lemma 7 guarantees that the minimum density $\\rho_{\\mathrm{min}}^{\\prime}$ in such a recursive call satisfies $\\rho_{\\mathrm{min}}^{\\prime}=\\rho_{\\mathrm{min}}$."}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "gt", "arm": "kept", "answer": "1830 Finch Avc. W Toronto M3N 1M8", "raw": "<response>1830 Finch Avc. W Toronto M3N 1M8</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "gt", "arm": "kept", "answer": "Channels: Direct link, Athlete Profile Filtration System, Training and Trial Information System, Sponsorship Synergy System", "raw": "Channels: Direct link, Athlete Profile Filtration System, Training and Trial Information System, Sponsorship Synergy System"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "gt", "arm": "kept", "answer": "$d\\omega_{i}=-\\frac{1}{2}\\sum_{j,k=1}^{n}c^{i}{}_{j k}\\omega_{j}\\ \\wedge\\ \\omega_{k}$", "raw": "$d\\omega_{i}=-\\frac{1}{2}\\sum_{j,k=1}^{n}c^{i}{}_{j k}\\omega_{j}\\ \\wedge\\ \\omega_{k}$"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "gt", "arm": "removed", "answer": "$d\\omega_{i}=-\\frac{1}{2}\\sum_{j,k=1}^{n}c^{i}{}_{j k}\\omega_{j}\\ \\wedge\\ \\omega_{k}$", "raw": "$d\\omega_{i}=-\\frac{1}{2}\\sum_{j,k=1}^{n}c^{i}{}_{j k}\\omega_{j}\\ \\wedge\\ \\omega_{k}$"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "gt", "arm": "kept", "answer": "Section 719.1(1)(a)", "raw": "Section 719.1(1)(a)"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "gt", "arm": "kept", "answer": "Technical Support & Escalation Manager at Diversinet is Charles Blair. Their contact email is cblair@diversinet.com.", "raw": "Technical Support & Escalation Manager at Diversinet is Charles Blair. Their contact email is cblair@diversinet.com."}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "gt", "arm": "kept", "answer": "Sobolev-Gagliardo-Nirenberg embedding theorem", "raw": "Sobolev-Gagliardo-Nirenberg embedding theorem"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "gt", "arm": "kept", "answer": "Accrued interest", "raw": "<response>Accrued interest</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "gt", "arm": "removed", "answer": "prepayment premium", "raw": "<response>prepayment premium</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "gt", "arm": "kept", "answer": "$195", "raw": "$195"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "gt", "arm": "kept", "answer": "318 Woodrun Drive, Ridgeland, MS 39157", "raw": "<response>318 Woodrun Drive, Ridgeland, MS 39157</response>"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "gt", "arm": "kept", "answer": "below about 3 hertz", "raw": "<response>below about 3 hertz</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "gt", "arm": "removed", "answer": "0.1-10 Hz", "raw": "<response>0.1-10 Hz</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "gt", "arm": "kept", "answer": "Brown, Dr. Frank, Home, 318 N. 5 th St.", "raw": "<response>Brown, Dr. Frank, Home, 318 N. 5 th St.</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "gt", "arm": "kept", "answer": "42 U.S.C. §§ 1983, 1985, 1986", "raw": "42 U.S.C. §§ 1983, 1985, 1986"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "gt", "arm": "kept", "answer": "2000", "raw": "2000"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "gt", "arm": "kept", "answer": "The funds from Section 34.45 are utilized for expenses related to personal services, office expenses, supplies, materials, travel, and other necessary expenses for the Governor-elect's duties and preparation for office.", "raw": "The funds from Section 34.45 are utilized for expenses related to personal services, office expenses, supplies, materials, travel, and other necessary expenses for the Governor-elect's duties and preparation for office."}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "gt", "arm": "kept", "answer": "Unemployment increases, price levels slow or fall.", "raw": "<response>Unemployment increases, price levels slow or fall.</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "gt", "arm": "kept", "answer": "57 mil", "raw": "<response>57 mil</response>"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "gt", "arm": "removed", "answer": "10 mils", "raw": "<response>10 mils</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "gt", "arm": "kept", "answer": "0.0255", "raw": "<response>0.0255</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "gt", "arm": "kept", "answer": "ten (10) Working Days", "raw": "<response>ten (10) Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "gt", "arm": "removed", "answer": "within 30 Working Days", "raw": "<response>within 30 Working Days</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "gt", "arm": "kept", "answer": "5.08", "raw": "<response>5.08</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "gt", "arm": "kept", "answer": "Pontesford Hill, Shropshire, is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain.", "raw": "Pontesford Hill, Shropshire, is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain."}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "gt", "arm": "removed", "answer": "Pontesford Hill, Shropshire, is associated with Uriconian rocks. The Shropshire coalfields are located in Shropshire.", "raw": "Pontesford Hill, Shropshire, is associated with Uriconian rocks. The Shropshire coalfields are located in Shropshire."}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "gt", "arm": "kept", "answer": "The form of a lattice in the vector space $V=K^{n}$ is $A^{n}$.", "raw": "The form of a lattice in the vector space $V=K^{n}$ is $A^{n}$."}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "gt", "arm": "kept", "answer": "0.1 hertz to 5 hertz", "raw": "<response>0.1 hertz to 5 hertz</response>"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "gt", "arm": "kept", "answer": "Nature of Suit: Freedom of Information Act", "raw": "Nature of Suit: Freedom of Information Act"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "gt", "arm": "removed", "answer": "The nature of the lawsuit is not specified in the documents.", "raw": "The nature of the lawsuit is not specified in the documents."}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "gt", "arm": "kept", "answer": "warmer temperatures increase health risks, affect agriculture, and strain infrastructure", "raw": "<response>warmer temperatures increase health risks, affect agriculture, and strain infrastructure</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "gt", "arm": "removed", "answer": "warmer temperatures lead to changes in ecosystems, strain on infrastructure, and increased health risks.", "raw": "<response>warmer temperatures lead to changes in ecosystems, strain on infrastructure, and increased health risks.</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "gt", "arm": "kept", "answer": "12.79\\%", "raw": "12.79\\%"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "gt", "arm": "removed", "answer": "64.08%", "raw": "<response>64.08%</response>"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "gt", "arm": "kept", "answer": "$n+1$", "raw": "$n+1$"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "gt", "arm": "kept", "answer": "Sense of belonging, advice and encouragement, enhanced self-confidence, reinforcement of positive habits, dip in self-esteem, can adapt to harmful habits, self-harm or suicidal thoughts.", "raw": "<response>\nSense of belonging, advice and encouragement, enhanced self-confidence, reinforcement of positive habits, dip in self-esteem, can adapt to harmful habits, self-harm or suicidal thoughts.</response>"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "gt", "arm": "kept", "answer": "Case No. 20 CV 006281 for FirstEnergy Corp. Case No. 20 CV 007386 for Energy Harbor Corp.", "raw": "Case No. 20 CV 006281 for FirstEnergy Corp. Case No. 20 CV 007386 for Energy Harbor Corp."}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "gt", "arm": "kept", "answer": "\\$225", "raw": "\\$225"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "gt", "arm": "kept", "answer": "45 days", "raw": "<response>45 days</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "gt", "arm": "kept", "answer": "<b>c. Tacolcy Garden Walk v. Navarro</b>\n<b>b. Miami Property Group v. Gooden</b>", "raw": "<b>c. Tacolcy Garden Walk v. Navarro</b>\n<b>b. Miami Property Group v. Gooden</b>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "gt", "arm": "removed", "answer": "FAILURE OF CONDITION PRECEDENT, TENDER", "raw": "<response>FAILURE OF CONDITION PRECEDENT, TENDER</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "gt", "arm": "kept", "answer": "Treatment, payment, health plan operations.", "raw": "Treatment, payment, health plan operations."}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "gt", "arm": "kept", "answer": "The equation defines a genuine inner product on the quotient space $V = A/N_{\\phi}$.", "raw": "The equation defines a genuine inner product on the quotient space $V = A/N_{\\phi}$."}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "gt", "arm": "kept", "answer": "$429.00", "raw": "$429.00"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "gt", "arm": "removed", "answer": "$447.00", "raw": "$447.00"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "gt", "arm": "kept", "answer": "The Court ensures compliance through a settlement that requires the Oakland Police Department to clear its backlog of Public Records Act requests within specified time frames, except for S.B. 1421 requests which have a longer deadline. If someone objects, the matter may proceed through the court system.", "raw": "The Court ensures compliance through a settlement that requires the Oakland Police Department to clear its backlog of Public Records Act requests within specified time frames, except for S.B. 1421 requests which have a longer deadline. If someone objects, the matter may proceed through the court system."}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "gt", "arm": "removed", "answer": "The Court ensures compliance through a settlement that requires the Oakland Police Department to clear its backlog of Public Records Act requests within specified time frames. If someone objects, the matter may proceed through the court system.", "raw": "The Court ensures compliance through a settlement that requires the Oakland Police Department to clear its backlog of Public Records Act requests within specified time frames. If someone objects, the matter may proceed through the court system."}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "gt", "arm": "kept", "answer": "$150 for replacement parts", "raw": "$150 for replacement parts"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "gt", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "gt", "arm": "kept", "answer": "Kitov and Dexcel address defective product disputes by replacing the faulty shipment or refunding the price, with conditions. They also involve an independent laboratory for resolution if disagreements persist.", "raw": "Kitov and Dexcel address defective product disputes by replacing the faulty shipment or refunding the price, with conditions. They also involve an independent laboratory for resolution if disagreements persist."}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "gt", "arm": "removed", "answer": "Kitov and Dexcel address disputes and compliance through contractual terms and obligations.", "raw": "Kitov and Dexcel address disputes and compliance through contractual terms and obligations."}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "gt", "arm": "kept", "answer": "60%", "raw": "60%"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "gt", "arm": "kept", "answer": "return such item to Sutro", "raw": "<response>return such item to Sutro</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "gt", "arm": "kept", "answer": "$p_{j}=p_{j}(\\omega_{1},\\ldots,\\omega_{n}):=\\sum_{i=1}^{n}\\omega_{i}^{j},~~j\\geq1.$", "raw": "$p_{j}=p_{j}(\\omega_{1},\\ldots,\\omega_{n}):=\\sum_{i=1}^{n}\\omega_{i}^{j},~~j\\geq1.$"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "gt", "arm": "removed", "answer": "The definition of the polynomial $p_j$ in terms of $\\omega_1, \\ldots, \\omega_n$ for $j \\geq 1$ is not provided in the retrieved documents.", "raw": "The definition of the polynomial $p_j$ in terms of $\\omega_1, \\ldots, \\omega_n$ for $j \\geq 1$ is not provided in the retrieved documents."}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "gt", "arm": "kept", "answer": "Jason Young cited financial reasons for PC Magazine's transition to an entirely online form.", "raw": "Jason Young cited financial reasons for PC Magazine's transition to an entirely online form."}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "gt", "arm": "kept", "answer": "$n_0$ to $n_1$", "raw": "$n_0$ to $n_1$"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "gt", "arm": "kept", "answer": "522", "raw": "<response>522</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "gt", "arm": "removed", "answer": "819", "raw": "819"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "gt", "arm": "kept", "answer": "30 November", "raw": "30 November"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "gt", "arm": "kept", "answer": "232,000", "raw": "232,000"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "gt", "arm": "kept", "answer": "CO₂", "raw": "<response>CO₂</response>"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "gt", "arm": "kept", "answer": "Total Credits include deposits in transit, proceeds on hand, proceeds receivable, proceeds due consignors, and unpaid expense items.", "raw": "Total Credits include deposits in transit, proceeds on hand, proceeds receivable, proceeds due consignors, and unpaid expense items."}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "gt", "arm": "removed", "answer": "The components that make up the Total Credits in the bank reconciliation statement are: \n- Deferred income\n- Other creditors\n- Trade creditors\n- Amounts owed to affiliated undertakings\n- Tax and social security debt\n- Tax debts\n- Social security debts\n- Provision for taxation", "raw": "The components that make up the Total Credits in the bank reconciliation statement are: \n- Deferred income\n- Other creditors\n- Trade creditors\n- Amounts owed to affiliated undertakings\n- Tax and social security debt\n- Tax debts\n- Social security debts\n- Provision for taxation"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "gt", "arm": "kept", "answer": "California", "raw": "California"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "gt", "arm": "removed", "answer": "California", "raw": "California"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "gt", "arm": "kept", "answer": "Band Director Post Season stipend per team, per week: $124", "raw": "Band Director Post Season stipend per team, per week: $124"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "gt", "arm": "kept", "answer": "white", "raw": "<response>white</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "gt", "arm": "kept", "answer": "Yes, deemed reasonable.", "raw": "<response>Yes, deemed reasonable.</response>"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "gt", "arm": "kept", "answer": "2%", "raw": "2%"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "gt", "arm": "kept", "answer": "Ontario has 11 Galaxy Telecom On-net locations.", "raw": "Ontario has 11 Galaxy Telecom On-net locations."}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "gt", "arm": "kept", "answer": "standard Brownian motion", "raw": "standard Brownian motion"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "gt", "arm": "kept", "answer": "$h/2\\pi\\delta$", "raw": "$h/2\\pi\\delta$"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "gt", "arm": "kept", "answer": "\\$210", "raw": "\\$210"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "gt", "arm": "kept", "answer": "December 21, 2017", "raw": "December 21, 2017"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "gt", "arm": "removed", "answer": "22 Dec. 2017", "raw": "<response>22 Dec. 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "gt", "arm": "kept", "answer": "Group Insurance Commission P.O. Box 8747 Boston, MA 02114-0998", "raw": "Group Insurance Commission P.O. Box 8747 Boston, MA 02114-0998"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "gt", "arm": "removed", "answer": "540 West Madison Street, Chicago, IL 60661", "raw": "<response>540 West Madison Street, Chicago, IL 60661</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "gt", "arm": "kept", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "gt", "arm": "removed", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "gt", "arm": "kept", "answer": "The primary purpose is to ascertain if patents are being infringed upon.", "raw": "The primary purpose is to ascertain if patents are being infringed upon."}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "gt", "arm": "removed", "answer": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to ensure the proper and accurate description of the invention, its features, and the process of making, constructing, compounding, and using it, to protect the inventor's rights as defined by the patent.", "raw": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to ensure the proper and accurate description of the invention, its features, and the process of making, constructing, compounding, and using it, to protect the inventor's rights as defined by the patent."}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "gt", "arm": "kept", "answer": "Abalone Fisher", "raw": "<response>Abalone Fisher</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "gt", "arm": "kept", "answer": "92.02%", "raw": "92.02%"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "gt", "arm": "kept", "answer": "SAMS es06 in USL: 38 ug\nSAMS 121f05 in JEM: 6 ug", "raw": "SAMS es06 in USL: 38 ug\nSAMS 121f05 in JEM: 6 ug"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "gt", "arm": "kept", "answer": "Coral Triangle Initiative", "raw": "Coral Triangle Initiative"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "gt", "arm": "removed", "answer": "yes", "raw": "<response>yes</response>"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "gt", "arm": "removed", "answer": "R7B zoning district allows a maximum height limit of 75' in the proposed Park Slope zoning regulations.", "raw": "R7B zoning district allows a maximum height limit of 75' in the proposed Park Slope zoning regulations."}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "gt", "arm": "kept", "answer": "The title of the book Rudolf Flesch published shortly after moving to New York is \"THE ART OF PLAIN TALK\".", "raw": "The title of the book Rudolf Flesch published shortly after moving to New York is \"THE ART OF PLAIN TALK\"."}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "gt", "arm": "kept", "answer": "$J/I=\\left([a]\\right)$", "raw": "$J/I=\\left([a]\\right)$"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "gt", "arm": "kept", "answer": "HTTP, IP, IPSEC, TCP, Continuity of Operations, Cisco Catalyst 6500, Cisco 2821, Cisco 7206VXR", "raw": "<response>HTTP, IP, IPSEC, TCP, Continuity of Operations, Cisco Catalyst 6500, Cisco 2821, Cisco 7206VXR</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "gt", "arm": "kept", "answer": "23.81%", "raw": "<response>23.81%</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "gt", "arm": "kept", "answer": "Block 62, West Delta 62", "raw": "Block 62, West Delta 62"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "gt", "arm": "removed", "answer": "Grand Isle, Jefferson Parish, Louisiana", "raw": "<response>Grand Isle, Jefferson Parish, Louisiana</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "gt", "arm": "kept", "answer": "$Z = \\rho X + \\varepsilon$", "raw": "$Z = \\rho X + \\varepsilon$"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "gt", "arm": "kept", "answer": "19.3%", "raw": "19.3%"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "gt", "arm": "kept", "answer": "Total Program Costs: $93,383\nSpecific 'Other' Budget Items:\n- Food for clients: $2,000\n- Incentives: $3,500\n- Telephone: $240", "raw": "Total Program Costs: $93,383\nSpecific 'Other' Budget Items:\n- Food for clients: $2,000\n- Incentives: $3,500\n- Telephone: $240"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "gt", "arm": "removed", "answer": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers.", "raw": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers."}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "gt", "arm": "kept", "answer": "$2,200", "raw": "$2,200"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "gt", "arm": "kept", "answer": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n-\\frac{1}{n^{2}}<\\lambda-\\frac{m}{n}<\\frac{1}{n^{2}}.\n\\]", "raw": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n-\\frac{1}{n^{2}}<\\lambda-\\frac{m}{n}<\\frac{1}{n^{2}}.\n\\]"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "gt", "arm": "kept", "answer": "1:1", "raw": "<response>1:1</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "gt", "arm": "kept", "answer": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $\\langle\\xi\\mid\\xi\\rangle=\\langle\\bar{\\xi}\\mid\\bar{\\xi}\\rangle=1$ and $\\langle\\xi\\mid\\bar{\\xi}\\rangle=\\langle\\bar{\\xi}\\mid\\xi\\rangle=0$.", "raw": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $\\langle\\xi\\mid\\xi\\rangle=\\langle\\bar{\\xi}\\mid\\bar{\\xi}\\rangle=1$ and $\\langle\\xi\\mid\\bar{\\xi}\\rangle=\\langle\\bar{\\xi}\\mid\\xi\\rangle=0$."}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "gt", "arm": "removed", "answer": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is not explicitly stated in the retrieved documents.", "raw": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is not explicitly stated in the retrieved documents."}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "gt", "arm": "kept", "answer": "Liam made up a story involving pictures in the Mr Men book, 'Mr Rush' on 15th October 2012.", "raw": "Liam made up a story involving pictures in the Mr Men book, 'Mr Rush' on 15th October 2012."}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "gt", "arm": "kept", "answer": "The upper bound for the maximum norm of a function $u$ is given by:\n$$\n\\|u\\|_{\\mathcal{C}} \\leq \\operatorname*{max}\\left\\{|u(0)|, |u(1)|\\right\\} + C\\|Au\\|_{\\mathcal{C}}.\n$$", "raw": "The upper bound for the maximum norm of a function $u$ is given by:\n$$\n\\|u\\|_{\\mathcal{C}} \\leq \\operatorname*{max}\\left\\{|u(0)|, |u(1)|\\right\\} + C\\|Au\\|_{\\mathcal{C}}.\n$$"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "gt", "arm": "removed", "answer": "Federal role: Enforce federal laws, regardless of state laws.\nState role: Legalize, regulate, and enforce state laws.\nDifferences: Federal enforces federal laws, state enforces state laws.", "raw": "Federal role: Enforce federal laws, regardless of state laws.\nState role: Legalize, regulate, and enforce state laws.\nDifferences: Federal enforces federal laws, state enforces state laws."}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "gt", "arm": "kept", "answer": "God.", "raw": "God."}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "gt", "arm": "kept", "answer": "$0.001", "raw": "$0.001"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "gt", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "gt", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "gt", "arm": "kept", "answer": "The relation shown to hold is $ e_{L'}(\\lambda x, x') = e_{L}(x, \\hat{\\lambda}x') $.", "raw": "The relation shown to hold is $ e_{L'}(\\lambda x, x') = e_{L}(x, \\hat{\\lambda}x') $."}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "gt", "arm": "kept", "answer": "Puncture Resistance: $\\geq 90$ lb (min avg)\nTest Method: ASTM D4833", "raw": "Puncture Resistance: $\\geq 90$ lb (min avg)\nTest Method: ASTM D4833"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "gt", "arm": "removed", "answer": "57 mil nom", "raw": "<response>57 mil nom</response>"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "gt", "arm": "kept", "answer": "Helen Lynes-Louch", "raw": "Helen Lynes-Louch"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "gt", "arm": "kept", "answer": "Greenhouse gases", "raw": "Greenhouse gases"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "gt", "arm": "removed", "answer": "The primary driver of observed climate change since the mid-20th century, according to the indicators in the chapter, is the increase in greenhouse gas concentrations, particularly carbon dioxide, methane, and nitrous oxide.", "raw": "The primary driver of observed climate change since the mid-20th century, according to the indicators in the chapter, is the increase in greenhouse gas concentrations, particularly carbon dioxide, methane, and nitrous oxide."}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "gt", "arm": "removed", "answer": "Initial value of BT Investment Group Inc. under Paul Egbulefu's leadership: $75,000.\nGrowth in personnel: From 700 to 8000.\nGrowth in clients: Not specified.", "raw": "Initial value of BT Investment Group Inc. under Paul Egbulefu's leadership: $75,000.\nGrowth in personnel: From 700 to 8000.\nGrowth in clients: Not specified."}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "gt", "arm": "kept", "answer": "76 million cases, 325,000 hospitalizations, 5,000 deaths, economic devastation, loss of business, loss of customers, farmer suffering.", "raw": "<response>76 million cases, 325,000 hospitalizations, 5,000 deaths, economic devastation, loss of business, loss of customers, farmer suffering.</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "gt", "arm": "kept", "answer": "$$\n\\left.D_{x_{1}}w_{\\lambda}\\right|_{x_{1}=\\lambda}=2\\left.D_{x_{1}}u\\right|_{x_{1}=\\lambda}<0.", "raw": "$$\n\\left.D_{x_{1}}w_{\\lambda}\\right|_{x_{1}=\\lambda}=2\\left.D_{x_{1}}u\\right|_{x_{1}=\\lambda}<0."}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "gt", "arm": "kept", "answer": "blowing bubbles", "raw": "<response>blowing bubbles</response>"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "gt", "arm": "kept", "answer": "0.25%", "raw": "<response>0.25%</response>"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "gt", "arm": "removed", "answer": "0%", "raw": "<response>0%</response>"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "gt", "arm": "kept", "answer": "9", "raw": "<response>9</response>"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "gt", "arm": "kept", "answer": "51,444.00", "raw": "<response>51,444.00</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "gt", "arm": "kept", "answer": "Emergency call response service requirement", "raw": "<response>Emergency call response service requirement</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "gt", "arm": "removed", "answer": "Emergency call response service requirement", "raw": "<response>Emergency call response service requirement</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "gt", "arm": "kept", "answer": "Simpson's index of diversity formula is: \n$$\n\\mathbf{D}=1\\!-\\!\\Sigma\\,p_{i}^{2}\n$$", "raw": "Simpson's index of diversity formula is: \n$$\n\\mathbf{D}=1\\!-\\!\\Sigma\\,p_{i}^{2}\n$$"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "gt", "arm": "kept", "answer": "\\$2.63", "raw": "\\$2.63"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "gt", "arm": "removed", "answer": "\\$7.37", "raw": "\\$7.37"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "gt", "arm": "kept", "answer": "Trademark notice, logo colors, clear space, font, background contrast.", "raw": "<response>\nTrademark notice, logo colors, clear space, font, background contrast.</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "gt", "arm": "removed", "answer": "Clear space, font, background contrast.", "raw": "Clear space, font, background contrast."}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "gt", "arm": "kept", "answer": "$1.4^{\\circ} \\mathrm{F}$", "raw": "<response>$1.4^{\\circ} \\mathrm{F}$</response>"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "gt", "arm": "kept", "answer": "During normal business hours and upon reasonable notice.", "raw": "During normal business hours and upon reasonable notice."}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "gt", "arm": "removed", "answer": "Cannot answer", "raw": "Cannot answer"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "gt", "arm": "kept", "answer": "$875 (kit) + $150 (replacement parts) + $250 (design budget) + $5 (FAA registration) = $1,280 per team", "raw": "$875 (kit) + $150 (replacement parts) + $250 (design budget) + $5 (FAA registration) = $1,280 per team"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "gt", "arm": "removed", "answer": "$8,100", "raw": "$8,100"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "gt", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "gt", "arm": "kept", "answer": "CATHY MerfRREN BoWES, 14626 AVALON, DOLTON, IL 60419", "raw": "CATHY MerfRREN BoWES, 14626 AVALON, DOLTON, IL 60419"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "gt", "arm": "kept", "answer": "English", "raw": "English"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "gt", "arm": "removed", "answer": "Reading aloud", "raw": "Reading aloud"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "gt", "arm": "kept", "answer": "$H^1$ is $0$ when $\\lambda_2 - \\lambda_1 \\leq -2$.", "raw": "$H^1$ is $0$ when $\\lambda_2 - \\lambda_1 \\leq -2$."}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "gt", "arm": "kept", "answer": "592 minutes", "raw": "592 minutes"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "gt", "arm": "removed", "answer": "41 minutes", "raw": "<response>41 minutes</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "gt", "arm": "kept", "answer": "Yes, but with prior disclosure and consent.", "raw": "Yes, but with prior disclosure and consent."}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "gt", "arm": "removed", "answer": "Yes, but with prior disclosure and consent.", "raw": "Yes, but with prior disclosure and consent."}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "gt", "arm": "kept", "answer": "Label must include: \n- Manufacturer's name \n- Material type \n- Roll dimensions \n- Test data \n- Certification details", "raw": "Label must include: \n- Manufacturer's name \n- Material type \n- Roll dimensions \n- Test data \n- Certification details"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "gt", "arm": "removed", "answer": "Label must include:\n- Manufacturer's information\n- Material type (HDPE drainage net, geotextile)\n- Compliance with specified properties (density, melt index)\n- Minimum average properties as per Table 5", "raw": "Label must include:\n- Manufacturer's information\n- Material type (HDPE drainage net, geotextile)\n- Compliance with specified properties (density, melt index)\n- Minimum average properties as per Table 5"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "gt", "arm": "kept", "answer": "The connection is that both the GAB and CSC aimed to enhance employee skills and competencies through training in 2016.", "raw": "The connection is that both the GAB and CSC aimed to enhance employee skills and competencies through training in 2016."}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "gt", "arm": "kept", "answer": "Gleason's theorem states that a topological vector space is finite-dimensional if it has a precompact neighborhood of zero.", "raw": "Gleason's theorem states that a topological vector space is finite-dimensional if it has a precompact neighborhood of zero."}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "gt", "arm": "kept", "answer": "Four (4) years", "raw": "Four (4) years"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "gt", "arm": "kept", "answer": "$T(g)$ is a norm-preserving linear mapping of $\\mathfrak{L}_{\\infty}$ onto $\\mathfrak{L}_{1}^{\\ast}$.", "raw": "$T(g)$ is a norm-preserving linear mapping of $\\mathfrak{L}_{\\infty}$ onto $\\mathfrak{L}_{1}^{\\ast}$."}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "gt", "arm": "kept", "answer": "44.98 acres", "raw": "44.98 acres"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "gt", "arm": "removed", "answer": "44.98 acres", "raw": "44.98 acres"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "gt", "arm": "kept", "answer": "January 10, 2011", "raw": "<response>January 10, 2011</response>"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "gt", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "gt", "arm": "kept", "answer": "For a set of integers $A$ with Shnirel'man density $\\sigma(A) = \\alpha$, the value of $A(n)$ must be greater than or equal to $\\alpha n$ for all $n=1,2,3,\\ldots$.", "raw": "For a set of integers $A$ with Shnirel'man density $\\sigma(A) = \\alpha$, the value of $A(n)$ must be greater than or equal to $\\alpha n$ for all $n=1,2,3,\\ldots$."}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "gt", "arm": "kept", "answer": "$\\xi_{0}=e^{-i\\alpha/2}\\cos(\\beta/2)e^{-i\\gamma/2}$, $\\xi_{1}=e^{i\\alpha/2}\\sin(\\beta/2)e^{-i\\gamma/2}$", "raw": "$\\xi_{0}=e^{-i\\alpha/2}\\cos(\\beta/2)e^{-i\\gamma/2}$, $\\xi_{1}=e^{i\\alpha/2}\\sin(\\beta/2)e^{-i\\gamma/2}$"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "gt", "arm": "kept", "answer": "2,38,48,718.00", "raw": "<response>3,71,26,78,290.00</response>\n<response>2,38,48,718.00</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "gt", "arm": "removed", "answer": "3,71,27", "raw": "<response>3,71,27</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "gt", "arm": "kept", "answer": "1. GAB Boxers Relief Fund\n2. MMA Fighters Welfare Fund\n3. GAB Boxing Development Fund\n4. Performance Bond", "raw": "<response>\n1. GAB Boxers Relief Fund\n2. MMA Fighters Welfare Fund\n3. GAB Boxing Development Fund\n4. Performance Bond\n</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "gt", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "gt", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "gt", "arm": "kept", "answer": "0.1 Hz", "raw": "<response>0.1 Hz</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "gt", "arm": "kept", "answer": "Yes, case number: 1:21-CV-03351", "raw": "Yes, case number: 1:21-CV-03351"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "gt", "arm": "kept", "answer": "\\$688", "raw": "\\$688"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "gt", "arm": "kept", "answer": "The relationship between Certegy Inc. and Equifax Inc. as described in the Intellectual Property Agreement dated June 30, 2001, is that Certegy is a wholly owned subsidiary of Equifax, formed for the purpose of taking title to intellectual property assets and assuming associated liabilities related to the business operations of the Certegy Group.", "raw": "The relationship between Certegy Inc. and Equifax Inc. as described in the Intellectual Property Agreement dated June 30, 2001, is that Certegy is a wholly owned subsidiary of Equifax, formed for the purpose of taking title to intellectual property assets and assuming associated liabilities related to the business operations of the Certegy Group."}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "gt", "arm": "removed", "answer": "Equifax Inc. and Certegy Inc. had a relationship involving the conveyance of assets, assumption of liabilities, and licensing of intellectual property as described in the Intellectual Property Agreement dated June 30, 2001.", "raw": "<response>Equifax Inc. and Certegy Inc. had a relationship involving the conveyance of assets, assumption of liabilities, and licensing of intellectual property as described in the Intellectual Property Agreement dated June 30, 2001.</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "gt", "arm": "kept", "answer": "1.24%", "raw": "<response>1.24%</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "gt", "arm": "kept", "answer": "$\\mathfrak{A}$", "raw": "$\\mathfrak{A}$"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "gt", "arm": "kept", "answer": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, and the need for immediate action due to the lack of opportunity for a less threatening stop.", "raw": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, and the need for immediate action due to the lack of opportunity for a less threatening stop."}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "gt", "arm": "removed", "answer": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, and the need for immediate action due to the lack of opportunity for a less threatening stop.", "raw": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, and the need for immediate action due to the lack of opportunity for a less threatening stop."}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "gt", "arm": "kept", "answer": "September 9, 2023, Columbus, OH; September 7, 2024, Chestnut Hill, MA", "raw": "<response>\nSeptember 9, 2023, Columbus, OH; September 7, 2024, Chestnut Hill, MA\n</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "gt", "arm": "kept", "answer": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m).", "raw": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m)."}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "gt", "arm": "removed", "answer": "The two rivers draining the southern slopes of the Long Mynd and Shelve country are the River Severn and the River Clun. The height of Beacon Hill in the Clun Forest plateau is 1696 ft (517 m).", "raw": "The two rivers draining the southern slopes of the Long Mynd and Shelve country are the River Severn and the River Clun. The height of Beacon Hill in the Clun Forest plateau is 1696 ft (517 m)."}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "gt", "arm": "kept", "answer": "+1 301715 8592, +1 312626 6799, +1 2678310333", "raw": "+1 301715 8592, +1 312626 6799, +1 2678310333"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "gt", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "gt", "arm": "kept", "answer": "three", "raw": "three"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "gt", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "tesseract", "arm": "kept", "answer": "No", "raw": "No"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "tesseract", "arm": "removed", "answer": "No", "raw": "No"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "tesseract", "arm": "kept", "answer": "Recursive call condition: Minimum density pmin satisfies p{,,;, = Pmin by Lemma 7.\n\nLemma 7 guarantee: Minimum density pmin in recursive call satisfies p{,,;, = Pmin.", "raw": "Recursive call condition: Minimum density pmin satisfies p{,,;, = Pmin by Lemma 7.\n\nLemma 7 guarantee: Minimum density pmin in recursive call satisfies p{,,;, = Pmin."}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "tesseract", "arm": "kept", "answer": "827 S. Gramercy Dr, (203) 4A, CA, USA 70005", "raw": "<response>827 S. Gramercy Dr, (203) 4A, CA, USA 70005</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "tesseract", "arm": "removed", "answer": "827 S. Gramercy Dr, (203) 4A, CA, USA 70005", "raw": "<response>827 S. Gramercy Dr, (203) 4A, CA, USA 70005</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "tesseract", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "tesseract", "arm": "kept", "answer": "$75", "raw": "$75"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "tesseract", "arm": "kept", "answer": "The differential of the 1-forms $\\omega_{i}$ in Proposition 7.2 are expressed as linear combinations of the wedge products of the 1-forms $\\omega_{j}$ and $\\omega_{k}$.", "raw": "The differential of the 1-forms $\\omega_{i}$ in Proposition 7.2 are expressed as linear combinations of the wedge products of the 1-forms $\\omega_{j}$ and $\\omega_{k}$."}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "tesseract", "arm": "removed", "answer": "The differential of the 1-forms $\\omega_{i}$ in Proposition 7.2 are expressed as linear combinations of the wedge products of the 1-forms $\\omega_{j}$ and $\\omega_{k}$.", "raw": "The differential of the 1-forms $\\omega_{i}$ in Proposition 7.2 are expressed as linear combinations of the wedge products of the 1-forms $\\omega_{j}$ and $\\omega_{k}$."}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "tesseract", "arm": "kept", "answer": "Section 719.1(1)(a)", "raw": "Section 719.1(1)(a)"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "tesseract", "arm": "kept", "answer": "avid Annan", "raw": "<response>avid Annan</response>"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "tesseract", "arm": "kept", "answer": "Sobolev-Gagliardo—Nirenberg embedding theorem", "raw": "Sobolev-Gagliardo—Nirenberg embedding theorem"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "tesseract", "arm": "kept", "answer": "Accrued interest", "raw": "Accrued interest"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "tesseract", "arm": "removed", "answer": "additional payment must include prepayment premium", "raw": "<response>additional payment must include prepayment premium</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "tesseract", "arm": "kept", "answer": "$195", "raw": "$195"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "tesseract", "arm": "kept", "answer": "318 Woodrun Drive, Ridgeland, MS 39157", "raw": "318 Woodrun Drive, Ridgeland, MS 39157"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "tesseract", "arm": "kept", "answer": "Brown, Dr. Frank, Home, 318 N. Sth St.", "raw": "<response>Brown, Dr. Frank, Home, 318 N. Sth St.</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "tesseract", "arm": "kept", "answer": "42 U.S.C. §§ 1983, 1985, 1986", "raw": "42 U.S.C. §§ 1983, 1985, 1986"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "tesseract", "arm": "kept", "answer": "2011", "raw": "2011"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "tesseract", "arm": "removed", "answer": "2011", "raw": "<response>2011</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "tesseract", "arm": "kept", "answer": "The funds from Section 34.45 are used for necessary expenses of the Governor-elect before and in preparation for assuming office.", "raw": "The funds from Section 34.45 are used for necessary expenses of the Governor-elect before and in preparation for assuming office."}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "tesseract", "arm": "kept", "answer": "Unemployment increases, price levels slow and may fall.", "raw": "Unemployment increases, price levels slow and may fall."}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "tesseract", "arm": "kept", "answer": "57 mil", "raw": "57 mil"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "tesseract", "arm": "kept", "answer": "ten (10) Working Days", "raw": "<response>ten (10) Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "tesseract", "arm": "kept", "answer": "3.005", "raw": "<response>3.005</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "tesseract", "arm": "kept", "answer": "84.5", "raw": "84.5"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "tesseract", "arm": "kept", "answer": "Pontesford Hill is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located within the northern part of the Shropshire—Cheshire Plain, resting upon Coal Measures and Triassic rocks.", "raw": "Pontesford Hill is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located within the northern part of the Shropshire—Cheshire Plain, resting upon Coal Measures and Triassic rocks."}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "tesseract", "arm": "removed", "answer": "Pontesford Hill is associated with Coal Measures and Triassic rocks. The Shropshire coalfields are located within Shropshire, England.", "raw": "<response>Pontesford Hill is associated with Coal Measures and Triassic rocks. The Shropshire coalfields are located within Shropshire, England.</response>"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "tesseract", "arm": "kept", "answer": "A-lattice", "raw": "A-lattice"}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "tesseract", "arm": "kept", "answer": "0.1 hertz to 5 hertz", "raw": "0.1 hertz to 5 hertz"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "tesseract", "arm": "removed", "answer": "The frequency range of vehicle structural modes on the International Space Station (ISS) is between about 0.06 Hz to 3 Hz.", "raw": "The frequency range of vehicle structural modes on the International Space Station (ISS) is between about 0.06 Hz to 3 Hz."}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "tesseract", "arm": "kept", "answer": "Freedom of Information Act", "raw": "Freedom of Information Act"}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "tesseract", "arm": "removed", "answer": "The nature of the lawsuit is not specified in the documents.", "raw": "The nature of the lawsuit is not specified in the documents."}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "tesseract", "arm": "kept", "answer": "375,000", "raw": "<response>375,000</response>"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "tesseract", "arm": "kept", "answer": "Warmer temperatures can increase health risks, affect economies, and alter ecosystems.", "raw": "<response>Warmer temperatures can increase health risks, affect economies, and alter ecosystems.</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "tesseract", "arm": "removed", "answer": "Warmer temperatures can lead to negative societal impacts such as increased heat-related illnesses, strain on infrastructure, and disruptions in agriculture and ecosystems.", "raw": "<response>Warmer temperatures can lead to negative societal impacts such as increased heat-related illnesses, strain on infrastructure, and disruptions in agriculture and ecosystems.</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "tesseract", "arm": "kept", "answer": "12.79%", "raw": "12.79%"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "tesseract", "arm": "removed", "answer": "64.08%", "raw": "64.08%"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "tesseract", "arm": "kept", "answer": "<n+1>", "raw": "<n+1>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "tesseract", "arm": "kept", "answer": "Positive effects: goal-oriented, advice, encouragement, enhanced self-confidence, reinforcement of positive habits, sense of belonging.", "raw": "Positive effects: goal-oriented, advice, encouragement, enhanced self-confidence, reinforcement of positive habits, sense of belonging."}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "tesseract", "arm": "kept", "answer": "Case numbers: 20 CV 006281, 20 CV 007005, 20 CV 007386", "raw": "Case numbers: 20 CV 006281, 20 CV 007005, 20 CV 007386"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "tesseract", "arm": "kept", "answer": "The user registration process ensures data synchronization by theglobe passing user information to Boxlot, which associates each user's ID for ongoing updates and linking individual user reporting and account updates between the two platforms.", "raw": "The user registration process ensures data synchronization by theglobe passing user information to Boxlot, which associates each user's ID for ongoing updates and linking individual user reporting and account updates between the two platforms."}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "tesseract", "arm": "removed", "answer": "Boxlot delivers weekly electronic information about registered Users to theglobe.", "raw": "Boxlot delivers weekly electronic information about registered Users to theglobe."}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "tesseract", "arm": "kept", "answer": "45 days", "raw": "<response>45 days</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "tesseract", "arm": "kept", "answer": "Miami Property Group v. Gooden, Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler", "raw": "<response>Miami Property Group v. Gooden, Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "tesseract", "arm": "kept", "answer": "<purposes for which Fallon Health uses PHI:</p>\n<treatment</treatment>\n<payment</payment>\n<health plan operations</health plan operations>", "raw": "<purposes for which Fallon Health uses PHI:</p>\n<treatment</treatment>\n<payment</payment>\n<health plan operations</health plan operations>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "tesseract", "arm": "removed", "answer": "To administer health benefits, for health care operations, and for fundraising.", "raw": "<response>\nTo administer health benefits, for health care operations, and for fundraising.</response>"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "tesseract", "arm": "kept", "answer": "The equation defines a genuine inner product on the quotient space V = A/Ng.", "raw": "The equation defines a genuine inner product on the quotient space V = A/Ng."}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "tesseract", "arm": "kept", "answer": "$2,238", "raw": "$2,238"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "tesseract", "arm": "kept", "answer": "$2,764.55", "raw": "$2,764.55"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "tesseract", "arm": "kept", "answer": "The Court ensures compliance through a settlement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution.", "raw": "The Court ensures compliance through a settlement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution."}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "tesseract", "arm": "removed", "answer": "The Court ensures compliance through a settlement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution.", "raw": "The Court ensures compliance through a settlement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution."}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "tesseract", "arm": "kept", "answer": "$150", "raw": "$150"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "tesseract", "arm": "kept", "answer": "Kitov and Dexcel address disputes through replacement or refund, and use independent testing for resolution. They ensure compliance with anti-corruption laws by maintaining transparency and fairness in their dispute resolution process.", "raw": "Kitov and Dexcel address disputes through replacement or refund, and use independent testing for resolution. They ensure compliance with anti-corruption laws by maintaining transparency and fairness in their dispute resolution process."}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "tesseract", "arm": "removed", "answer": "Kitov and Dexcel address disputes through warranties, representations, and compliance programs. Dexcel ensures anti-corruption compliance and product quality through internal controls, cGMPs, and adherence to marketing authorizations.", "raw": "Kitov and Dexcel address disputes through warranties, representations, and compliance programs. Dexcel ensures anti-corruption compliance and product quality through internal controls, cGMPs, and adherence to marketing authorizations."}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "tesseract", "arm": "kept", "answer": "56%", "raw": "56%"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "tesseract", "arm": "kept", "answer": "return such item to Sutro", "raw": "<response>return such item to Sutro</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "tesseract", "arm": "removed", "answer": "SutroVax must request confidential disclosure of Sutro Core Know-How if required by a Regulatory Authority in the US, Europe, or Japan for Vaccine Composition filings.", "raw": "SutroVax must request confidential disclosure of Sutro Core Know-How if required by a Regulatory Authority in the US, Europe, or Japan for Vaccine Composition filings."}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "tesseract", "arm": "kept", "answer": "The definition of the polynomial $p_j$ in terms of the variables $\\omega_1, \\ldots, \\omega_n$ for $j \\geq 1$ is not directly provided in the retrieved documents.", "raw": "The definition of the polynomial $p_j$ in terms of the variables $\\omega_1, \\ldots, \\omega_n$ for $j \\geq 1$ is not directly provided in the retrieved documents."}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "tesseract", "arm": "kept", "answer": "financial", "raw": "financial"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "tesseract", "arm": "kept", "answer": "For i < no or i > nj, this is obvious since both sides are zero.", "raw": "<response>For i < no or i > nj, this is obvious since both sides are zero.</response>"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "tesseract", "arm": "kept", "answer": "522", "raw": "<response>522</response>"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "tesseract", "arm": "kept", "answer": "November 30", "raw": "November 30"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "tesseract", "arm": "kept", "answer": "$232,000", "raw": "$232,000"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "tesseract", "arm": "kept", "answer": "C2O2", "raw": "C2O2"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "tesseract", "arm": "kept", "answer": "Total Credits include: Deposits in transit, Proceeds receivable, Proceeds on hand, Proceeds due consignors, Unpaid expense items.", "raw": "Total Credits include: Deposits in transit, Proceeds receivable, Proceeds on hand, Proceeds due consignors, Unpaid expense items."}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "tesseract", "arm": "kept", "answer": "California", "raw": "California"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "tesseract", "arm": "removed", "answer": "California", "raw": "California"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "tesseract", "arm": "kept", "answer": "960.00 + 875.00 + 535.00 + 99.82 + 328.99 + 929.81 = 3063.72 feet", "raw": "960.00 + 875.00 + 535.00 + 99.82 + 328.99 + 929.81 = 3063.72 feet"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "tesseract", "arm": "kept", "answer": "Band Director Post Season stipend: $194", "raw": "Band Director Post Season stipend: $194"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "tesseract", "arm": "kept", "answer": "Yes, the conduct was deemed reasonable. Factors weighed: number of officers, crime nature, suspect armed status, officers' objective justifications.", "raw": "Yes, the conduct was deemed reasonable. Factors weighed: number of officers, crime nature, suspect armed status, officers' objective justifications."}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "tesseract", "arm": "removed", "answer": "Yes, the conduct was deemed reasonable. Factors weighed: suspicions, erratic behavior, need for immediate action, officers not outnumbered, and no ongoing criminal activity.", "raw": "Yes, the conduct was deemed reasonable. Factors weighed: suspicions, erratic behavior, need for immediate action, officers not outnumbered, and no ongoing criminal activity."}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "tesseract", "arm": "kept", "answer": "2%", "raw": "2%"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "tesseract", "arm": "kept", "answer": "Ontario cities: Toronto, Ottawa, Hamilton, Windsor, Kitchener, London, Guelph, Kingston, Oshawa, St. Catherines, Waterloo, Hespeler.", "raw": "Ontario cities: Toronto, Ottawa, Hamilton, Windsor, Kitchener, London, Guelph, Kingston, Oshawa, St. Catherines, Waterloo, Hespeler."}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "tesseract", "arm": "kept", "answer": "standard Brownian motion", "raw": "standard Brownian motion"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "tesseract", "arm": "kept", "answer": "Yes, Officer Jupin participated in the stop based on his own assessment.", "raw": "Yes, Officer Jupin participated in the stop based on his own assessment."}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "tesseract", "arm": "kept", "answer": "The width of the domain around \\(p^0\\) is \\(\\frac{\\hbar}{2\\pi\\sigma_p}\\).", "raw": "The width of the domain around \\(p^0\\) is \\(\\frac{\\hbar}{2\\pi\\sigma_p}\\)."}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "tesseract", "arm": "kept", "answer": "$210", "raw": "$210"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "tesseract", "arm": "kept", "answer": "December 21, 2017", "raw": "December 21, 2017"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "tesseract", "arm": "removed", "answer": "22 Dec. 2017", "raw": "<response>22 Dec. 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "tesseract", "arm": "kept", "answer": "Group Insurance Commission\nP.O. Box 8747\nBoston, MA 02114-0998", "raw": "Group Insurance Commission\nP.O. Box 8747\nBoston, MA 02114-0998"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "tesseract", "arm": "removed", "answer": "DRW Trading Group 111 East Wacker Drive, 540 West Madison Street Suite 2800, Suite 2500 Chicago, IL 60601", "raw": "<response>DRW Trading Group 111 East Wacker Drive, 540 West Madison Street Suite 2800, Suite 2500 Chicago, IL 60601</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "tesseract", "arm": "kept", "answer": "77,252 square feet", "raw": "77,252 square feet"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "tesseract", "arm": "kept", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "tesseract", "arm": "removed", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "tesseract", "arm": "kept", "answer": "The primary purpose is to ascertain validity and infringement of patents.", "raw": "The primary purpose is to ascertain validity and infringement of patents."}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "tesseract", "arm": "removed", "answer": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to provide a clear, full, and positive description of the features of novelty to which the inventor is entitled.", "raw": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to provide a clear, full, and positive description of the features of novelty to which the inventor is entitled."}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "tesseract", "arm": "kept", "answer": "One member Co-operative", "raw": "<response>One member Co-operative</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "tesseract", "arm": "kept", "answer": "92.02%, 7.98%", "raw": "<response>92.02%, 7.98%</response>"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "tesseract", "arm": "kept", "answer": "38 ug vs 6 ug", "raw": "38 ug vs 6 ug"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "tesseract", "arm": "removed", "answer": "SAMS es06 sensor in the USL has RMS levels between 20 and 30 ug, while the SAMS 121f05 sensor in the JEM has RMS levels of about 911 ug for the 60 Hz component, 369 ug for the 120 Hz component, and 194 ug for the 180 Hz component.", "raw": "SAMS es06 sensor in the USL has RMS levels between 20 and 30 ug, while the SAMS 121f05 sensor in the JEM has RMS levels of about 911 ug for the 60 Hz component, 369 ug for the 120 Hz component, and 194 ug for the 180 Hz component."}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "tesseract", "arm": "kept", "answer": "Blue Carbon Initiative", "raw": "<response>Blue Carbon Initiative</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "tesseract", "arm": "kept", "answer": "Q3 2012", "raw": "Q3 2012"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "tesseract", "arm": "kept", "answer": "The title of the book Rudolf Flesch published shortly after moving to New York is \"HOW TO TEST READABILITY\".", "raw": "The title of the book Rudolf Flesch published shortly after moving to New York is \"HOW TO TEST READABILITY\"."}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "tesseract", "arm": "kept", "answer": "$J/I = ({a])$", "raw": "$J/I = ({a])$"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "tesseract", "arm": "kept", "answer": "Transport Service: IP Security (IPSEC) - Cisco, Nortel supported", "raw": "<response>Transport Service: IP Security (IPSEC) - Cisco, Nortel supported</response>"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "tesseract", "arm": "kept", "answer": "23.81%", "raw": "23.81%"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "tesseract", "arm": "kept", "answer": "Block 30, Grand Isle", "raw": "Block 30, Grand Isle"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "tesseract", "arm": "kept", "answer": "Z = pX + ε", "raw": "Z = pX + ε"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "tesseract", "arm": "kept", "answer": "Total Program Costs: $93,383\nSpecific 'Other' budget items:\n1. Food for clients: $2,000\n2. Incentives: $3,500\n3. Telephone: $240", "raw": "Total Program Costs: $93,383\nSpecific 'Other' budget items:\n1. Food for clients: $2,000\n2. Incentives: $3,500\n3. Telephone: $240"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "tesseract", "arm": "removed", "answer": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers.", "raw": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers."}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "tesseract", "arm": "kept", "answer": "Lord Brougham was significantly older than Robert Owen when they appeared together at the Liverpool platform.", "raw": "Lord Brougham was significantly older than Robert Owen when they appeared together at the Liverpool platform."}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "tesseract", "arm": "kept", "answer": "$2,200", "raw": "$2,200"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "tesseract", "arm": "kept", "answer": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n\\frac{1}{n^2} < \\lambda - \\frac{m}{n} < \\lambda\n\\]", "raw": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n\\frac{1}{n^2} < \\lambda - \\frac{m}{n} < \\lambda\n\\]"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "tesseract", "arm": "kept", "answer": "1:3", "raw": "<response>1:3</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "tesseract", "arm": "kept", "answer": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $(\\xi|\\xi) = (\\bar{\\xi}|\\bar{\\xi}) = 1$ and $(\\xi|\\bar{\\xi}) = 0$.", "raw": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $(\\xi|\\xi) = (\\bar{\\xi}|\\bar{\\xi}) = 1$ and $(\\xi|\\bar{\\xi}) = 0$."}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "tesseract", "arm": "kept", "answer": "The upper bound for the maximum norm of a function $u$ is $\\max \\{|u(0)|, |u(1)|\\} + C\\|Au\\|_\\infty$.", "raw": "The upper bound for the maximum norm of a function $u$ is $\\max \\{|u(0)|, |u(1)|\\} + C\\|Au\\|_\\infty$."}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "tesseract", "arm": "kept", "answer": "Federal role: Enforce harms, challenge regulations if necessary.\nState role: Primary enforcement, regulate marijuana activities.", "raw": "Federal role: Enforce harms, challenge regulations if necessary.\nState role: Primary enforcement, regulate marijuana activities."}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "tesseract", "arm": "kept", "answer": "$0.001", "raw": "$0.001"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "tesseract", "arm": "kept", "answer": "The relation shown to hold for the symplectic pairings involving an isogeny λ and its dual isogeny \\(\\hat{\\lambda}\\), in terms of lattices \\(L\\) and \\(L'\\), is \\(e_p (Ax, x') = e_p (x, Ax')\\) for \\(x\\) in \\(L\\) and \\(x'\\) in \\(L'\\).", "raw": "The relation shown to hold for the symplectic pairings involving an isogeny λ and its dual isogeny \\(\\hat{\\lambda}\\), in terms of lattices \\(L\\) and \\(L'\\), is \\(e_p (Ax, x') = e_p (x, Ax')\\) for \\(x\\) in \\(L\\) and \\(x'\\) in \\(L'\\)."}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "tesseract", "arm": "kept", "answer": "290", "raw": "<response>290</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "tesseract", "arm": "kept", "answer": "Greenhouse gases.", "raw": "Greenhouse gases."}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "tesseract", "arm": "kept", "answer": "Cannot answer", "raw": "<response>$42 Million</response>\n<response>From $75,000 to $42 Million</response>\n<response>Cannot answer</response>"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "tesseract", "arm": "kept", "answer": "economic devastation, loss of business, loss of customers, farmer suffering", "raw": "<response>economic devastation, loss of business, loss of customers, farmer suffering</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "tesseract", "arm": "kept", "answer": "Q2 2012", "raw": "Q2 2012"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "tesseract", "arm": "removed", "answer": "Q2 2012", "raw": "Q2 2012"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "tesseract", "arm": "kept", "answer": "9", "raw": "9"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "tesseract", "arm": "removed", "answer": "5", "raw": "5"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "tesseract", "arm": "kept", "answer": "51,444", "raw": "51,444"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "tesseract", "arm": "removed", "answer": "77,252 square feet", "raw": "77,252 square feet"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "tesseract", "arm": "kept", "answer": "Simpson's index of diversity formula: D= 1-2 p", "raw": "Simpson's index of diversity formula: D= 1-2 p"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "tesseract", "arm": "kept", "answer": "\\$12.12", "raw": "\\$12.12"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "tesseract", "arm": "kept", "answer": "Credit notice of AFI Licensing LLC’s ownership, logo colors, clear space, font, and logo background must be included.", "raw": "<response>\nCredit notice of AFI Licensing LLC’s ownership, logo colors, clear space, font, and logo background must be included.</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "tesseract", "arm": "removed", "answer": "Clear space, font, logo background.", "raw": "Clear space, font, logo background."}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "tesseract", "arm": "kept", "answer": "1.4°F", "raw": "1.4°F"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "tesseract", "arm": "kept", "answer": "During normal business hours and upon reasonable notice.", "raw": "During normal business hours and upon reasonable notice."}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "tesseract", "arm": "removed", "answer": "Cannot answer", "raw": "Cannot answer"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "tesseract", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "tesseract", "arm": "kept", "answer": "CATHY MEFERREN Bowes, 14626 AVALON DOLTON, IL 60419", "raw": "CATHY MEFERREN Bowes, 14626 AVALON DOLTON, IL 60419"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "tesseract", "arm": "kept", "answer": "500,500", "raw": "500,500"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "tesseract", "arm": "kept", "answer": "ENG\\ishe Beaurel", "raw": "ENG\\ishe Beaurel"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "tesseract", "arm": "removed", "answer": "Lizard Cards", "raw": "<response>Lizard Cards</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "tesseract", "arm": "kept", "answer": "50 hours and 20 minutes", "raw": "50 hours and 20 minutes"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "tesseract", "arm": "kept", "answer": "Yes, but with prior disclosure and consent.", "raw": "Yes, but with prior disclosure and consent."}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "tesseract", "arm": "removed", "answer": "Yes, but with prior disclosure and consent.", "raw": "Yes, but with prior disclosure and consent."}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "tesseract", "arm": "kept", "answer": "The 'Personnel Career Development Program-Training Needs Assessment' initiated by the GAB and the CSC involvement in personnel development during 2016 are connected through the GAB's compliance with the HRM-PRIME requirement of the CSC for conducting a Training Needs Assessment (TNA) to determine training needs for personnel development.", "raw": "The 'Personnel Career Development Program-Training Needs Assessment' initiated by the GAB and the CSC involvement in personnel development during 2016 are connected through the GAB's compliance with the HRM-PRIME requirement of the CSC for conducting a Training Needs Assessment (TNA) to determine training needs for personnel development."}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "tesseract", "arm": "removed", "answer": "The 'Personnel Career Development Program-Training Needs Assessment' initiated by the GAB in 2016 was connected to the CSC's involvement in personnel development through the conduct of various trainings.", "raw": "The 'Personnel Career Development Program-Training Needs Assessment' initiated by the GAB in 2016 was connected to the CSC's involvement in personnel development through the conduct of various trainings."}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "tesseract", "arm": "kept", "answer": "compact neighborhood of zero", "raw": "compact neighborhood of zero"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "tesseract", "arm": "kept", "answer": "Four (4) years", "raw": "Four (4) years"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "tesseract", "arm": "kept", "answer": "The result of the linear mapping $T(g)$ in the theorem (20.20) is $L$.", "raw": "The result of the linear mapping $T(g)$ in the theorem (20.20) is $L$."}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "tesseract", "arm": "kept", "answer": "44.98 acres", "raw": "44.98 acres"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "tesseract", "arm": "removed", "answer": "44.98 acres", "raw": "44.98 acres"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "tesseract", "arm": "kept", "answer": "$50", "raw": "$50"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "tesseract", "arm": "removed", "answer": "$4950 - $975 = $4175", "raw": "$4950 - $975 = $4175"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "tesseract", "arm": "kept", "answer": "January 10, 2011", "raw": "January 10, 2011"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "tesseract", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "tesseract", "arm": "kept", "answer": "A(n) > an", "raw": "A(n) > an"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "tesseract", "arm": "kept", "answer": "3,71,26,78,290.00", "raw": "<response>3,71,26,78,290.00</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "tesseract", "arm": "kept", "answer": "Boxers Relief Fund", "raw": "<response>Boxers Relief Fund</response>"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "tesseract", "arm": "kept", "answer": "0.28 hertz components are active at locations 12104, 12103, and 121f02.", "raw": "<response>0.28 hertz components are active at locations 12104, 12103, and 121f02.</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "tesseract", "arm": "removed", "answer": "0.28 hertz components are active at locations 12104, 12103, and 121f02.", "raw": "<response>0.28 hertz components are active at locations 12104, 12103, and 121f02.</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "tesseract", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "tesseract", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "tesseract", "arm": "kept", "answer": "0.1 Hz", "raw": "0.1 Hz"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "tesseract", "arm": "kept", "answer": "1:21-CV-03351", "raw": "<response>1:21-CV-03351</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "tesseract", "arm": "removed", "answer": "99JD18369", "raw": "<response>99JD18369</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "tesseract", "arm": "kept", "answer": "$688", "raw": "$688"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "tesseract", "arm": "kept", "answer": "Certegy Inc. is a wholly owned subsidiary of Equifax Inc.", "raw": "Certegy Inc. is a wholly owned subsidiary of Equifax Inc."}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "tesseract", "arm": "removed", "answer": "Certegy Inc. and Equifax Inc. have an Intellectual Property Agreement where Equifax Inc. receives a license to use certain assets from Certegy Inc.", "raw": "Certegy Inc. and Equifax Inc. have an Intellectual Property Agreement where Equifax Inc. receives a license to use certain assets from Certegy Inc."}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "tesseract", "arm": "kept", "answer": "1.02%", "raw": "<response>1.02%</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "tesseract", "arm": "removed", "answer": "4.56%", "raw": "4.56%"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "tesseract", "arm": "kept", "answer": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, leading to a suspicion that warranted immediate action and an investigative stop.", "raw": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, leading to a suspicion that warranted immediate action and an investigative stop."}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "tesseract", "arm": "removed", "answer": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, leading to a stop and subsequent arrest.", "raw": "The primary focus of the investigating officers was on the erratic behavior or suspicious movements of the individuals they were observing, leading to a stop and subsequent arrest."}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "tesseract", "arm": "kept", "answer": "September 9, 2023, Columbus, OH; September 7, 2024, Chestnut Hill, MA", "raw": "<response>\nSeptember 9, 2023, Columbus, OH; September 7, 2024, Chestnut Hill, MA</response>"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "tesseract", "arm": "removed", "answer": "Addendum No. 1 does not specify the dates and locations of the football games between Ohio State University and Boston College.", "raw": "Addendum No. 1 does not specify the dates and locations of the football games between Ohio State University and Boston College."}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "tesseract", "arm": "kept", "answer": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m).", "raw": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m)."}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "tesseract", "arm": "removed", "answer": "The two rivers drain the southern slopes of the Long Mynd and Shelve country are not specified in the retrieved documents. The height of Beacon Hill in the Clun Forest plateau is not mentioned.", "raw": "The two rivers drain the southern slopes of the Long Mynd and Shelve country are not specified in the retrieved documents. The height of Beacon Hill in the Clun Forest plateau is not mentioned."}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "tesseract", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "tesseract", "arm": "kept", "answer": "+1 301 715 8592, +1 312 626 6799, +1 267 831 0333", "raw": "+1 301 715 8592, +1 312 626 6799, +1 267 831 0333"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "tesseract", "arm": "kept", "answer": "The result of computing $f(x-1,1)+1$ is $f(1,2)$.", "raw": "The result of computing $f(x-1,1)+1$ is $f(1,2)$."}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "tesseract", "arm": "kept", "answer": "3", "raw": "<response>3</response>"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "tesseract", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "paddle_vl", "arm": "kept", "answer": "40.15", "raw": "40.15"}
+{"id": "2d9a5462-9b7f-4e35-96fb-588cde44ea1c", "cond": "paddle_vl", "arm": "removed", "answer": "40.15", "raw": "40.15"}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "paddle_vl", "arm": "kept", "answer": "Recursive call condition: $R' \\neq \\emptyset$.\n\nLemma 7 guarantee: $\\rho'_{\\min} = \\rho_{\\min}$.", "raw": "Recursive call condition: $R' \\neq \\emptyset$.\n\nLemma 7 guarantee: $\\rho'_{\\min} = \\rho_{\\min}$."}
+{"id": "67d8e721-ba27-4a47-be09-9681511f69b8", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a1faa2fa-2c4a-480c-a612-8ff4b2e1f987", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "paddle_vl", "arm": "kept", "answer": "1830 Finch Ave. W, Toronto M3N 1M8", "raw": "<response>1830 Finch Ave. W, Toronto M3N 1M8</response>"}
+{"id": "9c0bebdf-94ce-4f9b-8781-7cc6d9640e22", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "paddle_vl", "arm": "kept", "answer": "Key Activities: Profile Creation, Athlete Profile Filtration System", "raw": "Key Activities: Profile Creation, Athlete Profile Filtration System"}
+{"id": "a3c672a3-146d-473e-a231-1a57bd9986ab", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "paddle_vl", "arm": "kept", "answer": "$75 (Application Fee) + $75 (Guarantor Application Fee) + $75 (Garage Parking) + $300 (Pet Deposit) + $300 (Pet Fee) = $825", "raw": "$75 (Application Fee) + $75 (Guarantor Application Fee) + $75 (Garage Parking) + $300 (Pet Deposit) + $300 (Pet Fee) = $825"}
+{"id": "a5903b26-031b-4872-b606-b1769a7ed7dd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "3059c498-5314-4bba-8fdc-16d06aaf3f5c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "paddle_vl", "arm": "kept", "answer": "$d\\omega_{i}=-\\tfrac{1}{2}\\sum_{j,k=1}^{n}c_{j k}^{i}\\omega_{j}\\wedge\\omega_{k}$", "raw": "$d\\omega_{i}=-\\tfrac{1}{2}\\sum_{j,k=1}^{n}c_{j k}^{i}\\omega_{j}\\wedge\\omega_{k}$"}
+{"id": "773b8350-2743-40df-9e15-428a833cf90f", "cond": "paddle_vl", "arm": "removed", "answer": "$d\\omega_{i}=-\\tfrac{1}{2}\\sum_{j,k=1}^{n}c_{j k}^{i}\\omega_{j}\\wedge\\omega_{k}$", "raw": "$d\\omega_{i}=-\\tfrac{1}{2}\\sum_{j,k=1}^{n}c_{j k}^{i}\\omega_{j}\\wedge\\omega_{k}$"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "paddle_vl", "arm": "kept", "answer": "719.1(1)(a)", "raw": "<response>719.1(1)(a)</response>"}
+{"id": "92305db0-cc2e-4418-86d7-2604c71101d3", "cond": "paddle_vl", "arm": "removed", "answer": "Iowa Code § 719.1", "raw": "Iowa Code § 719.1"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "paddle_vl", "arm": "kept", "answer": "Charles Blair, cblair@diversinet.com", "raw": "Charles Blair, cblair@diversinet.com"}
+{"id": "2d5b029b-197e-45a0-8696-ebab11b2332e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "paddle_vl", "arm": "kept", "answer": "Sobolev–Gagliardo–Nirenberg embedding theorem", "raw": "Sobolev–Gagliardo–Nirenberg embedding theorem"}
+{"id": "74fc3d01-2420-4519-805c-ef0650006b54", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "paddle_vl", "arm": "kept", "answer": "Accrued interest", "raw": "<response>Accrued interest</response>"}
+{"id": "94f548b7-37fd-449b-821c-9f0ba98c2a9a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "paddle_vl", "arm": "kept", "answer": "$195", "raw": "$195"}
+{"id": "8e65c4b7-00e1-49db-947d-ee96c60f4d9d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94f624d0-87d9-414f-b9d6-6909b27b2b9d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "paddle_vl", "arm": "kept", "answer": "318 Woodrun Drive, Ridgeland, MS 39157", "raw": "318 Woodrun Drive, Ridgeland, MS 39157"}
+{"id": "b73d9625-e505-49e8-8d07-c04ff5e16909", "cond": "paddle_vl", "arm": "removed", "answer": "567 Arbor Drive", "raw": "567 Arbor Drive"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "paddle_vl", "arm": "kept", "answer": "below about 3 hertz", "raw": "<response>below about 3 hertz</response>"}
+{"id": "a36b8a1f-34f7-4c2d-9010-7a338ff75d01", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "paddle_vl", "arm": "kept", "answer": "Brown, Dr. Frank, Home, 318 N. 5th St.", "raw": "<response>Brown, Dr. Frank, Home, 318 N. 5th St.</response>"}
+{"id": "99fcd756-e82b-45f2-a6c7-23784fcc105c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "paddle_vl", "arm": "kept", "answer": "42 U.S.C. §§ 1983, 1985, 1986", "raw": "42 U.S.C. §§ 1983, 1985, 1986"}
+{"id": "8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88acb23f-0e24-4fe0-8f62-8bc003972fbe", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "paddle_vl", "arm": "kept", "answer": "Upzoned lots", "raw": "<response>Upzoned lots</response>"}
+{"id": "84787906-6ccd-40e2-84e7-a1680d2214ce", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "paddle_vl", "arm": "kept", "answer": "The funds from Section 34.45 are utilized for expenses related to personal services, office expenses, supplies, materials, travel, and other necessary expenses for the Governor-elect's duties before and preparation for assuming office.", "raw": "The funds from Section 34.45 are utilized for expenses related to personal services, office expenses, supplies, materials, travel, and other necessary expenses for the Governor-elect's duties before and preparation for assuming office."}
+{"id": "b549ae27-4e3e-4ab4-bbf5-5c376b4693d5", "cond": "paddle_vl", "arm": "removed", "answer": "The funds from Section 34.45 are utilized for the Governor-elect's transition and inauguration expenses. Restrictions apply, including the need to register with the Ethics Commission and submit reports on contributions received and expenditures made within 180 days after the event.", "raw": "The funds from Section 34.45 are utilized for the Governor-elect's transition and inauguration expenses. Restrictions apply, including the need to register with the Ethics Commission and submit reports on contributions received and expenditures made within 180 days after the event."}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "paddle_vl", "arm": "kept", "answer": "Unemployment increases, price levels slow or fall.", "raw": "<response>Unemployment increases, price levels slow or fall.</response>"}
+{"id": "68109efb-62b0-4078-a77b-75fd164a5c3a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "paddle_vl", "arm": "kept", "answer": "60-mil", "raw": "60-mil"}
+{"id": "846c0bef-40ab-4a88-86fc-a2f7a3675b9d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "paddle_vl", "arm": "kept", "answer": "Increases R₀ by 0.0255", "raw": "<response>Increases R₀ by 0.0255</response>"}
+{"id": "6b82e781-a14d-4071-919f-f558aba1a4b5", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "paddle_vl", "arm": "kept", "answer": "ten (10) Working Days", "raw": "<response>ten (10) Working Days</response>"}
+{"id": "1bca6d0c-f0f5-432e-a218-160c34f33a4e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2659fa08-0638-448f-872c-cd6d4180ca3e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "paddle_vl", "arm": "kept", "answer": "84.5", "raw": "84.5"}
+{"id": "6a0f9f42-08cd-49b5-9e5a-7b11b9bdf50e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "paddle_vl", "arm": "kept", "answer": "Pontesford Hill, Shropshire, is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain.", "raw": "Pontesford Hill, Shropshire, is associated with Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain."}
+{"id": "b8943fe2-faef-4dd1-a4c4-2d5a110a58a9", "cond": "paddle_vl", "arm": "removed", "answer": "Geological features associated with Pontesford Hill, Shropshire, include Uriconian rocks. The Shropshire coalfields are located in the area.", "raw": "Geological features associated with Pontesford Hill, Shropshire, include Uriconian rocks. The Shropshire coalfields are located in the area."}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "paddle_vl", "arm": "kept", "answer": "A lattice in $V=K^{n}$ is an $A$-submodule of the form $L = Ae_{1} \\oplus \\cdots \\oplus Ae_{n}$, where $e_{1}, \\ldots, e_{n}$ is a basis of $V$.", "raw": "A lattice in $V=K^{n}$ is an $A$-submodule of the form $L = Ae_{1} \\oplus \\cdots \\oplus Ae_{n}$, where $e_{1}, \\ldots, e_{n}$ is a basis of $V$."}
+{"id": "72789d75-97f0-4fcf-9c35-1dc942260a44", "cond": "paddle_vl", "arm": "removed", "answer": "The form of a lattice in the vector space $V=K^{n}$ is not specified in the retrieved documents.", "raw": "The form of a lattice in the vector space $V=K^{n}$ is not specified in the retrieved documents."}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "paddle_vl", "arm": "kept", "answer": "0.1 hertz to about 5 hertz", "raw": "0.1 hertz to about 5 hertz"}
+{"id": "a35dc55e-22ff-47fb-afcd-a1b05aa082a0", "cond": "paddle_vl", "arm": "removed", "answer": "The frequency range of vehicle structural modes on the ISS is from less than 0.1 Hz to over 10 milli-g.", "raw": "The frequency range of vehicle structural modes on the ISS is from less than 0.1 Hz to over 10 milli-g."}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "paddle_vl", "arm": "kept", "answer": "The nature of the lawsuit is a Freedom of Information Act case.", "raw": "The nature of the lawsuit is a Freedom of Information Act case."}
+{"id": "eca0a90a-6635-45d6-965c-0da1328a3d21", "cond": "paddle_vl", "arm": "removed", "answer": "The nature of the lawsuit is not explicitly stated in the documents.", "raw": "The nature of the lawsuit is not explicitly stated in the documents."}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "paddle_vl", "arm": "kept", "answer": "$42,100", "raw": "$42,100"}
+{"id": "95a37efe-1cc7-42b6-899d-5f9ec634effd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "paddle_vl", "arm": "kept", "answer": "warmer temperatures increase health risks, affect agriculture, impact infrastructure, and alter disease spread.", "raw": "<response>warmer temperatures increase health risks, affect agriculture, impact infrastructure, and alter disease spread.</response>"}
+{"id": "94667152-cf16-44d3-9fc7-f2159f642237", "cond": "paddle_vl", "arm": "removed", "answer": "warmer temperatures lead to societal impacts like changes in agriculture, health issues, and infrastructure stress.", "raw": "<response>warmer temperatures lead to societal impacts like changes in agriculture, health issues, and infrastructure stress.</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "paddle_vl", "arm": "kept", "answer": "12.79%", "raw": "<response>12.79%</response>"}
+{"id": "cdd8b9c1-34d8-4816-8969-889ea96228b7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94fc085b-307c-4228-b523-fcc12a4e9db9", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "paddle_vl", "arm": "kept", "answer": "<n> + 1</response>", "raw": "<n> + 1</response>"}
+{"id": "76d142d0-5c66-49bb-a257-4c5a903374bf", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "paddle_vl", "arm": "kept", "answer": "Positive effects include: sense of belonging, advice, encouragement, enhanced self-confidence, reinforcement of positive habits and attitudes.", "raw": "Positive effects include: sense of belonging, advice, encouragement, enhanced self-confidence, reinforcement of positive habits and attitudes."}
+{"id": "a002c81e-73ca-438f-9d02-a64c3b851f80", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "paddle_vl", "arm": "kept", "answer": "Case No. 20 CV 006281\nCase No. 20 CV 007005\nCase No. 20 CV 007386", "raw": "Case No. 20 CV 006281\nCase No. 20 CV 007005\nCase No. 20 CV 007386"}
+{"id": "96b52512-bbcf-44db-814e-7eb02bf69c2f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "paddle_vl", "arm": "kept", "answer": "The user registration process ensures data synchronization by creating accounts for each User via a one-time \"welcome\" page hosted by theglobe when the User first tries to access the Service or Co-Branded Pages.", "raw": "The user registration process ensures data synchronization by creating accounts for each User via a one-time \"welcome\" page hosted by theglobe when the User first tries to access the Service or Co-Branded Pages."}
+{"id": "b904bfc2-cd75-43c5-93e0-bd7b4259f457", "cond": "paddle_vl", "arm": "removed", "answer": "The user registration process ensures data synchronization by Boxlot delivering collected User data to theglobe weekly in an electronic format specified by theglobe.", "raw": "The user registration process ensures data synchronization by Boxlot delivering collected User data to theglobe weekly in an electronic format specified by theglobe."}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "828bb65c-2c58-4176-a2ab-17ac232c799d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "paddle_vl", "arm": "kept", "answer": "45 days", "raw": "<response>45 days</response>"}
+{"id": "94b67285-36b8-49fe-8fc6-664b9093e321", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "paddle_vl", "arm": "kept", "answer": "Miami Property Group v. Gooden, Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler", "raw": "<response>Miami Property Group v. Gooden, Tacolcy Garden Walk v. Navarro, Winter Haven Housing Authority v. Wampler</response>"}
+{"id": "8e5c9a22-f123-45d0-a70e-39ef8e38dbe7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "paddle_vl", "arm": "kept", "answer": "<purpose>Treatment</purpose>\n<purpose>Payment</purpose>\n<purpose>Health plan operations</purpose>", "raw": "<purpose>Treatment</purpose>\n<purpose>Payment</purpose>\n<purpose>Health plan operations</purpose>"}
+{"id": "955ca3fd-5caf-449e-b5f4-23f70f209511", "cond": "paddle_vl", "arm": "removed", "answer": "Fallon Health uses protected health information (PHI) for:\n\n- Providing health care coverage\n- Managing health care services\n- Payment for health care services", "raw": "Fallon Health uses protected health information (PHI) for:\n\n- Providing health care coverage\n- Managing health care services\n- Payment for health care services"}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "paddle_vl", "arm": "kept", "answer": "The equation defines a genuine inner product on the quotient space $V = A/N_{\\phi}$.", "raw": "The equation defines a genuine inner product on the quotient space $V = A/N_{\\phi}$."}
+{"id": "6ec51b3a-dc9e-4b0f-a427-6715e43c94aa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3de4605-d2e5-4373-813e-87ebf442af80", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "paddle_vl", "arm": "kept", "answer": "$429.00", "raw": "$429.00"}
+{"id": "83b38a27-c12b-4cff-89e3-77cd18c6db0f", "cond": "paddle_vl", "arm": "removed", "answer": "$45.25", "raw": "$45.25"}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "paddle_vl", "arm": "kept", "answer": "The Court ensures compliance through a settlement agreement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution.", "raw": "The Court ensures compliance through a settlement agreement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution."}
+{"id": "b54f2513-9df1-4a6d-bce6-461384c03955", "cond": "paddle_vl", "arm": "removed", "answer": "The Court ensures compliance through a settlement agreement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution.", "raw": "The Court ensures compliance through a settlement agreement that outlines specific actions and deadlines for the Oakland Police Department. If someone objects, the matter proceeds to court for resolution."}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "paddle_vl", "arm": "kept", "answer": "$150", "raw": "$150"}
+{"id": "85d7c74c-800b-42e1-936f-d86c244df7f3", "cond": "paddle_vl", "arm": "removed", "answer": "$5,250 for kits per 6 teams\n$900 for replacement parts per 6 teams\n$250 for design budget per team", "raw": "$5,250 for kits per 6 teams\n$900 for replacement parts per 6 teams\n$250 for design budget per team"}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "paddle_vl", "arm": "kept", "answer": "Dexcel addresses disputes by making up shortfalls, allowing a 30-day period to prove product meets specifications, requiring proof of defective product destruction, and offering replacements or refunds. Anti-corruption compliance is not directly addressed in the documents.", "raw": "Dexcel addresses disputes by making up shortfalls, allowing a 30-day period to prove product meets specifications, requiring proof of defective product destruction, and offering replacements or refunds. Anti-corruption compliance is not directly addressed in the documents."}
+{"id": "b4fc9668-563e-4f4d-91b0-7cd594dbcc01", "cond": "paddle_vl", "arm": "removed", "answer": "Kitov and Dexcel address disputes and compliance through contractual terms and obligations.", "raw": "Kitov and Dexcel address disputes and compliance through contractual terms and obligations."}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "paddle_vl", "arm": "kept", "answer": "60%", "raw": "60%"}
+{"id": "1d69d9fc-4b1c-48bd-a130-260c8c69778f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "paddle_vl", "arm": "kept", "answer": "return such item to Sutro", "raw": "<response>return such item to Sutro</response>"}
+{"id": "39e72e2a-cabf-4d94-8bea-ce4de4f44028", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "paddle_vl", "arm": "kept", "answer": "$p_{j,n}(\\omega_{1},\\ldots,\\omega_{k},0,\\ldots,0)=p_{j,k}(\\omega_{1},\\ldots,\\omega_{k})$.", "raw": "$p_{j,n}(\\omega_{1},\\ldots,\\omega_{k},0,\\ldots,0)=p_{j,k}(\\omega_{1},\\ldots,\\omega_{k})$."}
+{"id": "6a388f58-9eab-4602-998d-ee37e78297aa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "paddle_vl", "arm": "kept", "answer": "financial", "raw": "financial"}
+{"id": "65083f22-c030-41bf-aaf2-1870e75284ad", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "paddle_vl", "arm": "kept", "answer": "$n_{0}$ or $i > n_{1}$", "raw": "$n_{0}$ or $i > n_{1}$"}
+{"id": "6db9a07d-f696-499e-a2e4-e6b8749d6142", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "paddle_vl", "arm": "kept", "answer": "522 EUPs approved in 2013, 240 for fertilizers, 282 for pesticides.", "raw": "522 EUPs approved in 2013, 240 for fertilizers, 282 for pesticides."}
+{"id": "b8bb6e2f-795f-4962-a099-e0d9cf24692e", "cond": "paddle_vl", "arm": "removed", "answer": "819", "raw": "<response>819</response>"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "paddle_vl", "arm": "kept", "answer": "30 November", "raw": "30 November"}
+{"id": "02495de4-cde1-45bf-94ba-7034a12620ac", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "paddle_vl", "arm": "kept", "answer": "$232,000", "raw": "$232,000"}
+{"id": "a6bacef6-7237-4e5c-8716-12024f48cdc4", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "paddle_vl", "arm": "kept", "answer": "CO2", "raw": "CO2"}
+{"id": "a773805e-38ec-43fa-9043-3858a5283716", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "paddle_vl", "arm": "kept", "answer": "The components that make up the Total Credits in the bank reconciliation statement are: deposits in transit, certificates of deposit and savings accounts, proceeds on hand, proceeds receivable, and any other credited items.", "raw": "The components that make up the Total Credits in the bank reconciliation statement are: deposits in transit, certificates of deposit and savings accounts, proceeds on hand, proceeds receivable, and any other credited items."}
+{"id": "99edcb09-b540-4e53-8a03-97b1a8ca8e38", "cond": "paddle_vl", "arm": "removed", "answer": "Total Credits in the bank reconciliation statement are made up of liabilities, deferred income, and income.", "raw": "Total Credits in the bank reconciliation statement are made up of liabilities, deferred income, and income."}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "paddle_vl", "arm": "kept", "answer": "New Mexico", "raw": "New Mexico"}
+{"id": "81ace41c-3d95-4d63-8953-d9bba5668aa9", "cond": "paddle_vl", "arm": "removed", "answer": "New Mexico", "raw": "New Mexico"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9505de76-3ae0-4936-8170-b9484f130b23", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "paddle_vl", "arm": "kept", "answer": "$124", "raw": "$124"}
+{"id": "a8af8702-96f7-4709-9e1c-0efd885eba3b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "paddle_vl", "arm": "kept", "answer": "white", "raw": "<response>white</response>"}
+{"id": "a498fe88-eda0-42f3-90fd-b1ca941a7e9c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "paddle_vl", "arm": "kept", "answer": "The conduct of Officers Richardson and Jupin was deemed reasonable based on their suspicions, erratic behavior, and the need for immediate action.", "raw": "The conduct of Officers Richardson and Jupin was deemed reasonable based on their suspicions, erratic behavior, and the need for immediate action."}
+{"id": "b8dc3385-2e3a-4a61-b6cf-ac9ec76f14c4", "cond": "paddle_vl", "arm": "removed", "answer": "The conduct of Officers Richardson and Jupin was deemed reasonable based on their suspicions, erratic behavior, and the need for immediate action.", "raw": "The conduct of Officers Richardson and Jupin was deemed reasonable based on their suspicions, erratic behavior, and the need for immediate action."}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "paddle_vl", "arm": "kept", "answer": "2%", "raw": "2%"}
+{"id": "1f2de562-c909-407e-abc8-5b8e180727b6", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "paddle_vl", "arm": "kept", "answer": "Ontario", "raw": "Ontario"}
+{"id": "19d1f99b-5da5-4314-9206-9033e2ff5ee7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "paddle_vl", "arm": "kept", "answer": "The process $(W_{t}^{\\star})$ exhibits the property of being a standard Brownian motion under the probability $P^{*}$, according to Girsanov's theorem.", "raw": "The process $(W_{t}^{\\star})$ exhibits the property of being a standard Brownian motion under the probability $P^{*}$, according to Girsanov's theorem."}
+{"id": "6576dc04-9000-4095-ab30-bb9f232f1944", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "0590e87c-2ff8-4c17-9ed0-1a38e7b62d67", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "paddle_vl", "arm": "kept", "answer": "$h/2\\pi\\delta$", "raw": "$h/2\\pi\\delta$"}
+{"id": "75868927-79cc-4c42-8b02-376781f06655", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "paddle_vl", "arm": "kept", "answer": "$210", "raw": "$210"}
+{"id": "6c0d6d76-b194-4095-9f6b-7b03d06d6dc1", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "paddle_vl", "arm": "kept", "answer": "December 21, 2017", "raw": "December 21, 2017"}
+{"id": "2bec0b51-6d3b-41b3-99e0-cba212531d5b", "cond": "paddle_vl", "arm": "removed", "answer": "22 Dec. 2017", "raw": "<response>22 Dec. 2017</response>"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "paddle_vl", "arm": "kept", "answer": "Group Insurance Commission  \nP.O. Box 8747  \nBoston, MA 02114-0998", "raw": "Group Insurance Commission  \nP.O. Box 8747  \nBoston, MA 02114-0998"}
+{"id": "81160efd-454e-46ac-b3a9-e6c716b7fd1c", "cond": "paddle_vl", "arm": "removed", "answer": "111 East Wacker Drive, Suite 2800, Chicago, IL 60601", "raw": "<response>111 East Wacker Drive, Suite 2800, Chicago, IL 60601</response>"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "paddle_vl", "arm": "kept", "answer": "77,252", "raw": "77,252"}
+{"id": "a3db8956-5f8b-4194-9f0e-f03afb370c9a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "paddle_vl", "arm": "kept", "answer": "211.000 UG/L", "raw": "<response>211.000 UG/L</response>"}
+{"id": "b4e19614-da5c-4ae1-9a16-f5df06635409", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "paddle_vl", "arm": "kept", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "ecec20f8-2dfb-4147-8a13-2a0dfd56bf4b", "cond": "paddle_vl", "arm": "removed", "answer": "Ohm's Law", "raw": "Ohm's Law"}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "paddle_vl", "arm": "kept", "answer": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office is to ascertain the validity of patents and whether they are being infringed.", "raw": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office is to ascertain the validity of patents and whether they are being infringed."}
+{"id": "8e839388-2473-41ce-8d2e-65fdb7810c0f", "cond": "paddle_vl", "arm": "removed", "answer": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to define and measure the rights protected by a patent based on the language of the specification and claims.", "raw": "The primary purpose of the written legal opinions prepared by the U.S. Patent Office regarding patent causes is to define and measure the rights protected by a patent based on the language of the specification and claims."}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "2a8a24c0-7ecf-4da5-a332-3af3bb65687c", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "paddle_vl", "arm": "kept", "answer": "Colac Community Co-operative", "raw": "<response>Colac Community Co-operative</response>"}
+{"id": "919723af-64b2-42a1-bb9b-4081095dc380", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "paddle_vl", "arm": "kept", "answer": "The average percentage of white composers programmed across all the schools listed in the table is 92.02%. This reflects a significant lack of diversity in the musical canon, with only 7.98% of the composers being non-white on average.", "raw": "The average percentage of white composers programmed across all the schools listed in the table is 92.02%. This reflects a significant lack of diversity in the musical canon, with only 7.98% of the composers being non-white on average."}
+{"id": "73e32765-758c-42ba-bf00-baea4be6bfdd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "paddle_vl", "arm": "kept", "answer": "The RMS level for SAMS es06 in the USL is around 38 µg, while for SAMS 121f05 in the JEM, it is about 6 µg.", "raw": "The RMS level for SAMS es06 in the USL is around 38 µg, while for SAMS 121f05 in the JEM, it is about 6 µg."}
+{"id": "a37068b7-95d3-416e-b0fc-e22fe2c9cbfe", "cond": "paddle_vl", "arm": "removed", "answer": "SAMS es06 in USL: 97-1027 ugRMS at 60 Hz, 120 Hz, 180 Hz. SAMS 121f05 in JEM: 102-29 ugRMS at 60 Hz, 120 Hz, 180 Hz.", "raw": "SAMS es06 in USL: 97-1027 ugRMS at 60 Hz, 120 Hz, 180 Hz. SAMS 121f05 in JEM: 102-29 ugRMS at 60 Hz, 120 Hz, 180 Hz."}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "paddle_vl", "arm": "kept", "answer": "CCC participated in the Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security for blue carbon initiatives.", "raw": "<response>CCC participated in the Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security for blue carbon initiatives.</response>"}
+{"id": "8d022d24-fbfb-4ee1-bf4f-2a8948922eb9", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1f224a02-733a-439a-a6a1-43b5decc23a0", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "90b9ab22-b30c-4a3d-a0ee-d9538e0a194f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "261e1ad2-1ef0-4207-914f-8df656d1578d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "917e63bf-71c3-4763-a64b-c51d700afe24", "cond": "paddle_vl", "arm": "removed", "answer": "50 feet", "raw": "50 feet"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "paddle_vl", "arm": "kept", "answer": "THE ART OF PLAINTALK", "raw": "<response>THE ART OF PLAINTALK</response>"}
+{"id": "a0645952-bb32-48d9-a5f3-f722f3967221", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "paddle_vl", "arm": "kept", "answer": "$J/I = ([a])$", "raw": "$J/I = ([a])$"}
+{"id": "70e2ee61-e29b-44d7-abdc-9c10636241c3", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "paddle_vl", "arm": "kept", "answer": "Service Specification: Hyper Text Transfer Protocol (HTTP) - Microsoft supported, Internet Protocol (IP) v4 transitioning to v6 - Cisco, Microsoft Supported", "raw": "Service Specification: Hyper Text Transfer Protocol (HTTP) - Microsoft supported, Internet Protocol (IP) v4 transitioning to v6 - Cisco, Microsoft Supported"}
+{"id": "b86ff5f4-4296-4099-9b75-53679a7f1477", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "paddle_vl", "arm": "kept", "answer": "23.81%", "raw": "<response>23.81%</response>"}
+{"id": "8cf96357-87ad-4f23-a893-4bb309960747", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "paddle_vl", "arm": "kept", "answer": "Block 73, West Delta 73", "raw": "Block 73, West Delta 73"}
+{"id": "25c29b6a-b575-4c6e-aee8-4bcb7281b8a9", "cond": "paddle_vl", "arm": "removed", "answer": "$2.26", "raw": "<response>$2.26</response>"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "paddle_vl", "arm": "kept", "answer": "$Z = \\rho X + \\varepsilon$", "raw": "$Z = \\rho X + \\varepsilon$"}
+{"id": "6944316d-3cc2-45cb-8807-1f0c6cd53bbd", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "paddle_vl", "arm": "kept", "answer": "19.3%", "raw": "19.3%"}
+{"id": "a8656b4c-1ebd-4684-978c-13fa339f04c6", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "paddle_vl", "arm": "kept", "answer": "Total program costs: $93,383\nSpecific purpose of 'Other' budget items:\n- Food for clients: $2,000\n- Incentives: $3,500\n- Telephone: $240", "raw": "Total program costs: $93,383\nSpecific purpose of 'Other' budget items:\n- Food for clients: $2,000\n- Incentives: $3,500\n- Telephone: $240"}
+{"id": "b80b99a3-e55c-4c7c-82f0-d85a29236cba", "cond": "paddle_vl", "arm": "removed", "answer": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers.", "raw": "Total program costs: $100,000\nPurpose of 'Other' budget items: For formula and diapers."}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "paddle_vl", "arm": "kept", "answer": "Lord Brougham was significantly older than Robert Owen.", "raw": "Lord Brougham was significantly older than Robert Owen."}
+{"id": "90bd683e-c2c7-4912-990c-cfac4fc79f85", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "paddle_vl", "arm": "kept", "answer": "$2,200", "raw": "$2,200"}
+{"id": "839b1788-bb3d-4921-b443-bc003f6f8653", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "paddle_vl", "arm": "kept", "answer": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n-\\frac{1}{n^{2}}<\\lambda-\\frac{m}{n}<\\frac{1}{n^{2}}.\n\\]", "raw": "The inequality that any rational number \\(m/n\\) in lowest terms must satisfy given any irrational number \\(\\lambda\\), according to Theorem 6.5, is:\n\n\\[\n-\\frac{1}{n^{2}}<\\lambda-\\frac{m}{n}<\\frac{1}{n^{2}}.\n\\]"}
+{"id": "74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "paddle_vl", "arm": "kept", "answer": "M. Yes", "raw": "M. Yes"}
+{"id": "27a80347-2150-4b63-a4c2-5a9d9d7928fa", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "763f5917-7e4a-470a-b6e2-38e5a609567c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "paddle_vl", "arm": "kept", "answer": "1:1", "raw": "<response>1:1</response>"}
+{"id": "b63e4e41-e1e1-4fb9-963a-d20f629e7a61", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "paddle_vl", "arm": "kept", "answer": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $\\langle\\xi\\mid\\xi\\rangle=1$, $\\langle\\bar{\\xi}\\mid\\bar{\\xi}\\rangle=1$, and $\\langle\\xi\\mid\\bar{\\xi}\\rangle=\\langle\\bar{\\xi}\\mid\\xi\\rangle=0$.", "raw": "The orthonormality condition for the conjugate spinors $|\\xi\\\\rangle$ and $|\\\\bar{\\\\xi}\\\\rangle$ is given by $\\langle\\xi\\mid\\xi\\rangle=1$, $\\langle\\bar{\\xi}\\mid\\bar{\\xi}\\rangle=1$, and $\\langle\\xi\\mid\\bar{\\xi}\\rangle=\\langle\\bar{\\xi}\\mid\\xi\\rangle=0$."}
+{"id": "753d0df7-5500-4a1f-ac58-daeab10b31a9", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecb5a5f7-639b-4766-bd85-79544bd2e608", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "paddle_vl", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "68bae67b-0b53-42da-a8fc-cf42fba49a1e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "paddle_vl", "arm": "kept", "answer": "Federal role: Enforce federal laws, challenge insufficient state enforcement.\nState role: Primary enforcement of state laws, robust regulatory systems.", "raw": "Federal role: Enforce federal laws, challenge insufficient state enforcement.\nState role: Primary enforcement of state laws, robust regulatory systems."}
+{"id": "b8748dbc-09e6-4fb8-8992-4e3e3762d429", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "paddle_vl", "arm": "kept", "answer": "Secure, body, endless pleasures", "raw": "<response>Secure, body, endless pleasures</response>"}
+{"id": "9c2ef1d8-7e27-4a25-834c-bc53a07a301c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "paddle_vl", "arm": "kept", "answer": "$0.001", "raw": "$0.001"}
+{"id": "30f2c3c5-a9df-4519-91b2-dc2cb26112e2", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a7ef9956-5684-4380-8907-727dc87ea6b5", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab20fcb2-7534-44bc-b954-e061e060b47c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "paddle_vl", "arm": "kept", "answer": "The relation shown to hold is $e_{L^{\\prime}}(\\lambda x,x^{\\prime})=e_{L}(x,\\hat{\\lambda}x^{\\prime})$.", "raw": "The relation shown to hold is $e_{L^{\\prime}}(\\lambda x,x^{\\prime})=e_{L}(x,\\hat{\\lambda}x^{\\prime})$."}
+{"id": "752ae18a-91a0-4c95-ac10-3bd31e0350fa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "paddle_vl", "arm": "kept", "answer": "ASTM D4833", "raw": "<response>90 lb (min avg)</response>\n<response>ASTM D4833</response>"}
+{"id": "846c0c16-857d-4b6d-a17e-cc4cfdefc571", "cond": "paddle_vl", "arm": "removed", "answer": "Minimum average Puncture Resistance value cannot be answered. The test method used to determine Puncture Resistance is not specified in the provided documents.", "raw": "Minimum average Puncture Resistance value cannot be answered. The test method used to determine Puncture Resistance is not specified in the provided documents."}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "paddle_vl", "arm": "kept", "answer": "Helen Lynes-Louch", "raw": "Helen Lynes-Louch"}
+{"id": "ecb8ff72-5eeb-44ed-8a51-2386c8882d34", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a0e752e-2472-4a53-86b2-4fa80b3a3e11", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "paddle_vl", "arm": "kept", "answer": "Greenhouse gases.", "raw": "Greenhouse gases."}
+{"id": "944f8cbe-8c25-4232-bf5c-5b22fc9cb128", "cond": "paddle_vl", "arm": "removed", "answer": "The primary driver is greenhouse gases.", "raw": "The primary driver is greenhouse gases."}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "95ac5a2f-e31c-4684-88bf-9d8f283a8dcf", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "paddle_vl", "arm": "kept", "answer": "Initial value of BT Investment Group Inc. under Paul Egbulefu's leadership: $75,000. Growth in personnel: from 700 to 8000. Growth in clients: not specified.", "raw": "Initial value of BT Investment Group Inc. under Paul Egbulefu's leadership: $75,000. Growth in personnel: from 700 to 8000. Growth in clients: not specified."}
+{"id": "8d10328c-e35e-43dc-841d-8a8df74c7d63", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "paddle_vl", "arm": "kept", "answer": "76 million cases, 325,000 hospitalizations, 5,000 deaths, economic devastation, loss of business, loss of customers, farmer suffering.", "raw": "<response>76 million cases, 325,000 hospitalizations, 5,000 deaths, economic devastation, loss of business, loss of customers, farmer suffering.</response>"}
+{"id": "9ca8c555-784c-4a16-9854-dab6cf536f09", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "paddle_vl", "arm": "kept", "answer": "$D_{x_{1}}w_{\\lambda}\\big|_{x_{1}=\\lambda}=2D_{x_{1}}u\\big|_{x_{1}=\\lambda}<0.$", "raw": "$D_{x_{1}}w_{\\lambda}\\big|_{x_{1}=\\lambda}=2D_{x_{1}}u\\big|_{x_{1}=\\lambda}<0.$"}
+{"id": "6a6db5ba-a745-4ec1-b2a1-b109f7d26379", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ecbd6aa3-1038-4618-a7a2-a02c99dc1105", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "ab497986-1ef3-4e77-8335-52bc4ffab150", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "706ddb9a-cb8d-4a1e-81e8-14e40602e470", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "paddle_vl", "arm": "kept", "answer": "9", "raw": "9"}
+{"id": "8384b6e0-a7a4-473c-8962-18835013910c", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "paddle_vl", "arm": "kept", "answer": "25,722.00", "raw": "<response>25,722.00</response>"}
+{"id": "85fa7665-44db-49ff-afb2-feea641ae5ba", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "paddle_vl", "arm": "kept", "answer": "911 Call Response Service", "raw": "<response>911 Call Response Service</response>"}
+{"id": "1a876490-6bc0-47af-b348-d420b6605c8d", "cond": "paddle_vl", "arm": "removed", "answer": "911 Call Response Service", "raw": "<response>911 Call Response Service</response>"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "paddle_vl", "arm": "kept", "answer": "Simpson's index of diversity formula is: $$ D=1-\\Sigma p_{i}^{2} $$", "raw": "Simpson's index of diversity formula is: $$ D=1-\\Sigma p_{i}^{2} $$"}
+{"id": "732df7ec-93a2-4c9d-850a-c8ea317bf366", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "paddle_vl", "arm": "kept", "answer": "\\$7.37", "raw": "\\$7.37"}
+{"id": "9d52ab92-1a37-4909-965b-181d529bd21b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "paddle_vl", "arm": "kept", "answer": "Trademark notice, logo colors, and usage rules.", "raw": "<response>\nTrademark notice, logo colors, and usage rules.</response>"}
+{"id": "1720b8b4-c12c-4c8d-999c-47458bd657c4", "cond": "paddle_vl", "arm": "removed", "answer": "Clear space, font, background.", "raw": "Clear space, font, background."}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "paddle_vl", "arm": "kept", "answer": "$1.4^{\\circ}F$", "raw": "$1.4^{\\circ}F$"}
+{"id": "944ec532-91c1-452b-ab9e-43983a3b142b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "paddle_vl", "arm": "kept", "answer": "During normal business hours and upon reasonable notice.", "raw": "During normal business hours and upon reasonable notice."}
+{"id": "8a8f4951-db5f-40ee-9837-96ce643b9776", "cond": "paddle_vl", "arm": "removed", "answer": "Cannot answer", "raw": "Cannot answer"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "paddle_vl", "arm": "kept", "answer": "$875 (kit) + $150 (replacement parts) + $250 (design budget) + $5 (FAA registration) + $120 (shipping) = $1,300", "raw": "$875 (kit) + $150 (replacement parts) + $250 (design budget) + $5 (FAA registration) + $120 (shipping) = $1,300"}
+{"id": "a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd", "cond": "paddle_vl", "arm": "removed", "answer": "$8,100", "raw": "$8,100"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "paddle_vl", "arm": "kept", "answer": "Bradley Silverman", "raw": "<response>Bradley Silverman</response>"}
+{"id": "8e685f52-dbfc-4c45-830b-b2c2ba567003", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "paddle_vl", "arm": "kept", "answer": "CATHY McFERREN Bowes, 14626 AVALON, DOLTON, IL 60419", "raw": "CATHY McFERREN Bowes, 14626 AVALON, DOLTON, IL 60419"}
+{"id": "8ab44981-ac4a-46db-a909-2fd861b8f059", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "73f19747-e9a2-4f3c-b9ab-e19f2911cf30", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "paddle_vl", "arm": "kept", "answer": "English", "raw": "English"}
+{"id": "a30c344f-d7fb-4b2c-be22-43372844a59e", "cond": "paddle_vl", "arm": "removed", "answer": "Roading", "raw": "<response>Roading</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "paddle_vl", "arm": "kept", "answer": "0", "raw": "<response>0</response>"}
+{"id": "66b3b64d-cd49-4013-8d0b-db15c5bafa34", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0fcf11f-81d4-44a0-a2af-072dd10132fc", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "8ddfd266-f9af-4c5a-940d-a75165599e5f", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "paddle_vl", "arm": "kept", "answer": "592 minutes", "raw": "592 minutes"}
+{"id": "a01a3863-4bc0-409e-9583-e262b8eaf88a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "paddle_vl", "arm": "kept", "answer": "Yes, with conditions", "raw": "<response>Yes, with conditions</response>"}
+{"id": "21fa3d49-3d30-4185-9fbb-63036c10e433", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "paddle_vl", "arm": "kept", "answer": "Label must include: \n- Manufacturer's name \n- Material type \n- Roll dimensions \n- Weight \n- Test data \n- Manufacturer's specifications", "raw": "Label must include: \n- Manufacturer's name \n- Material type \n- Roll dimensions \n- Weight \n- Test data \n- Manufacturer's specifications"}
+{"id": "9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "paddle_vl", "arm": "kept", "answer": "The connection is that both the GAB and CSC aim to enhance personnel development through training and assessment.", "raw": "The connection is that both the GAB and CSC aim to enhance personnel development through training and assessment."}
+{"id": "b787f84c-52fd-4f39-bb3e-27b57f395b4e", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "paddle_vl", "arm": "kept", "answer": "precompact neighborhood of zero.", "raw": "precompact neighborhood of zero."}
+{"id": "6d96a044-2b16-4563-b166-a287c974a4b3", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "paddle_vl", "arm": "kept", "answer": "Four (4) years", "raw": "Four (4) years"}
+{"id": "a4545742-d659-4826-83b6-2dc0b927ee07", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "paddle_vl", "arm": "kept", "answer": "The result of the linear mapping $T(g)$ in the theorem (20.20) is the conjugate space $\\mathfrak{L}_{1}^{*}$.", "raw": "The result of the linear mapping $T(g)$ in the theorem (20.20) is the conjugate space $\\mathfrak{L}_{1}^{*}$."}
+{"id": "69e62df3-d30f-4add-9198-047be935b784", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "<response>Yes</response>"}
+{"id": "16c7f379-4132-42ac-8fb4-4a78c9193878", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "paddle_vl", "arm": "kept", "answer": "1.000 acre", "raw": "1.000 acre"}
+{"id": "8ec0fb6d-8aa6-4ea2-8c4f-436b363c8c5f", "cond": "paddle_vl", "arm": "removed", "answer": "1.000 acre", "raw": "1.000 acre"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a94ee1aa-b8b5-4df9-b037-6d5aeaa9a301", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "paddle_vl", "arm": "kept", "answer": "January 10, 2011", "raw": "January 10, 2011"}
+{"id": "2d49ec80-65ba-4571-9603-641927bace69", "cond": "paddle_vl", "arm": "removed", "answer": "January 11, 2011", "raw": "<response>January 11, 2011</response>"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "paddle_vl", "arm": "kept", "answer": "$A(n) \\geq \\alpha n$", "raw": "$A(n) \\geq \\alpha n$"}
+{"id": "6dfede0d-43bf-4504-9a11-d2c943e6ad9b", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1501a2e7-849b-495e-8d24-a4519358bf49", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "paddle_vl", "arm": "kept", "answer": "$\\xi_{0} = e^{-i\\alpha/2}\\cos(\\beta/2)e^{-i\\gamma/2}$, $\\xi_{1} = e^{i\\alpha/2}\\sin(\\beta/2)e^{-i\\gamma/2}$", "raw": "$\\xi_{0} = e^{-i\\alpha/2}\\cos(\\beta/2)e^{-i\\gamma/2}$, $\\xi_{1} = e^{i\\alpha/2}\\sin(\\beta/2)e^{-i\\gamma/2}$"}
+{"id": "753c7c99-032f-46ca-b0d9-c2aa8f837ef7", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "paddle_vl", "arm": "kept", "answer": "3,71,26,78,290.00", "raw": "<response>3,71,26,78,290.00</response>"}
+{"id": "99c5dbd5-1275-4f4d-82ab-577a556e092e", "cond": "paddle_vl", "arm": "removed", "answer": "3,71,27", "raw": "<response>3,71,27</response>"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "6f844392-62f9-4bb2-a5dc-ac6cc329870a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "paddle_vl", "arm": "kept", "answer": "1. GAB Boxers Relief Fund\n2. MMA Fighters Welfare Fund\n3. GAB Boxing Development Fund\n4. Performance Bond", "raw": "1. GAB Boxers Relief Fund\n2. MMA Fighters Welfare Fund\n3. GAB Boxing Development Fund\n4. Performance Bond"}
+{"id": "94ebfbfe-a640-433e-8578-fd5ebfbfed28", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "paddle_vl", "arm": "kept", "answer": "LAB, COL, JEM", "raw": "<response>LAB, COL, JEM</response>"}
+{"id": "a3673229-1ca2-4892-a8ae-748fdafe243f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1759edc3-72ae-4244-8b01-63c1cd9d2b7d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "paddle_vl", "arm": "kept", "answer": "Yes", "raw": "Yes"}
+{"id": "1abb2b4b-be99-4695-871d-7732882fb74a", "cond": "paddle_vl", "arm": "removed", "answer": "Yes", "raw": "Yes"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "a0998ecd-803f-4c29-a9e7-626e350cc3ff", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "paddle_vl", "arm": "kept", "answer": "0.1 Hz", "raw": "<response>0.1 Hz</response>"}
+{"id": "a36282ac-2b0d-4a54-ad56-b8be37a8785f", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "paddle_vl", "arm": "kept", "answer": "1:21-CV-03351", "raw": "<response>Yes</response>\n<response>1:21-CV-03351</response>"}
+{"id": "8aa44c26-21f5-40b7-b414-ed68dcc342f3", "cond": "paddle_vl", "arm": "removed", "answer": "99JD18369", "raw": "<response>99JD18369</response>"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "paddle_vl", "arm": "kept", "answer": "$688", "raw": "$688"}
+{"id": "8d22a787-336f-4ee8-911d-f9b9570f7193", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "paddle_vl", "arm": "kept", "answer": "Certegy Inc. is a wholly owned subsidiary of Equifax Inc.", "raw": "Certegy Inc. is a wholly owned subsidiary of Equifax Inc."}
+{"id": "1903b45f-d01c-4935-a803-2f7efef06b04", "cond": "paddle_vl", "arm": "removed", "answer": "Certegy Inc. and Equifax Inc. have a relationship as described in an Intellectual Property Agreement dated June 30, 2001, involving the conveyance of assets and assumption of liabilities.", "raw": "Certegy Inc. and Equifax Inc. have a relationship as described in an Intellectual Property Agreement dated June 30, 2001, involving the conveyance of assets and assumption of liabilities."}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "paddle_vl", "arm": "kept", "answer": "1.2%", "raw": "<response>1.2%</response>"}
+{"id": "b61c9f61-8069-40f2-9d01-b731ba9fb755", "cond": "paddle_vl", "arm": "removed", "answer": "100%", "raw": "100%"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "paddle_vl", "arm": "kept", "answer": "$\\mathfrak{A}(X)$", "raw": "$\\mathfrak{A}(X)$"}
+{"id": "6d62e40c-638d-421a-bbc5-9e92ca1209ad", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "paddle_vl", "arm": "kept", "answer": "The primary focus of the investigating officers was on the reported disturbance involving a person displaying a gun, and any suspicious behavior or movements of individuals they observed.", "raw": "The primary focus of the investigating officers was on the reported disturbance involving a person displaying a gun, and any suspicious behavior or movements of individuals they observed."}
+{"id": "92244651-6e07-4e10-85cd-ba41ab3038aa", "cond": "paddle_vl", "arm": "removed", "answer": "The primary focus of the investigating officers was on the reported disturbance involving a person displaying a gun, and any suspicious behavior or movements of individuals they observed.", "raw": "The primary focus of the investigating officers was on the reported disturbance involving a person displaying a gun, and any suspicious behavior or movements of individuals they observed."}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "paddle_vl", "arm": "kept", "answer": "September 9, 2023, Columbus, OH\nSeptember 7, 2024, Chestnut Hill, MA", "raw": "September 9, 2023, Columbus, OH\nSeptember 7, 2024, Chestnut Hill, MA"}
+{"id": "a05a6752-e7d7-49a9-a224-2341cc0051bd", "cond": "paddle_vl", "arm": "removed", "answer": "Addendum No. 1 does not specify the dates and locations of the football games between Ohio State University and Boston College.", "raw": "Addendum No. 1 does not specify the dates and locations of the football games between Ohio State University and Boston College."}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "paddle_vl", "arm": "kept", "answer": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m).", "raw": "The two rivers that drain the southern slopes of the Long Mynd and Shelve country are the rivers Onny and Camlad. The height of Beacon Hill in the Clun Forest plateau is 1796 ft (547 m)."}
+{"id": "9988dc66-c5e3-4092-9149-6c4a395eec39", "cond": "paddle_vl", "arm": "removed", "answer": "The two rivers drain the southern slopes of the Long Mynd and Shelve country are not specified in the documents. The height of Beacon Hill in the Clun Forest plateau is 1338 ft (408 m).", "raw": "The two rivers drain the southern slopes of the Long Mynd and Shelve country are not specified in the documents. The height of Beacon Hill in the Clun Forest plateau is 1338 ft (408 m)."}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "paddle_vl", "arm": "kept", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "8a6b4c7d-c5ad-4e8a-9e42-17087d8766aa", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "paddle_vl", "arm": "kept", "answer": "Cannot answer", "raw": "<response>Cannot answer</response>"}
+{"id": "88ebd33c-3f50-4fbf-80e5-a69800d2ff48", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "<response>cannot answer</response>"}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "paddle_vl", "arm": "kept", "answer": "The result of computing $f(x-1,1)+1$ is $f(1,x)$.", "raw": "The result of computing $f(x-1,1)+1$ is $f(1,x)$."}
+{"id": "679b205f-8a03-4812-bf50-5b6894d4d43a", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "paddle_vl", "arm": "kept", "answer": "three", "raw": "three"}
+{"id": "b735b781-fbd5-4903-913b-c77d7e72919d", "cond": "paddle_vl", "arm": "removed", "answer": "cannot answer", "raw": "cannot answer"}

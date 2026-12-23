@@ -1,0 +1,32 @@
+{
+ "seed": 0,
+ "domains": [
+  "law",
+  "administration",
+  "textbook"
+ ],
+ "pool_size_after_filters": 3345,
+ "dropped": {
+  "cjk": 984
+ },
+ "n_eval": 602,
+ "n_dev": 102,
+ "eval_by_domain_and_evidence": {
+  "administration/chart": 23,
+  "administration/formula": 23,
+  "administration/multi": 6,
+  "administration/table": 61,
+  "administration/text": 88,
+  "law/chart": 2,
+  "law/formula": 4,
+  "law/multi": 1,
+  "law/table": 18,
+  "law/text": 176,
+  "textbook/formula": 89,
+  "textbook/multi": 1,
+  "textbook/table": 11,
+  "textbook/text": 99
+ },
+ "eval_ids_sha256": "5d6c91e1845cbc252142bda621a8c8cecfc08d0c512647c2c1e21a98f62ee88e",
+ "note": "English-only: questions or answers containing CJK characters were dropped."
+}

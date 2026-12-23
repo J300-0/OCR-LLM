@@ -1,0 +1,29 @@
+{
+ "limits": {
+  "qwen2-7b": {
+   "risk": 0.8390688024845143,
+   "gate": 0.8849718868732454
+  },
+  "llama3.1-8b": {
+   "risk": 0.821517284970277,
+   "gate": 0.9172427877783775
+  },
+  "qwen3.5-9b": {
+   "risk": 0.5907964480600175,
+   "gate": 0.8663588017225266
+  }
+ },
+ "weights": {
+  "p_context": -0.682,
+  "s_context": -0.231,
+  "top_score": -0.151,
+  "score_gap": -0.301,
+  "worst_page": 0.134,
+  "answer_words": 0.638,
+  "is llama3.1-8b": 0.331,
+  "is qwen3.5-9b": -0.214
+ },
+ "trained_on": 864,
+ "framework": "adaptive_rel",
+ "second_engine": "paddle_vl"
+}
