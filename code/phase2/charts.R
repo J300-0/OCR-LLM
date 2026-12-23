@@ -186,7 +186,30 @@ if (file.exists(f)) {
     labs(title = "Where the errors come from: which text backs each answer", x = "Share of all answers", y = NULL,
          subtitle = if (final) "Each answer checked against the text the model saw and against the clean text" else
            "PROVISIONAL: judged by an automatic checker that has not yet been compared with human labels",
-         caption = "A text can back an answer that is still wrong for the question.")
+         caption = paste0("A text can back an answer that is still wrong for the question. With the clean text, ",
+                          pct(min(a$share[a$cond == "Clean text" & a$kind == kinds[["ocr_propagated"]]])), " to ",
+                          pct(max(a$share[a$cond == "Clean text" & a$kind == kinds[["ocr_propagated"]]])),
+                          " still count as OCR errors,\nwhich shows how often the checker is mistaken."))
+}
+
+f <- file.path(p2, "..", if (final) "results" else "results_provisional", "gate_errors.csv")
+if (file.exists(f)) {
+  g <- read.csv(f)
+  g <- rbind(data.frame(g[c("model", "cond")], why = "Wrong because of the OCR", k = g$ocr_caused_blocked * g$ocr_caused, n = g$ocr_caused),
+             data.frame(g[c("model", "cond")], why = "Wrong anyway", k = g$wrong_anyway_blocked * g$wrong_anyway, n = g$wrong_anyway))
+  g <- cbind(g, wilson(g$k, g$n))
+  g$model <- named(g$model, model_names)
+  g$cond  <- named(g$cond, engine_names)
+  g$why   <- factor(g$why, levels = c("Wrong because of the OCR", "Wrong anyway"))
+  side <- position_dodge(width = 0.6)
+  plots[["17_does_the_check_catch_ocr_errors"]] <- ggplot(g, aes(value, cond, colour = why, group = why)) +
+    geom_linerange(aes(xmin = lo, xmax = hi), linewidth = 0.8, orientation = "y", position = side) + geom_point(size = 3, position = side) +
+    facet_wrap(~model) + scale_x_continuous(labels = pct, limits = c(0, 1), breaks = c(0, 0.5, 1)) + scale_y_discrete(limits = rev) +
+    scale_colour_manual(values = c("Wrong because of the OCR" = "#f47230", "Wrong anyway" = "#257de0")) +
+    labs(title = "Does the support check catch errors that the OCR caused?", x = "Wrong answers the check would block (higher is better)", y = NULL,
+         subtitle = "The direction changes with the model, so there is no general blind spot for OCR errors",
+         caption = paste("An answer is wrong because of the OCR when the same model gets it right with the clean text.",
+                         "\nLines show 95% intervals. The checker has not yet been compared with human labels."))
 }
 
 f <- file.path(p2, "../abstain/summary.csv")
@@ -245,6 +268,7 @@ if (file.exists(file.path(r3, "systems.csv"))) {
   what <- c("adaptive minus tesseract" = "Re-reading risky pages\nvs Tesseract only", "adaptive minus random" = "Re-reading risky pages\nvs random pages",
             "adaptive minus paddle_vl" = "Re-reading risky pages\nvs PaddleOCR-VL for all", "adaptive_rel minus adaptive" = "Adding reliability\nto the ranking",
             "paddle_vl minus tesseract" = "PaddleOCR-VL for all\nvs Tesseract only")
+  e <- e[e$comparison %in% names(what), ]
   e$comparison <- named(e$comparison, what)
   e$model <- named(e$model, model_names)
   plots[["13_what_each_part_adds"]] <- ggplot(e, aes(f1_difference, comparison)) +
@@ -258,6 +282,7 @@ if (file.exists(file.path(r3, "systems.csv"))) {
 
   best <- if ("adaptive_rel" %in% read.csv(file.path(r3, "systems.csv"))$system) "adaptive_rel" else "adaptive"
   steps <- list(c("Tesseract, answers everything", systems[["tesseract"]], "answer everything"),
+                c("Tesseract, risk score", systems[["tesseract"]], "risk score"),
                 c("Framework, answers everything", systems[[best]], "answer everything"),
                 c("Framework, Phase 2 gate", systems[[best]], "Phase 2 gate"),
                 c("Framework, risk score", systems[[best]], "risk score"))
@@ -274,7 +299,7 @@ if (file.exists(file.path(r3, "systems.csv"))) {
     scale_fill_manual(values = setNames(c("#257de0", "#f47230", "#d0d0d0"), outcomes), breaks = unname(outcomes)) +
     scale_colour_manual(values = setNames(c("white", ink, ink), outcomes)) + theme(panel.grid.major.y = element_blank()) +
     labs(title = "Phase 3: holding back risky answers trades wrong ones for silence", x = "Share of all questions", y = NULL,
-         subtitle = "Compare how many wrong answers disappear with how many correct ones are lost",
+         subtitle = "The risk score removes wrong answers; reading risky pages again brings back correct ones",
          caption = "An answer counts as wrong when its F1 score is below 0.5.")
 
   h <- read.csv(file.path(r3, "headline.csv"))
@@ -286,13 +311,16 @@ if (file.exists(file.path(r3, "systems.csv"))) {
     geom_linerange(aes(xmin = lo / 100, xmax = hi / 100), linewidth = 0.8, orientation = "y", colour = "#257de0") +
     geom_point(aes(colour = "Framework"), size = 3.4) +
     geom_point(aes(x = reduction_if_declining_at_random / 100, colour = "Holding back answers at random"), size = 3.4, shape = 17) +
+    geom_point(aes(x = reduction_without_rereading / 100, colour = "Risk score without re-reading"), size = 3.4, shape = 15) +
     geom_text(aes(label = pct(reduction_percent / 100)), vjust = -1.1, colour = ink, size = 3.3) +
     facet_wrap(~measure) + scale_x_continuous(labels = pct) + scale_y_discrete(limits = rev, expand = expansion(add = c(0.5, 0.8))) +
-    scale_colour_manual(values = c("Framework" = "#257de0", "Holding back answers at random" = "#f47230")) +
-    guides(colour = guide_legend(override.aes = list(shape = c(16, 17)))) +
-    labs(title = "Phase 3: how many bad answers the framework removes", x = "Reduction compared with Tesseract and no holding back", y = NULL,
-         subtitle = "Any system that answers less makes fewer mistakes, so compare the circle with the triangle",
-         caption = "Lines show 95% intervals for the framework.")
+    scale_colour_manual(values = c("Framework" = "#257de0", "Risk score without re-reading" = "#6a4ce2", "Holding back answers at random" = "#f47230"),
+                        breaks = c("Framework", "Risk score without re-reading", "Holding back answers at random")) +
+    guides(colour = guide_legend(override.aes = list(shape = c(16, 15, 17)))) +
+    labs(title = "Phase 3: fewer bad answers come from the risk score, not from re-reading", x = "Reduction compared with Tesseract and no holding back", y = NULL,
+         subtitle = "Any system that answers less makes fewer mistakes, so compare the framework with both alternatives",
+         caption = paste0("Lines show 95% intervals for the framework. It answers ", pct(min(h$answered_framework)), " to ", pct(max(h$answered_framework)),
+                          " of the questions; the risk score without re-reading answers ", pct(min(h$answered_without_rereading)), " to ", pct(max(h$answered_without_rereading)), "."))
 
   a <- read.csv(file.path(r3, "risk.csv"))
   a$model <- named(a$model, model_names)

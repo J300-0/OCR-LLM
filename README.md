@@ -54,26 +54,34 @@ The test uses 602 questions about law, administration and textbook documents fro
 | PaddleOCR-VL | 0.39 | 0.45 | 0.59 |
 | Correct text | 0.42 | 0.48 | 0.63 |
 
-**The full system gives fewer wrong answers** than Tesseract with every answer given:
+**Holding back risky answers removes wrong ones, and re-reading risky pages adds correct ones.** The first row is plain
+Tesseract with every answer given. The other two use the same risk score. All figures are shares of the 602 questions:
 
 | | Llama 3.1 8B | Qwen2 7B | Qwen3.5 9B |
 |---|---|---|---|
-| Fewer wrong answers | 27% | 32% | 39% |
-| Same number of answers held back at random | 17% | 17% | 14% |
-| Questions still answered | 80% | 81% | 76% |
-| Correct answers, before and after | 35% and 35% | 35% and 38% | 52% and 54% |
+| Tesseract, every answer given | 35% correct, 61% wrong | 35% correct, 62% wrong | 52% correct, 36% wrong |
+| Tesseract with the risk score | 32% correct, 42% wrong | 33% correct, 40% wrong | 47% correct, 21% wrong |
+| Full system, with re-reading | 35% correct, 45% wrong | 38% correct, 42% wrong | 54% correct, 22% wrong |
 
-![Chart: reduction in wrong and unsupported answers for each model, compared with holding back answers at random](code/runs/phase2/charts/15_fewer_wrong_answers.png)
+The full system gives 27% (Llama), 32% (Qwen2) and 39% (Qwen3.5) fewer wrong answers than plain Tesseract. That fall comes
+from the risk score, not from re-reading: the risk score alone gives 32%, 35% and 43%, but it answers fewer questions (68% to
+74%, against 76% to 81%). Re-reading adds 2.8, 5.5 and 7.0 percentage points of correct answers, with about as many wrong
+ones.
+
+![Chart: reduction in wrong and unsupported answers for the framework, for the risk score without re-reading and for holding back answers at random](code/runs/phase2/charts/15_fewer_wrong_answers.png)
 
 What to keep in mind:
 
 - The **unsupported** figures are provisional. They come from an automatic checker that still has to be compared with
   labels made by two people.
-- Re-reading the risky pages improved F1 for all three models. Choosing risky pages was clearly better than choosing
-  random ones only for Qwen3.5.
-- Ranking risky pages lower made no clear difference.
+- Choosing risky pages was clearly better than choosing random ones only for Qwen3.5.
+- Ranking risky pages lower made no difference that we could measure.
+- Reading every page with PaddleOCR-VL scores 0.02 F1 higher than the full system for all three models, but these gaps could
+  be chance. By the logged times it needs about 1.9 seconds per page, against about 0.8 for Tesseract plus re-reading 20%.
+- The support check does not have a general blind spot for errors that the OCR caused. It catches them more often than other
+  errors for Qwen3.5, and less often for Qwen2 and Llama with PaddleOCR-VL.
 
-All 16 charts are in [code/runs/phase2/charts](code/runs/phase2/charts).
+All 17 charts are in [code/runs/phase2/charts](code/runs/phase2/charts).
 
 ## Run it
 
@@ -87,6 +95,14 @@ The guides above explain how to download them and set everything up. The scripts
 .\run_phase3.ps1 reliability # then generate, verify, results
 ```
 
+To look through single questions, open the demo. It replays the saved answers, so it works without the documents, the models
+or a graphics card:
+
+```powershell
+pip install streamlit numpy pandas requests pyyaml scikit-learn matplotlib pymupdf pillow jiwer
+streamlit run demo.py
+```
+
 ## What is where
 
 | Folder | Contents |
@@ -94,6 +110,7 @@ The guides above explain how to download them and set everything up. The scripts
 | `code/ohr` | Phase 1: choosing questions, search, answering, scoring |
 | `code/phase2` | Real OCR, support checks, labels, charts |
 | `code/phase3` | Reliability score, second reading, risk score |
+| `code/demo.py` | Demo that follows one question through the system |
 | `code/runs` | Saved answers, tables and charts |
 | `code/tests` | Automatic tests |
 | `Major Project` | Project idea and background notes |

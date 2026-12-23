@@ -314,6 +314,20 @@ def test_labels_then_results(ran):
             s[col] = [int(bool(re.search(rf"capital\s+of\s+{e}\s+is\s+{re.escape(a)}\.", t)))
                       for e, a, t in zip(ent, s["answer"], s[text])]
         s.to_csv(f, index=False, encoding="utf-8-sig")
+    before = {w: pd.read_csv(out / f"labels/person_{w}.csv", encoding="utf-8-sig", keep_default_na=False, dtype=str) for w in "AB"}
+    labels.extend(cfg, n_ocr=4, n_anyway=0, n_second=2)
+    with pytest.raises(SystemExit):
+        labels.extend(cfg)                                              # never adds them twice
+    key = pd.read_csv(out / "labels/key.csv", keep_default_na=False)
+    assert not key.duplicated(["split", "model", "cond", "id"]).any()
+    for who in "AB":
+        f = out / f"labels/person_{who}.csv"
+        s = pd.read_csv(f, encoding="utf-8-sig", keep_default_na=False, dtype=str)
+        pd.testing.assert_frame_equal(s.head(len(before[who])), before[who])        # filled-in labels are kept
+        added = s.index >= len(before[who])
+        assert added.sum() > 0 and (s.loc[added, "supported_by_context"] == "").all()
+        s.loc[added, ["supported_by_context", "supported_by_clean"]] = ["1", "0"]
+        s.to_csv(f, index=False, encoding="utf-8-sig")
     labels.judge(cfg, "faithful")
     det = labels.evaluate(cfg)
     assert min(det["kappa"].values()) == 1
@@ -330,8 +344,9 @@ def test_labels_then_results(ran):
     assert a.loc[("inventor", "paddle_vl"), "model_hallucination"] == pytest.approx(blank)
 
     g = t["gate"].set_index(["model", "cond"])
-    assert g.loc[("inventor", "paddle_vl"), "model_hallucination_after"] == 0       # the gate catches invention...
-    assert g.loc[("faithful", "ppocr"), "ocr_propagated_after"] == pytest.approx(wrong)     # ...but not OCR errors
+    ge = t["gate_errors"].set_index(["model", "cond"])
+    assert ge.loc[("inventor", "paddle_vl"), "ocr_caused_blocked"] == 1             # the gate catches invention...
+    assert ge.loc[("faithful", "ppocr"), "ocr_caused_blocked"] == 0                 # ...but not faithful use of a wrong text
     assert (g["correct_answers_lost"] == 0).all()
 
     e = t["effects"].set_index(["model", "measure", "comparison"])

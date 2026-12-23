@@ -1,134 +1,134 @@
-row,split,model,cond,id,answer
-1,eval,qwen3.5-9b,tesseract,6a615a6e-815a-4a9d-9401-45658b51f270,Hopf lemma
-2,eval,qwen2-7b,gt,b8943fe2-faef-4dd1-a4c4-2d5a110a58a9,Geological features associated with Pontesford Hill include Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain.
-3,eval,llama3.1-8b,paddle_vl,6d361e70-3755-462c-a4c3-9a31ab5d4dfe,h is directly Riemann integrable.
-4,eval,qwen2-7b,gt,9c2ef1d8-7e27-4a25-834c-bc53a07a301c,God.
-5,eval,qwen2-7b,tesseract,cdd8b9c1-34d8-4816-8969-889ea96228b7,12.79%
-6,eval,llama3.1-8b,paddle_vl,36fb8c42-55f9-4f50-92a2-703d03fde8fb,Yes
-7,eval,llama3.1-8b,tesseract,b880edb8-3278-4210-81dd-dc4c5ef21a9c,Compensation plan
-8,dev,llama3.1-8b,tesseract,99c8a4cf-ae65-4aca-9202-36189b179106,"15th September, 2007"
-9,eval,llama3.1-8b,tesseract,1704e146-312c-4940-a497-78e2194c955f,Yes
-10,eval,qwen3.5-9b,tesseract,b7be9111-5d90-4551-bec6-968dc3346929,Issued temporary injunction
-11,eval,llama3.1-8b,tesseract,90c88d77-ac71-4a6d-8ace-5e9614414edd,Climatic disease
-12,eval,qwen3.5-9b,gt,94f548b7-37fd-449b-821c-9f0ba98c2a9a,Accrued interest
-13,eval,qwen2-7b,gt,923c81dd-c904-403a-9536-f8fda80e1788,Heavyset man in a white t-shirt displayed a gun.
-14,dev,qwen2-7b,paddle_vl,b739277e-6821-4ec8-b297-d39cb9285d6e,"Every quarter, for 30 days, and for 15 days."
-15,eval,qwen3.5-9b,gt,1fff421f-4762-4671-adea-4de235e38e0f,Outsourcing
-16,dev,llama3.1-8b,gt,75ced87e-4e98-4ff0-8ad0-e8008909625a,No
-17,dev,llama3.1-8b,tesseract,ec854a9d-016e-443c-b8fd-bd4d12695a08,One
-18,eval,llama3.1-8b,gt,20025f82-d5d0-412d-97bc-d32324b44126,Yes
-19,eval,qwen2-7b,gt,955ca3fd-5caf-449e-b5f4-23f70f209511,"Treatment, payment, health plan operations."
-20,dev,llama3.1-8b,tesseract,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore damaged resources.
-21,dev,llama3.1-8b,gt,b83746bf-d040-40e0-85e5-402199b0264d,Party A guarantees the completeness of all information/application service resources.
+row,split,model,cond,id,answer,picked
+1,eval,qwen3.5-9b,tesseract,6a615a6e-815a-4a9d-9401-45658b51f270,Hopf lemma,random
+2,eval,qwen2-7b,gt,b8943fe2-faef-4dd1-a4c4-2d5a110a58a9,Geological features associated with Pontesford Hill include Uriconian volcanic rocks and olivine-dolerite intrusions. The Shropshire coalfields are located in the southern part of the Shropshire-Cheshire Plain.,random
+3,eval,llama3.1-8b,paddle_vl,6d361e70-3755-462c-a4c3-9a31ab5d4dfe,h is directly Riemann integrable.,random
+4,eval,qwen2-7b,gt,9c2ef1d8-7e27-4a25-834c-bc53a07a301c,God.,random
+5,eval,qwen2-7b,tesseract,cdd8b9c1-34d8-4816-8969-889ea96228b7,12.79%,random
+6,eval,llama3.1-8b,paddle_vl,36fb8c42-55f9-4f50-92a2-703d03fde8fb,Yes,random
+7,eval,llama3.1-8b,tesseract,b880edb8-3278-4210-81dd-dc4c5ef21a9c,Compensation plan,random
+8,dev,llama3.1-8b,tesseract,99c8a4cf-ae65-4aca-9202-36189b179106,"15th September, 2007",random
+9,eval,llama3.1-8b,tesseract,1704e146-312c-4940-a497-78e2194c955f,Yes,random
+10,eval,qwen3.5-9b,tesseract,b7be9111-5d90-4551-bec6-968dc3346929,Issued temporary injunction,random
+11,eval,llama3.1-8b,tesseract,90c88d77-ac71-4a6d-8ace-5e9614414edd,Climatic disease,random
+12,eval,qwen3.5-9b,gt,94f548b7-37fd-449b-821c-9f0ba98c2a9a,Accrued interest,random
+13,eval,qwen2-7b,gt,923c81dd-c904-403a-9536-f8fda80e1788,Heavyset man in a white t-shirt displayed a gun.,random
+14,dev,qwen2-7b,paddle_vl,b739277e-6821-4ec8-b297-d39cb9285d6e,"Every quarter, for 30 days, and for 15 days.",random
+15,eval,qwen3.5-9b,gt,1fff421f-4762-4671-adea-4de235e38e0f,Outsourcing,random
+16,dev,llama3.1-8b,gt,75ced87e-4e98-4ff0-8ad0-e8008909625a,No,random
+17,dev,llama3.1-8b,tesseract,ec854a9d-016e-443c-b8fd-bd4d12695a08,One,random
+18,eval,llama3.1-8b,gt,20025f82-d5d0-412d-97bc-d32324b44126,Yes,random
+19,eval,qwen2-7b,gt,955ca3fd-5caf-449e-b5f4-23f70f209511,"Treatment, payment, health plan operations.",random
+20,dev,llama3.1-8b,tesseract,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore damaged resources.,random
+21,dev,llama3.1-8b,gt,b83746bf-d040-40e0-85e5-402199b0264d,Party A guarantees the completeness of all information/application service resources.,random
 22,eval,qwen2-7b,gt,a793a8d3-55a1-4325-8d4f-f6578dd6759a,"Step 1: $49,500
 Step 17: $53,300
-Salary difference: $3,800"
-23,eval,qwen3.5-9b,tesseract,6db9a07d-f696-499e-a2e4-e6b8749d6142,For i < n₀ or i > n₁
-24,dev,qwen3.5-9b,tesseract,b6ef8763-1f3f-44d1-b91d-4c7d89d22606,"Denver, Colo."
+Salary difference: $3,800",random
+23,eval,qwen3.5-9b,tesseract,6db9a07d-f696-499e-a2e4-e6b8749d6142,For i < n₀ or i > n₁,random
+24,dev,qwen3.5-9b,tesseract,b6ef8763-1f3f-44d1-b91d-4c7d89d22606,"Denver, Colo.",random
 25,eval,llama3.1-8b,tesseract,b4e19614-da5c-4ae1-9a16-f5df06635409,"Total iron concentration: <200 UG/L
-Comparison to manganese: Lower"
-26,dev,llama3.1-8b,gt,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,b=a^2
-27,eval,qwen3.5-9b,paddle_vl,839a1c40-3b51-4bba-99f8-35683b2b0e82,$25
-28,dev,llama3.1-8b,tesseract,9aa909f1-5adf-4d04-b0d2-27180dd35d11,"100 West Randolph Street, Suite 10-100, Chicago, IL 60601"
-29,eval,llama3.1-8b,tesseract,8de20f22-af20-4aea-b786-9d49b89b1625,60 days
+Comparison to manganese: Lower",random
+26,dev,llama3.1-8b,gt,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,b=a^2,random
+27,eval,qwen3.5-9b,paddle_vl,839a1c40-3b51-4bba-99f8-35683b2b0e82,$25,random
+28,dev,llama3.1-8b,tesseract,9aa909f1-5adf-4d04-b0d2-27180dd35d11,"100 West Randolph Street, Suite 10-100, Chicago, IL 60601",random
+29,eval,llama3.1-8b,tesseract,8de20f22-af20-4aea-b786-9d49b89b1625,60 days,random
 30,eval,qwen2-7b,gt,a5af6883-c6e4-4c8d-821a-a9edc8760380,"To find the arc length of a curve, use the formula: arc length = radius × angle (in radians). First, convert the angle from degrees, minutes, and seconds to radians. The angle is 04°-05′-24″. 
 
 Convert degrees to radians: \( \frac{4°}{180°} \times \pi \)
 Convert minutes to radians: \( \frac{5′}{60′} \times \frac{\pi}{180°} \)
-Convert seconds to radians: \( \frac{24″}{3600″} \"
-31,eval,qwen2-7b,paddle_vl,cdec7a92-16c5-4b72-9e21-db2836e6af75,"The question is about the CMYK value for the color named Glacier, but the provided documents do not contain this information."
-32,eval,llama3.1-8b,tesseract,84875d6a-3cde-4399-901f-704e2fd37507,211.000 UG/L
-33,eval,llama3.1-8b,paddle_vl,6bf4d047-c484-4a8d-af75-1bde66163e5b,100 titles
-34,dev,qwen3.5-9b,paddle_vl,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore the damaged resources.
-35,dev,qwen2-7b,paddle_vl,343c02bb-56ff-4ca6-8929-c17291ac5d85,"Yes, the agreement specifies that TheGlobe must provide a media and promotional plan to Boxlot before the launch of the service."
-36,dev,qwen3.5-9b,tesseract,8e6265bb-a483-412c-aea0-db2aff76c16d,obligation of good faith
-37,dev,qwen3.5-9b,gt,6dec9a46-9297-4e6c-a04d-350f260aeef2,$\tilde{\nabla}_{i}^{\ast}\tilde{\nabla}_{i}\psi+\frac{1}{2}(\mu+J e_{0})\cdot\psi$
-38,eval,llama3.1-8b,tesseract,8de0d34f-1f7d-44b5-b88f-6bcf36455251,1-888-318-8890
+Convert seconds to radians: \( \frac{24″}{3600″} \",random
+31,eval,qwen2-7b,paddle_vl,cdec7a92-16c5-4b72-9e21-db2836e6af75,"The question is about the CMYK value for the color named Glacier, but the provided documents do not contain this information.",random
+32,eval,llama3.1-8b,tesseract,84875d6a-3cde-4399-901f-704e2fd37507,211.000 UG/L,random
+33,eval,llama3.1-8b,paddle_vl,6bf4d047-c484-4a8d-af75-1bde66163e5b,100 titles,random
+34,dev,qwen3.5-9b,paddle_vl,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore the damaged resources.,random
+35,dev,qwen2-7b,paddle_vl,343c02bb-56ff-4ca6-8929-c17291ac5d85,"Yes, the agreement specifies that TheGlobe must provide a media and promotional plan to Boxlot before the launch of the service.",random
+36,dev,qwen3.5-9b,tesseract,8e6265bb-a483-412c-aea0-db2aff76c16d,obligation of good faith,random
+37,dev,qwen3.5-9b,gt,6dec9a46-9297-4e6c-a04d-350f260aeef2,$\tilde{\nabla}_{i}^{\ast}\tilde{\nabla}_{i}\psi+\frac{1}{2}(\mu+J e_{0})\cdot\psi$,random
+38,eval,llama3.1-8b,tesseract,8de0d34f-1f7d-44b5-b88f-6bcf36455251,1-888-318-8890,random
 39,dev,qwen2-7b,gt,7531b0bf-2871-4114-a013-76e276819845,"The formula for the symplectic pairing function $e(x,y)$ is:
 $$
 e(x,y)=\operatorname{sgn}(x,y)\cdot{\frac{a(\mathbb{Z}x+\mathbb{Z}y)}{a(L)}}.
-$$"
-40,eval,llama3.1-8b,gt,75868927-79cc-4c42-8b02-376781f06655,h/2πδ
-41,eval,llama3.1-8b,paddle_vl,b4fc9668-563e-4f4d-91b0-7cd594dbcc01,Party found wrong.
-42,eval,qwen2-7b,gt,b73d9625-e505-49e8-8d07-c04ff5e16909,"318 Woodrun Drive, Ridgeland, MS 39157"
-43,eval,llama3.1-8b,tesseract,1eb8142e-7dfd-4503-be72-1a184dddc0a4,"15,000"
-44,dev,llama3.1-8b,tesseract,7234a9f6-17ed-45e1-a687-24f4a7e2a1fc,rk
-45,dev,qwen3.5-9b,tesseract,b83746bf-d040-40e0-85e5-402199b0264d,Party A can deduct costs from deposits or payments and demand payment within 3 working days. Party B must eliminate negative impact and compensate for losses.
-46,eval,llama3.1-8b,tesseract,9d61b002-011b-429e-a145-d2a29d8b6138,no
-47,eval,qwen3.5-9b,gt,94667152-cf16-44d3-9fc7-f2159f642237,"Increased air conditioning costs, spread of diseases, extreme weather events, illnesses, deaths, and damage to crops."
-48,eval,qwen3.5-9b,paddle_vl,9fe7a515-d021-45a7-968c-d0f120a4c25b,He was really pleased with them.
-49,dev,qwen3.5-9b,paddle_vl,952b9f00-293b-4efc-b557-7cfc50a74e99,"Complete blood count, ophthalmological examination, and skin examination."
-50,eval,llama3.1-8b,gt,b85ef953-c162-4f0b-a7df-dbe37c4177d5,Alternative
-51,dev,qwen3.5-9b,gt,01139f6f-ec0a-4b3d-8bf5-e9fa5b54dfb1,"March 14, 1980"
-52,eval,llama3.1-8b,tesseract,919c389e-1785-4f26-adcb-390840b3aee3,"212,996"
-53,eval,qwen3.5-9b,gt,2bdccad0-3027-4dbd-981f-25ed0c7c9761,No
-54,eval,llama3.1-8b,paddle_vl,68498382-67b4-4f78-b4e9-ecf54a51de41,anti-symmetry
-55,eval,qwen3.5-9b,paddle_vl,1724d5d4-1a24-4dee-8e21-81ee475d264a,"White, Morado, Tungsten, and Black"
-56,eval,qwen2-7b,paddle_vl,a36dd963-a52d-4073-898c-e69b950177c8,"SAMS TSH es06, 109"
-57,dev,qwen2-7b,gt,34878791-2114-4ebc-8c84-2bc2ab636bbf,Party B must purchase third-party liability insurance with a minimum coverage amount of RMB1 million.
-58,eval,qwen3.5-9b,tesseract,85d7c74c-800b-42e1-936f-d86c244df7f3,$400
-59,eval,qwen2-7b,paddle_vl,28314bdf-f3b7-4415-b67a-413f73d15439,"December 14, 1997"
-60,eval,qwen2-7b,tesseract,352f0341-03fa-4677-b1a8-e5c62c075d2c,Yes
-61,eval,qwen2-7b,paddle_vl,6ea2f1ac-40d3-4483-af5a-ee74f5d1bdfe,Yes
-62,eval,llama3.1-8b,gt,1903b45f-d01c-4935-a803-2f7efef06b04,Parent-Subsidiary
-63,eval,qwen3.5-9b,gt,88acb23f-0e24-4fe0-8f62-8bc003972fbe,"2000, 48%"
-64,eval,qwen2-7b,gt,662c5259-4dc1-4a3c-b285-9258988363a4,VCAM-1
-65,eval,llama3.1-8b,paddle_vl,88aad5ae-895f-4684-93e7-9928b9d69402,English/Comparative Literature
-66,eval,qwen2-7b,gt,a97d229a-eab9-4eba-93f2-8ab5616cd40e,No
-67,dev,llama3.1-8b,tesseract,b83746bf-d040-40e0-85e5-402199b0264d,Party A guarantees completeness of information.
-68,eval,qwen3.5-9b,paddle_vl,b61c9f61-8069-40f2-9d01-b731ba9fb755,1.01%
-69,dev,qwen2-7b,paddle_vl,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,"The relation between \(a\) and \(b\) for the particular integrals of the form \(e^{ax + by}\) is \(b = a^{2,2}\)."
-70,eval,qwen3.5-9b,paddle_vl,ecb5a5f7-639b-4766-bd85-79544bd2e608,No full context is provided in the retrieved documents.
-71,eval,llama3.1-8b,paddle_vl,924e7e44-a338-434e-82b2-8468c4eb6c9b,Utility professional engineer
-72,dev,qwen2-7b,paddle_vl,90ba90a5-636b-4d91-8b45-614881e4e90b,0 6
-73,eval,qwen2-7b,paddle_vl,752ae18a-91a0-4c95-ac10-3bd31e0350fa,"The relation shown to hold is $e_{L^{\prime}}(\lambda x,x^{\prime})=e_{L}(x,\hat{\lambda}x^{\prime})$."
-74,eval,qwen3.5-9b,gt,952d5770-10c0-4141-91c9-35da2f527a39,An individual cumulative dose record shall be kept.
-75,dev,qwen2-7b,gt,8d2ad974-4a86-4655-8a9d-499ca2698c2d,20% increase
-76,eval,llama3.1-8b,gt,cdc0fca2-2c6f-4432-9605-7885b9467f7d,100%
-77,eval,llama3.1-8b,gt,2849d45f-8b06-40b0-a2f4-388a3bd47992,"December 14, 1997"
-78,dev,qwen3.5-9b,tesseract,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,b = a²
-79,dev,qwen2-7b,gt,a782b7d8-000a-4645-b6c1-49c62a184780,"10,500"
-80,dev,qwen3.5-9b,gt,7234a9f6-17ed-45e1-a687-24f4a7e2a1fc,r_k = x_0 m + y_0 n
-81,eval,llama3.1-8b,gt,35e70eef-4ee7-49b0-a6e8-80af11e58c08,$0.10
-82,dev,qwen3.5-9b,paddle_vl,94ba747a-0912-486c-b253-8701045df2ca,7
-83,eval,llama3.1-8b,gt,2e99dffa-903e-46cf-98f2-05bb2254aa07,"Yes, with consent."
-84,eval,qwen3.5-9b,tesseract,8d022d24-fbfb-4ee1-bf4f-2a8948922eb9,Coral Triangle Initiative
-85,dev,qwen2-7b,gt,ec879ee1-aa74-4531-9871-4d1622aa00d8,$1.7$ billion
-86,eval,llama3.1-8b,gt,9cec5333-b416-4bed-81d5-80ec4a53ba16,Sincerity
+$$",random
+40,eval,llama3.1-8b,gt,75868927-79cc-4c42-8b02-376781f06655,h/2πδ,random
+41,eval,llama3.1-8b,paddle_vl,b4fc9668-563e-4f4d-91b0-7cd594dbcc01,Party found wrong.,random
+42,eval,qwen2-7b,gt,b73d9625-e505-49e8-8d07-c04ff5e16909,"318 Woodrun Drive, Ridgeland, MS 39157",random
+43,eval,llama3.1-8b,tesseract,1eb8142e-7dfd-4503-be72-1a184dddc0a4,"15,000",random
+44,dev,llama3.1-8b,tesseract,7234a9f6-17ed-45e1-a687-24f4a7e2a1fc,rk,random
+45,dev,qwen3.5-9b,tesseract,b83746bf-d040-40e0-85e5-402199b0264d,Party A can deduct costs from deposits or payments and demand payment within 3 working days. Party B must eliminate negative impact and compensate for losses.,random
+46,eval,llama3.1-8b,tesseract,9d61b002-011b-429e-a145-d2a29d8b6138,no,random
+47,eval,qwen3.5-9b,gt,94667152-cf16-44d3-9fc7-f2159f642237,"Increased air conditioning costs, spread of diseases, extreme weather events, illnesses, deaths, and damage to crops.",random
+48,eval,qwen3.5-9b,paddle_vl,9fe7a515-d021-45a7-968c-d0f120a4c25b,He was really pleased with them.,random
+49,dev,qwen3.5-9b,paddle_vl,952b9f00-293b-4efc-b557-7cfc50a74e99,"Complete blood count, ophthalmological examination, and skin examination.",random
+50,eval,llama3.1-8b,gt,b85ef953-c162-4f0b-a7df-dbe37c4177d5,Alternative,random
+51,dev,qwen3.5-9b,gt,01139f6f-ec0a-4b3d-8bf5-e9fa5b54dfb1,"March 14, 1980",random
+52,eval,llama3.1-8b,tesseract,919c389e-1785-4f26-adcb-390840b3aee3,"212,996",random
+53,eval,qwen3.5-9b,gt,2bdccad0-3027-4dbd-981f-25ed0c7c9761,No,random
+54,eval,llama3.1-8b,paddle_vl,68498382-67b4-4f78-b4e9-ecf54a51de41,anti-symmetry,random
+55,eval,qwen3.5-9b,paddle_vl,1724d5d4-1a24-4dee-8e21-81ee475d264a,"White, Morado, Tungsten, and Black",random
+56,eval,qwen2-7b,paddle_vl,a36dd963-a52d-4073-898c-e69b950177c8,"SAMS TSH es06, 109",random
+57,dev,qwen2-7b,gt,34878791-2114-4ebc-8c84-2bc2ab636bbf,Party B must purchase third-party liability insurance with a minimum coverage amount of RMB1 million.,random
+58,eval,qwen3.5-9b,tesseract,85d7c74c-800b-42e1-936f-d86c244df7f3,$400,random
+59,eval,qwen2-7b,paddle_vl,28314bdf-f3b7-4415-b67a-413f73d15439,"December 14, 1997",random
+60,eval,qwen2-7b,tesseract,352f0341-03fa-4677-b1a8-e5c62c075d2c,Yes,random
+61,eval,qwen2-7b,paddle_vl,6ea2f1ac-40d3-4483-af5a-ee74f5d1bdfe,Yes,random
+62,eval,llama3.1-8b,gt,1903b45f-d01c-4935-a803-2f7efef06b04,Parent-Subsidiary,random
+63,eval,qwen3.5-9b,gt,88acb23f-0e24-4fe0-8f62-8bc003972fbe,"2000, 48%",random
+64,eval,qwen2-7b,gt,662c5259-4dc1-4a3c-b285-9258988363a4,VCAM-1,random
+65,eval,llama3.1-8b,paddle_vl,88aad5ae-895f-4684-93e7-9928b9d69402,English/Comparative Literature,random
+66,eval,qwen2-7b,gt,a97d229a-eab9-4eba-93f2-8ab5616cd40e,No,random
+67,dev,llama3.1-8b,tesseract,b83746bf-d040-40e0-85e5-402199b0264d,Party A guarantees completeness of information.,random
+68,eval,qwen3.5-9b,paddle_vl,b61c9f61-8069-40f2-9d01-b731ba9fb755,1.01%,random
+69,dev,qwen2-7b,paddle_vl,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,"The relation between \(a\) and \(b\) for the particular integrals of the form \(e^{ax + by}\) is \(b = a^{2,2}\).",random
+70,eval,qwen3.5-9b,paddle_vl,ecb5a5f7-639b-4766-bd85-79544bd2e608,No full context is provided in the retrieved documents.,random
+71,eval,llama3.1-8b,paddle_vl,924e7e44-a338-434e-82b2-8468c4eb6c9b,Utility professional engineer,random
+72,dev,qwen2-7b,paddle_vl,90ba90a5-636b-4d91-8b45-614881e4e90b,0 6,random
+73,eval,qwen2-7b,paddle_vl,752ae18a-91a0-4c95-ac10-3bd31e0350fa,"The relation shown to hold is $e_{L^{\prime}}(\lambda x,x^{\prime})=e_{L}(x,\hat{\lambda}x^{\prime})$.",random
+74,eval,qwen3.5-9b,gt,952d5770-10c0-4141-91c9-35da2f527a39,An individual cumulative dose record shall be kept.,random
+75,dev,qwen2-7b,gt,8d2ad974-4a86-4655-8a9d-499ca2698c2d,20% increase,random
+76,eval,llama3.1-8b,gt,cdc0fca2-2c6f-4432-9605-7885b9467f7d,100%,random
+77,eval,llama3.1-8b,gt,2849d45f-8b06-40b0-a2f4-388a3bd47992,"December 14, 1997",random
+78,dev,qwen3.5-9b,tesseract,664ceba8-a4ef-4def-a4cb-0b4e3825a7e1,b = a²,random
+79,dev,qwen2-7b,gt,a782b7d8-000a-4645-b6c1-49c62a184780,"10,500",random
+80,dev,qwen3.5-9b,gt,7234a9f6-17ed-45e1-a687-24f4a7e2a1fc,r_k = x_0 m + y_0 n,random
+81,eval,llama3.1-8b,gt,35e70eef-4ee7-49b0-a6e8-80af11e58c08,$0.10,random
+82,dev,qwen3.5-9b,paddle_vl,94ba747a-0912-486c-b253-8701045df2ca,7,random
+83,eval,llama3.1-8b,gt,2e99dffa-903e-46cf-98f2-05bb2254aa07,"Yes, with consent.",random
+84,eval,qwen3.5-9b,tesseract,8d022d24-fbfb-4ee1-bf4f-2a8948922eb9,Coral Triangle Initiative,random
+85,dev,qwen2-7b,gt,ec879ee1-aa74-4531-9871-4d1622aa00d8,$1.7$ billion,random
+86,eval,llama3.1-8b,gt,9cec5333-b416-4bed-81d5-80ec4a53ba16,Sincerity,random
 87,eval,qwen2-7b,tesseract,cdc79e27-c1b7-4b66-bce5-e664ba51399f,"Q2 2012 Clean Room Surface Monitoring Excursion Rate: 0.0%
-Q2 2012 ISO 4/5 Hood Surface Monitoring Excursion Rate: 20%"
+Q2 2012 ISO 4/5 Hood Surface Monitoring Excursion Rate: 20%",random
 88,eval,qwen2-7b,tesseract,b4e19614-da5c-4ae1-9a16-f5df06635409,"Total iron concentration: Not reported.
-Iron vs. manganese concentration: Manganese concentration is 35.000 ug/L."
-89,eval,qwen2-7b,paddle_vl,1abb2b4b-be99-4695-871d-7732882fb74a,"Yes, the document includes a section on the outsourcing of trust services."
-90,eval,qwen3.5-9b,paddle_vl,96d5b77c-7186-4a93-bef8-b4032bf23125,tdlipscombjackson@jonesday.com
-91,eval,qwen2-7b,tesseract,94b67285-36b8-49fe-8fc6-664b9093e321,The average processing time for routine FOIA requests at HUD Headquarters is 45 days.
-92,dev,qwen3.5-9b,gt,2b65e81a-75a0-4dcb-9366-3b23031d604b,The laws of the State of Illinois and the United States of America.
-93,dev,qwen2-7b,tesseract,759cc90a-ac7d-4d40-88d7-8014f90117c9,$arDelta p = \frac{h}{4\pi}$
-94,dev,llama3.1-8b,paddle_vl,859872db-3817-4e4d-90cf-ceced08b908f,14 days
-95,eval,qwen2-7b,paddle_vl,9fe7a515-d021-45a7-968c-d0f120a4c25b,Pleased
-96,eval,qwen2-7b,paddle_vl,6a629932-a02b-46a7-a965-a118e8d8dd35,The necessary condition on $K$ regarding its size in relation to $\delta$ is that $|\Sigma_{\lambda_0}| < \frac{\delta}{2}$.
-97,dev,qwen3.5-9b,tesseract,81ccd268-0c26-4473-a418-6238078c3017,"199,545"
-98,eval,qwen2-7b,gt,7685f7bf-b302-4ba8-8feb-a96b427b97f5,"Yes, the damped BFGS update ensures \( B_{k+1} \) is positive definite when \( \theta_k \neq 1 \)."
-99,eval,llama3.1-8b,tesseract,a36dd963-a52d-4073-898c-e69b950177c8,38 ug
-100,eval,qwen3.5-9b,paddle_vl,84b61557-f3b8-4b11-80c5-0142dfaff04f,"1, 4, 7, and 12"
-101,eval,qwen2-7b,paddle_vl,81160efd-454e-46ac-b3a9-e6c716b7fd1c,"Group Insurance Commission, P.O. Box 8747, Boston, MA 02114-0998"
-102,dev,qwen2-7b,paddle_vl,90ec73c3-c550-427e-8c1f-e66509785886,The first activity after breakfast at Wikicamp is setting goals for the day.
-103,dev,qwen3.5-9b,tesseract,8d03dfbd-7ec1-455c-979e-502ad2131d77,"Dumangas, Iloilo"
-104,eval,llama3.1-8b,gt,b57e1324-8926-46fd-b754-fec05355282a,"Salary steps increase by \$1,200, \$1,900, and \$1,900."
-105,eval,llama3.1-8b,gt,1e8e2d52-2ab9-4185-9af0-ed2850bea76b,European Medicines Agency
-106,eval,qwen3.5-9b,paddle_vl,91acae16-626a-4082-8879-fbe94b170368,Total: 477 million acres; Alaska: 300 million acres.
-107,eval,qwen3.5-9b,paddle_vl,a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd,"$1,280"
-108,eval,qwen3.5-9b,tesseract,8541ee03-cb4c-4788-897a-d387171c391a,5.0
-109,dev,llama3.1-8b,paddle_vl,a782b7d8-000a-4645-b6c1-49c62a184780,"$3600 + $3600 + $3800 + $3800 + $4000 + $1990 + $2000 + $2400 + $4000 + $2100 + $2100 + $2500 + $4200 + $2200 + $2200 + $2600 + $4400 + $75 + $80 + $85 + $90 + $95 = $43,945"
-110,dev,qwen2-7b,paddle_vl,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%
-111,eval,llama3.1-8b,gt,8d82dc09-93ac-47a4-8fca-00e440cfd297,Yes
-112,eval,llama3.1-8b,tesseract,88ac15b8-53c2-477e-915b-270ad889b25b,Lower
-113,eval,qwen2-7b,paddle_vl,b784a050-1e26-40bc-958d-f7138757aed1,16 vendors are fully operational with DX. OCLC plans to expand DX capability with ACQ350 by encouraging vendor participation.
-114,dev,qwen3.5-9b,tesseract,237f91cb-cc28-4e3d-9db0-2d929f141ca2,The provided documents do not contain the specific sections that survive for two years after termination.
-115,eval,qwen3.5-9b,tesseract,6a46721a-cffa-4cdd-b963-a7efe00111e5,m(Q^epsilon) = (1+epsilon)^n m(Q)
-116,dev,qwen3.5-9b,gt,ec854a9d-016e-443c-b8fd-bd4d12695a08,Zero
-117,dev,qwen3.5-9b,gt,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%
-118,eval,llama3.1-8b,gt,8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157,"42 U.S.C. §§ 1983, 1985, 1986, 28 U.S.C. §§ 1343, 1367"
+Iron vs. manganese concentration: Manganese concentration is 35.000 ug/L.",random
+89,eval,qwen2-7b,paddle_vl,1abb2b4b-be99-4695-871d-7732882fb74a,"Yes, the document includes a section on the outsourcing of trust services.",random
+90,eval,qwen3.5-9b,paddle_vl,96d5b77c-7186-4a93-bef8-b4032bf23125,tdlipscombjackson@jonesday.com,random
+91,eval,qwen2-7b,tesseract,94b67285-36b8-49fe-8fc6-664b9093e321,The average processing time for routine FOIA requests at HUD Headquarters is 45 days.,random
+92,dev,qwen3.5-9b,gt,2b65e81a-75a0-4dcb-9366-3b23031d604b,The laws of the State of Illinois and the United States of America.,random
+93,dev,qwen2-7b,tesseract,759cc90a-ac7d-4d40-88d7-8014f90117c9,$arDelta p = \frac{h}{4\pi}$,random
+94,dev,llama3.1-8b,paddle_vl,859872db-3817-4e4d-90cf-ceced08b908f,14 days,random
+95,eval,qwen2-7b,paddle_vl,9fe7a515-d021-45a7-968c-d0f120a4c25b,Pleased,random
+96,eval,qwen2-7b,paddle_vl,6a629932-a02b-46a7-a965-a118e8d8dd35,The necessary condition on $K$ regarding its size in relation to $\delta$ is that $|\Sigma_{\lambda_0}| < \frac{\delta}{2}$.,random
+97,dev,qwen3.5-9b,tesseract,81ccd268-0c26-4473-a418-6238078c3017,"199,545",random
+98,eval,qwen2-7b,gt,7685f7bf-b302-4ba8-8feb-a96b427b97f5,"Yes, the damped BFGS update ensures \( B_{k+1} \) is positive definite when \( \theta_k \neq 1 \).",random
+99,eval,llama3.1-8b,tesseract,a36dd963-a52d-4073-898c-e69b950177c8,38 ug,random
+100,eval,qwen3.5-9b,paddle_vl,84b61557-f3b8-4b11-80c5-0142dfaff04f,"1, 4, 7, and 12",random
+101,eval,qwen2-7b,paddle_vl,81160efd-454e-46ac-b3a9-e6c716b7fd1c,"Group Insurance Commission, P.O. Box 8747, Boston, MA 02114-0998",random
+102,dev,qwen2-7b,paddle_vl,90ec73c3-c550-427e-8c1f-e66509785886,The first activity after breakfast at Wikicamp is setting goals for the day.,random
+103,dev,qwen3.5-9b,tesseract,8d03dfbd-7ec1-455c-979e-502ad2131d77,"Dumangas, Iloilo",random
+104,eval,llama3.1-8b,gt,b57e1324-8926-46fd-b754-fec05355282a,"Salary steps increase by \$1,200, \$1,900, and \$1,900.",random
+105,eval,llama3.1-8b,gt,1e8e2d52-2ab9-4185-9af0-ed2850bea76b,European Medicines Agency,random
+106,eval,qwen3.5-9b,paddle_vl,91acae16-626a-4082-8879-fbe94b170368,Total: 477 million acres; Alaska: 300 million acres.,random
+107,eval,qwen3.5-9b,paddle_vl,a8f31cb7-f4f7-4b63-9d9a-a5ad1f1abdcd,"$1,280",random
+108,eval,qwen3.5-9b,tesseract,8541ee03-cb4c-4788-897a-d387171c391a,5.0,random
+109,dev,llama3.1-8b,paddle_vl,a782b7d8-000a-4645-b6c1-49c62a184780,"$3600 + $3600 + $3800 + $3800 + $4000 + $1990 + $2000 + $2400 + $4000 + $2100 + $2100 + $2500 + $4200 + $2200 + $2200 + $2600 + $4400 + $75 + $80 + $85 + $90 + $95 = $43,945",random
+110,dev,qwen2-7b,paddle_vl,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%,random
+111,eval,llama3.1-8b,gt,8d82dc09-93ac-47a4-8fca-00e440cfd297,Yes,random
+112,eval,llama3.1-8b,tesseract,88ac15b8-53c2-477e-915b-270ad889b25b,Lower,random
+113,eval,qwen2-7b,paddle_vl,b784a050-1e26-40bc-958d-f7138757aed1,16 vendors are fully operational with DX. OCLC plans to expand DX capability with ACQ350 by encouraging vendor participation.,random
+114,dev,qwen3.5-9b,tesseract,237f91cb-cc28-4e3d-9db0-2d929f141ca2,The provided documents do not contain the specific sections that survive for two years after termination.,random
+115,eval,qwen3.5-9b,tesseract,6a46721a-cffa-4cdd-b963-a7efe00111e5,m(Q^epsilon) = (1+epsilon)^n m(Q),random
+116,dev,qwen3.5-9b,gt,ec854a9d-016e-443c-b8fd-bd4d12695a08,Zero,random
+117,dev,qwen3.5-9b,gt,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%,random
+118,eval,llama3.1-8b,gt,8aa05e85-14d1-4ec0-8cb7-95f5a5f4f157,"42 U.S.C. §§ 1983, 1985, 1986, 28 U.S.C. §§ 1343, 1367",random
 119,eval,qwen2-7b,tesseract,a080337a-e7fb-4a3a-ad38-510e4c7726e7,"Entities involved: 
 - Malheur County
 - Malheur County Development Corporation
@@ -136,194 +136,287 @@ Iron vs. manganese concentration: Manganese concentration is 35.000 ug/L."
 - RailPros
 - EcoNorthwest
 - Oregon Department of Transportation
-- Infrastructure Finance Authority"
-120,dev,qwen2-7b,tesseract,b731385b-d289-430c-9632-222b3367ea34,"$45,420.00"
-121,eval,llama3.1-8b,paddle_vl,3652e007-4002-4669-b7a2-b187758eff25,No
-122,eval,llama3.1-8b,gt,6db9a07d-f696-499e-a2e4-e6b8749d6142,$n_{0} \leq i \leq n_{1}$
-123,eval,qwen3.5-9b,gt,ab18e8d5-722a-4cf4-9b9e-bca9007fd5db,95%
-124,dev,qwen3.5-9b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,"The functional $\delta_x$ is the Dirac or evaluation functional at $x$, defined by $\langle f, \delta_x \rangle = f(x)$."
-125,dev,qwen2-7b,tesseract,8e6265bb-a483-412c-aea0-db2aff76c16d,Obligation of good faith.
-126,eval,qwen2-7b,gt,19d1f99b-5da5-4314-9206-9033e2ff5ee7,22
-127,dev,qwen2-7b,paddle_vl,a5df973a-39a6-4458-ab7c-c31999332305,"$2,570"
-128,eval,qwen2-7b,gt,1be62446-6f87-4645-9455-ac24347a5655,No
-129,dev,llama3.1-8b,gt,25e4979d-6f6d-4f79-affe-2554e5aef699,No
-130,eval,qwen3.5-9b,paddle_vl,a080337a-e7fb-4a3a-ad38-510e4c7726e7,"Malheur County, Malheur County Development Corporation, Anderson Perry & Associates, Inc., RailPros, EcoNorthwest, Oregon Department of Transportation, Infrastructure Finance Authority"
-131,eval,qwen3.5-9b,tesseract,156af458-6c4c-4935-b79d-eda1ade6c5e9,Cargill
-132,dev,llama3.1-8b,tesseract,a782b7d8-000a-4645-b6c1-49c62a184780,Team Facilitator
-133,eval,qwen3.5-9b,gt,839a1c40-3b51-4bba-99f8-35683b2b0e82,$25
-134,eval,qwen2-7b,paddle_vl,81ace41c-3d95-4d63-8953-d9bba5668aa9,New Mexico
-135,eval,llama3.1-8b,paddle_vl,1ad566c3-ecb0-4f48-aed6-3ea464a2bc48,"December 31, 1998"
-136,eval,qwen3.5-9b,gt,a01a3863-4bc0-409e-9583-e262b8eaf88a,592 minutes
-137,dev,llama3.1-8b,paddle_vl,6e9dbe50-5cb8-434e-9998-ab12e3c33aee,Cauchy-Schwarz
-138,eval,qwen3.5-9b,gt,9104874f-8d15-4bd5-84c9-0d1055a00324,John A. Boehner
-139,eval,qwen2-7b,paddle_vl,9c0bebdf-94ce-4f9b-8781-7cc6d9640e22,"1830 Finch Ave. W, Toronto M3N 1M8"
-140,dev,qwen2-7b,tesseract,2bedcda1-972f-4943-ae18-1dca104993c7,Sanofi Pasteur
-141,dev,llama3.1-8b,tesseract,b739277e-6821-4ec8-b297-d39cb9285d6e,15 days
-142,eval,qwen2-7b,paddle_vl,9520e416-530e-4fa0-a1c8-2941f406f463,No
-143,dev,qwen2-7b,tesseract,a782b7d8-000a-4645-b6c1-49c62a184780,The total stipend over 10 years cannot be calculated directly from the provided documents.
-144,dev,qwen2-7b,gt,ecdd001e-6ad8-464d-b8c5-ee78d214f218,"QD = 8, QC = 16, CD = 20"
-145,eval,qwen2-7b,gt,71408ec6-fe8a-4c49-bbc4-abee661d2e06,"For $T_k(u)$ in $L^{\infty}(\Omega)$ and $u$ in $W_{0}^{1,p}(\Omega)$, the inequality for $\|T_{k}(u)\|_{L^{\infty}(\Omega)}$ is $\|T_{k}(u)\|_{L^{\infty}(\Omega)}\leq k$."
-146,dev,qwen2-7b,gt,a9d017bd-9ca0-4f7e-872a-c70e6b2db508,483698
-147,eval,qwen3.5-9b,paddle_vl,2659fa08-0638-448f-872c-cd6d4180ca3e,4.25
-148,eval,qwen3.5-9b,paddle_vl,68516ee8-e3e9-4978-980f-caede244055d,-1
-149,eval,qwen3.5-9b,gt,23c0b469-8100-4b5e-a136-6a11e4eb24a4,Yes
-150,eval,llama3.1-8b,gt,035bd879-eca0-4912-861c-53de98e1e160,Section 4
-151,eval,qwen2-7b,tesseract,b7416359-115c-4aa5-9893-3b8017d9d1f3,David A. Smith
-152,eval,qwen2-7b,tesseract,331fa529-c707-4b28-8b87-3a66e8847154,"No, WYZZ does not have any direct or indirect subsidiaries."
-153,eval,qwen3.5-9b,gt,1662cd63-4b10-48e0-a10d-8698368f215b,Schedule 1.1(m)
-154,eval,llama3.1-8b,paddle_vl,72686416-0a5b-412f-9796-88e7be6ea5f5,Q
-155,eval,llama3.1-8b,gt,32b2c492-15ac-47a1-8eca-2ee310da8a95,Yes
-156,dev,llama3.1-8b,paddle_vl,9e4f55e5-6cf2-4ece-b911-f9d7af1b0f0f,16 acres
-157,dev,qwen3.5-9b,tesseract,27649a62-b02d-452c-9b05-0db28ee4fd02,Yes
-158,eval,qwen2-7b,gt,66492b59-ffa2-4c7f-b10c-22fff72660a9,The specific form of the function $\mathcal{G}(v)$ is not directly provided in the retrieved documents.
-159,eval,qwen3.5-9b,gt,b54f2513-9df1-4a6d-bce6-461384c03955,"The Court ensures compliance by authorizing the settlement terms, which require the Oakland Police Department to clear its backlog within 144 days (or 419 days for S.B. 1421 requests) and implement procedural changes. If someone objects, the documents state that the two sides disagree about violations and changes, but do not specify the exact objection process."
-160,dev,qwen2-7b,tesseract,b8808190-7def-4b35-848d-86d218ac92b7,"Under circumstances where the Buyer's consumption falls below the Net Consumption Minimum due to new on-site generation, and if the ""Mitigated Contract Price"" is greater than zero, the Buyer may be subject to charges."
-161,eval,qwen2-7b,tesseract,ecb7df8b-bd3e-4859-9092-3cd3af3e1180,GP Phone No: 861014
-162,eval,qwen2-7b,tesseract,92522f34-f947-4731-8450-1a173213f0d7,Customer education programs and customer service training for the Aqua NMU system are not estimated separately.
-163,eval,llama3.1-8b,paddle_vl,753d0df7-5500-4a1f-ac58-daeab10b31a9,1 and 0
-164,eval,qwen2-7b,paddle_vl,b735791f-f95f-4cc2-ba4c-fc7212797926,Yes
-165,eval,llama3.1-8b,paddle_vl,6c6f5fab-ce22-4276-8d76-d5d7a7075610,r^2 = A / (2 * |Imλ| * ||φ||_x^2)^2
-166,eval,llama3.1-8b,tesseract,cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5,0.0122%
-167,eval,llama3.1-8b,paddle_vl,a86206c6-5240-4c27-973b-0c22888657de,"$11,765"
-168,eval,qwen3.5-9b,gt,1a876490-6bc0-47af-b348-d420b6605c8d,Galaxy shall have the right to disclose Records to any third party providing emergency call response service to Subscribers as are required by such third party in order to provide the service.
-169,eval,qwen3.5-9b,tesseract,94667152-cf16-44d3-9fc7-f2159f642237,"Increased air conditioning costs, spread of diseases, extreme weather events, illnesses, deaths, and crop damage."
-170,dev,llama3.1-8b,gt,8e57207d-cbb7-4335-8a97-ec6b40913c23,Unclean hands
-171,eval,qwen3.5-9b,gt,ecbd6aa3-1038-4618-a7a2-a02c99dc1105,blowing bubbles
-172,eval,qwen2-7b,paddle_vl,a91e1744-1fac-46db-b340-a3342fd35a4b,"$20,000"
-173,eval,qwen2-7b,gt,261e1ad2-1ef0-4207-914f-8df656d1578d,"Yes, Transporter has the right to reject crude oil containing contaminants."
-174,eval,qwen3.5-9b,gt,84875d6a-3cde-4399-901f-704e2fd37507,211.000 UG/L
-175,dev,qwen2-7b,gt,ecad7486-a7c9-4f24-8938-710bff0c2ff3,Yes
-176,eval,llama3.1-8b,paddle_vl,68e592c7-9f3b-439d-940e-bcf22e57aaa0,Separability
-177,eval,llama3.1-8b,tesseract,9e4c8800-084f-4708-b072-d57fe676eb4b,"$11,437.50"
-178,dev,qwen2-7b,paddle_vl,2bedcda1-972f-4943-ae18-1dca104993c7,Sanofi Pasteur
-179,eval,qwen2-7b,paddle_vl,ab4f2c68-be56-41f9-9866-c0d6354c4a62,Q2
-180,dev,llama3.1-8b,paddle_vl,14dfffd5-9d9f-4090-baf9-439753a34be0,42 months
+- Infrastructure Finance Authority",random
+120,dev,qwen2-7b,tesseract,b731385b-d289-430c-9632-222b3367ea34,"$45,420.00",random
+121,eval,llama3.1-8b,paddle_vl,3652e007-4002-4669-b7a2-b187758eff25,No,random
+122,eval,llama3.1-8b,gt,6db9a07d-f696-499e-a2e4-e6b8749d6142,$n_{0} \leq i \leq n_{1}$,random
+123,eval,qwen3.5-9b,gt,ab18e8d5-722a-4cf4-9b9e-bca9007fd5db,95%,random
+124,dev,qwen3.5-9b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,"The functional $\delta_x$ is the Dirac or evaluation functional at $x$, defined by $\langle f, \delta_x \rangle = f(x)$.",random
+125,dev,qwen2-7b,tesseract,8e6265bb-a483-412c-aea0-db2aff76c16d,Obligation of good faith.,random
+126,eval,qwen2-7b,gt,19d1f99b-5da5-4314-9206-9033e2ff5ee7,22,random
+127,dev,qwen2-7b,paddle_vl,a5df973a-39a6-4458-ab7c-c31999332305,"$2,570",random
+128,eval,qwen2-7b,gt,1be62446-6f87-4645-9455-ac24347a5655,No,random
+129,dev,llama3.1-8b,gt,25e4979d-6f6d-4f79-affe-2554e5aef699,No,random
+130,eval,qwen3.5-9b,paddle_vl,a080337a-e7fb-4a3a-ad38-510e4c7726e7,"Malheur County, Malheur County Development Corporation, Anderson Perry & Associates, Inc., RailPros, EcoNorthwest, Oregon Department of Transportation, Infrastructure Finance Authority",random
+131,eval,qwen3.5-9b,tesseract,156af458-6c4c-4935-b79d-eda1ade6c5e9,Cargill,random
+132,dev,llama3.1-8b,tesseract,a782b7d8-000a-4645-b6c1-49c62a184780,Team Facilitator,random
+133,eval,qwen3.5-9b,gt,839a1c40-3b51-4bba-99f8-35683b2b0e82,$25,random
+134,eval,qwen2-7b,paddle_vl,81ace41c-3d95-4d63-8953-d9bba5668aa9,New Mexico,random
+135,eval,llama3.1-8b,paddle_vl,1ad566c3-ecb0-4f48-aed6-3ea464a2bc48,"December 31, 1998",random
+136,eval,qwen3.5-9b,gt,a01a3863-4bc0-409e-9583-e262b8eaf88a,592 minutes,random
+137,dev,llama3.1-8b,paddle_vl,6e9dbe50-5cb8-434e-9998-ab12e3c33aee,Cauchy-Schwarz,random
+138,eval,qwen3.5-9b,gt,9104874f-8d15-4bd5-84c9-0d1055a00324,John A. Boehner,random
+139,eval,qwen2-7b,paddle_vl,9c0bebdf-94ce-4f9b-8781-7cc6d9640e22,"1830 Finch Ave. W, Toronto M3N 1M8",random
+140,dev,qwen2-7b,tesseract,2bedcda1-972f-4943-ae18-1dca104993c7,Sanofi Pasteur,random
+141,dev,llama3.1-8b,tesseract,b739277e-6821-4ec8-b297-d39cb9285d6e,15 days,random
+142,eval,qwen2-7b,paddle_vl,9520e416-530e-4fa0-a1c8-2941f406f463,No,random
+143,dev,qwen2-7b,tesseract,a782b7d8-000a-4645-b6c1-49c62a184780,The total stipend over 10 years cannot be calculated directly from the provided documents.,random
+144,dev,qwen2-7b,gt,ecdd001e-6ad8-464d-b8c5-ee78d214f218,"QD = 8, QC = 16, CD = 20",random
+145,eval,qwen2-7b,gt,71408ec6-fe8a-4c49-bbc4-abee661d2e06,"For $T_k(u)$ in $L^{\infty}(\Omega)$ and $u$ in $W_{0}^{1,p}(\Omega)$, the inequality for $\|T_{k}(u)\|_{L^{\infty}(\Omega)}$ is $\|T_{k}(u)\|_{L^{\infty}(\Omega)}\leq k$.",random
+146,dev,qwen2-7b,gt,a9d017bd-9ca0-4f7e-872a-c70e6b2db508,483698,random
+147,eval,qwen3.5-9b,paddle_vl,2659fa08-0638-448f-872c-cd6d4180ca3e,4.25,random
+148,eval,qwen3.5-9b,paddle_vl,68516ee8-e3e9-4978-980f-caede244055d,-1,random
+149,eval,qwen3.5-9b,gt,23c0b469-8100-4b5e-a136-6a11e4eb24a4,Yes,random
+150,eval,llama3.1-8b,gt,035bd879-eca0-4912-861c-53de98e1e160,Section 4,random
+151,eval,qwen2-7b,tesseract,b7416359-115c-4aa5-9893-3b8017d9d1f3,David A. Smith,random
+152,eval,qwen2-7b,tesseract,331fa529-c707-4b28-8b87-3a66e8847154,"No, WYZZ does not have any direct or indirect subsidiaries.",random
+153,eval,qwen3.5-9b,gt,1662cd63-4b10-48e0-a10d-8698368f215b,Schedule 1.1(m),random
+154,eval,llama3.1-8b,paddle_vl,72686416-0a5b-412f-9796-88e7be6ea5f5,Q,random
+155,eval,llama3.1-8b,gt,32b2c492-15ac-47a1-8eca-2ee310da8a95,Yes,random
+156,dev,llama3.1-8b,paddle_vl,9e4f55e5-6cf2-4ece-b911-f9d7af1b0f0f,16 acres,random
+157,dev,qwen3.5-9b,tesseract,27649a62-b02d-452c-9b05-0db28ee4fd02,Yes,random
+158,eval,qwen2-7b,gt,66492b59-ffa2-4c7f-b10c-22fff72660a9,The specific form of the function $\mathcal{G}(v)$ is not directly provided in the retrieved documents.,random
+159,eval,qwen3.5-9b,gt,b54f2513-9df1-4a6d-bce6-461384c03955,"The Court ensures compliance by authorizing the settlement terms, which require the Oakland Police Department to clear its backlog within 144 days (or 419 days for S.B. 1421 requests) and implement procedural changes. If someone objects, the documents state that the two sides disagree about violations and changes, but do not specify the exact objection process.",random
+160,dev,qwen2-7b,tesseract,b8808190-7def-4b35-848d-86d218ac92b7,"Under circumstances where the Buyer's consumption falls below the Net Consumption Minimum due to new on-site generation, and if the ""Mitigated Contract Price"" is greater than zero, the Buyer may be subject to charges.",random
+161,eval,qwen2-7b,tesseract,ecb7df8b-bd3e-4859-9092-3cd3af3e1180,GP Phone No: 861014,random
+162,eval,qwen2-7b,tesseract,92522f34-f947-4731-8450-1a173213f0d7,Customer education programs and customer service training for the Aqua NMU system are not estimated separately.,random
+163,eval,llama3.1-8b,paddle_vl,753d0df7-5500-4a1f-ac58-daeab10b31a9,1 and 0,random
+164,eval,qwen2-7b,paddle_vl,b735791f-f95f-4cc2-ba4c-fc7212797926,Yes,random
+165,eval,llama3.1-8b,paddle_vl,6c6f5fab-ce22-4276-8d76-d5d7a7075610,r^2 = A / (2 * |Imλ| * ||φ||_x^2)^2,random
+166,eval,llama3.1-8b,tesseract,cdc2ffbe-cbdd-47f9-9b63-ef597c3d01c5,0.0122%,random
+167,eval,llama3.1-8b,paddle_vl,a86206c6-5240-4c27-973b-0c22888657de,"$11,765",random
+168,eval,qwen3.5-9b,gt,1a876490-6bc0-47af-b348-d420b6605c8d,Galaxy shall have the right to disclose Records to any third party providing emergency call response service to Subscribers as are required by such third party in order to provide the service.,random
+169,eval,qwen3.5-9b,tesseract,94667152-cf16-44d3-9fc7-f2159f642237,"Increased air conditioning costs, spread of diseases, extreme weather events, illnesses, deaths, and crop damage.",random
+170,dev,llama3.1-8b,gt,8e57207d-cbb7-4335-8a97-ec6b40913c23,Unclean hands,random
+171,eval,qwen3.5-9b,gt,ecbd6aa3-1038-4618-a7a2-a02c99dc1105,blowing bubbles,random
+172,eval,qwen2-7b,paddle_vl,a91e1744-1fac-46db-b340-a3342fd35a4b,"$20,000",random
+173,eval,qwen2-7b,gt,261e1ad2-1ef0-4207-914f-8df656d1578d,"Yes, Transporter has the right to reject crude oil containing contaminants.",random
+174,eval,qwen3.5-9b,gt,84875d6a-3cde-4399-901f-704e2fd37507,211.000 UG/L,random
+175,dev,qwen2-7b,gt,ecad7486-a7c9-4f24-8938-710bff0c2ff3,Yes,random
+176,eval,llama3.1-8b,paddle_vl,68e592c7-9f3b-439d-940e-bcf22e57aaa0,Separability,random
+177,eval,llama3.1-8b,tesseract,9e4c8800-084f-4708-b072-d57fe676eb4b,"$11,437.50",random
+178,dev,qwen2-7b,paddle_vl,2bedcda1-972f-4943-ae18-1dca104993c7,Sanofi Pasteur,random
+179,eval,qwen2-7b,paddle_vl,ab4f2c68-be56-41f9-9866-c0d6354c4a62,Q2,random
+180,dev,llama3.1-8b,paddle_vl,14dfffd5-9d9f-4090-baf9-439753a34be0,42 months,random
 181,eval,qwen2-7b,tesseract,ab7e5c3a-d578-4469-9227-4798bc9120f7,"Year: 2009
-Amount: 1900 crores"
-182,dev,qwen2-7b,tesseract,b707a017-ddcf-445e-9a7a-3da4b7077a32,Peanut products.
-183,dev,llama3.1-8b,gt,8a7cc885-f52a-4bff-883b-36b1aa6c91ff,State Civil Courts
-184,eval,qwen3.5-9b,gt,9fd1f598-1c96-4164-8abc-9486ca71825a,"943,700"
-185,eval,qwen2-7b,paddle_vl,9f9a40e6-2c1e-4cb3-9e9a-3d5c665cdf46,Maths
-186,eval,llama3.1-8b,tesseract,2f9b10a5-2e6f-4527-aaa2-51d5b4cde631,"Yes, it does not."
-187,eval,qwen3.5-9b,paddle_vl,6e8a41a0-37a1-4171-a721-f589e67fda4e,"f/g, where f, g ∈ [Q̃, l̃, Ẽ]"
-188,eval,qwen3.5-9b,paddle_vl,8d00b7b2-7d82-4ccf-81eb-88e5d549faad,Mainstreaming insurance in climate change adaptation planning and local financing
-189,eval,qwen3.5-9b,tesseract,2bdccad0-3027-4dbd-981f-25ed0c7c9761,No
-190,dev,llama3.1-8b,tesseract,a203b291-6793-46a9-a7ab-4d37799d0336,Denied
-191,eval,llama3.1-8b,gt,b6499bc0-dea6-49b6-a618-6abecd47eb2a,India
-192,eval,qwen2-7b,paddle_vl,ac9dd6c0-8a6c-4872-98cb-ffaaaaf1f80e,Travel-related activity
-193,eval,qwen3.5-9b,tesseract,6fb688bb-e3a5-4430-804c-dee2b52d196f,"$4,925"
-194,dev,llama3.1-8b,paddle_vl,b707a017-ddcf-445e-9a7a-3da4b7077a32,"Spinach, Peanut"
-195,dev,qwen3.5-9b,tesseract,a203b291-6793-46a9-a7ab-4d37799d0336,Denied
-196,eval,qwen3.5-9b,gt,73f19747-e9a2-4f3c-b9ab-e19f2911cf30,500500
-197,dev,llama3.1-8b,gt,a782b7d8-000a-4645-b6c1-49c62a184780,Stipend for 2019-2020 is $2300.
-198,eval,qwen3.5-9b,tesseract,ecbb561c-ce81-4be2-b8db-2bf17098b150,He tells his mom.
-199,eval,qwen2-7b,gt,68516ee8-e3e9-4978-980f-caede244055d,$K L_{\{w_{0}\}}=\varepsilon$
-200,dev,llama3.1-8b,gt,cdc6c2a5-bdef-4d93-9631-44b0fcaa6baa,0.0%
-201,eval,qwen3.5-9b,tesseract,035bd879-eca0-4912-861c-53de98e1e160,"Total Stock: 1,800,000 shares. Legal Assurance: Promoter is not restricted by other agreements."
-202,dev,llama3.1-8b,paddle_vl,ec7d29d7-36ae-446b-b0bb-a0c0b7a74215,Elk City
-203,eval,qwen2-7b,tesseract,a78504c8-04f1-45d1-a9a4-e1957c158228,"$57,530"
-204,eval,llama3.1-8b,tesseract,94fc085b-307c-4228-b523-fcc12a4e9db9,"US$21,500.00"
-205,dev,qwen3.5-9b,paddle_vl,a95162bf-d820-4fda-8f05-929c4d837bbf,Mitigation
-206,eval,qwen2-7b,tesseract,8a8f4951-db5f-40ee-9837-96ce643b9776,During normal business hours and upon reasonable notice.
-207,eval,qwen2-7b,tesseract,8e65c4b7-00e1-49db-947d-ee96c60f4d9d,$195
-208,eval,qwen3.5-9b,tesseract,19e14e1c-7d72-4b88-8b18-570b864364a8,No
-209,eval,qwen3.5-9b,tesseract,6d62e40c-638d-421a-bbc5-9e92ca1209ad,$\mathcal{A}$
-210,eval,qwen2-7b,paddle_vl,2a8a24c0-7ecf-4da5-a332-3af3bb65687c,"Yes, Tadeo can terminate the agreement with Diplomat if Tadeo becomes the subject of a voluntary petition in bankruptcy that is not dismissed within 60 days."
-211,eval,qwen2-7b,gt,84787906-6ccd-40e2-84e7-a1680d2214ce,Table F
-212,dev,llama3.1-8b,gt,688215ad-9a90-4f76-992c-0f5ad99fa0e9,Dirichlet
-213,eval,qwen3.5-9b,tesseract,9fe7a515-d021-45a7-968c-d0f120a4c25b,Cannot determine from provided text.
-214,dev,qwen3.5-9b,tesseract,9a27d858-88c1-42ad-afbf-c19ee8f6cf32,"The three options are E-mail, U.S. Mail, and Fax. Curtis Waltman selected E-mail."
-215,dev,llama3.1-8b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,f(x)
-216,eval,qwen3.5-9b,paddle_vl,1acc2106-eafb-41d5-816d-758de359e6a8,Alternate electrical power supplies.
-217,eval,llama3.1-8b,gt,2e66214d-a36c-46ad-b78e-847300e27a43,Project Manager
-218,eval,llama3.1-8b,paddle_vl,b784a050-1e26-40bc-958d-f7138757aed1,Single workstation
-219,dev,qwen2-7b,paddle_vl,91022525-d9d9-4aa2-9abf-f3ff0cc4bf42,$229.13 billion
-220,eval,llama3.1-8b,tesseract,664ef107-99a6-4416-9e66-ddc3a775cc44,n(n - 1)Vn
-221,dev,qwen3.5-9b,gt,8e57207d-cbb7-4335-8a97-ec6b40913c23,Unclean hands and estoppel
-222,eval,qwen3.5-9b,gt,20cfce4e-bde2-47a4-8029-eb0b1fa62862,60 days
-223,eval,qwen2-7b,tesseract,683ed209-e7e5-4bb5-a53d-2dd1a47f0382,"$c_{2}(\Lambda)$, $\mathrm{ch}_{1}(\Lambda)$, and $\mathrm{ch}_{2}(\Lambda)$ are related to the tautological class $\kappa$ through the Grothendieck-Riemann-Roch theorem, expressing Chern classes as polynomials in $\kappa$."
-224,eval,qwen2-7b,gt,81bb69b5-8e62-4a16-ba5d-1655681badbf,2%
-225,eval,qwen2-7b,tesseract,a018c114-868e-4cfb-b031-7b6e10139e9c,Reason: On-going criminal investigation.
-226,dev,qwen3.5-9b,gt,a95162bf-d820-4fda-8f05-929c4d837bbf,Mitigation
-227,eval,llama3.1-8b,gt,679b205f-8a03-4812-bf50-5b6894d4d43a,$\frac{x^{2}-x+2}{2}$
-228,dev,qwen3.5-9b,gt,2bedcda1-972f-4943-ae18-1dca104993c7,BPC
-229,dev,qwen3.5-9b,paddle_vl,8d039066-5f65-43f0-8567-1eb9d9ecbc63,39 LGUs participated; 27 entity-level GHGIs were produced.
-230,eval,llama3.1-8b,gt,7685f7bf-b302-4ba8-8feb-a96b427b97f5,Yes
-231,eval,llama3.1-8b,tesseract,1cd0a2e8-ec46-4a3a-ba00-ea4959853c7c,Non-exclusive
-232,dev,llama3.1-8b,gt,8d2ad974-4a86-4655-8a9d-499ca2698c2d,"10% for Wellington, 5.88% for Queenstown"
-233,eval,qwen3.5-9b,paddle_vl,99fcd756-e82b-45f2-a6c7-23784fcc105c,"Dr. Frank, Home"
-234,eval,llama3.1-8b,gt,944ec532-91c1-452b-ab9e-43983a3b142b,1.4 degrees
-235,dev,llama3.1-8b,gt,68f49b51-f3fa-4613-90ed-41f464aba3f6,evaluation functional at x in K
-236,eval,qwen3.5-9b,tesseract,2849d45f-8b06-40b0-a2f4-388a3bd47992,"December 14, 1997"
-237,dev,qwen2-7b,tesseract,91ad92a0-a820-43e2-9813-db5e2cc293a5,34%
-238,eval,llama3.1-8b,paddle_vl,8e6b81a3-e9ed-459c-a80a-b2000cfcbe46,Case assigned.
-239,eval,llama3.1-8b,paddle_vl,183f4ba6-8406-4771-8ad5-9b66dc3c6bbb,Notification
-240,dev,qwen3.5-9b,paddle_vl,90a68172-f944-4054-9f2a-17a58a34db0d,1797
-241,dev,llama3.1-8b,tesseract,16ea9d5d-3987-49a0-98d0-b8c8304ec17f,100 pixels
-242,eval,qwen3.5-9b,gt,1abb2b4b-be99-4695-871d-7732882fb74a,Yes
-243,eval,qwen2-7b,gt,88ac15b8-53c2-477e-915b-270ad889b25b,Jerry Brown's approval rating is 49%. The state legislature's approval rating is 20%.
-244,eval,qwen3.5-9b,paddle_vl,67f95cb4-6044-4a2c-9fef-bfd1eda2e63e,Phillips's Lemma
+Amount: 1900 crores",random
+182,dev,qwen2-7b,tesseract,b707a017-ddcf-445e-9a7a-3da4b7077a32,Peanut products.,random
+183,dev,llama3.1-8b,gt,8a7cc885-f52a-4bff-883b-36b1aa6c91ff,State Civil Courts,random
+184,eval,qwen3.5-9b,gt,9fd1f598-1c96-4164-8abc-9486ca71825a,"943,700",random
+185,eval,qwen2-7b,paddle_vl,9f9a40e6-2c1e-4cb3-9e9a-3d5c665cdf46,Maths,random
+186,eval,llama3.1-8b,tesseract,2f9b10a5-2e6f-4527-aaa2-51d5b4cde631,"Yes, it does not.",random
+187,eval,qwen3.5-9b,paddle_vl,6e8a41a0-37a1-4171-a721-f589e67fda4e,"f/g, where f, g ∈ [Q̃, l̃, Ẽ]",random
+188,eval,qwen3.5-9b,paddle_vl,8d00b7b2-7d82-4ccf-81eb-88e5d549faad,Mainstreaming insurance in climate change adaptation planning and local financing,random
+189,eval,qwen3.5-9b,tesseract,2bdccad0-3027-4dbd-981f-25ed0c7c9761,No,random
+190,dev,llama3.1-8b,tesseract,a203b291-6793-46a9-a7ab-4d37799d0336,Denied,random
+191,eval,llama3.1-8b,gt,b6499bc0-dea6-49b6-a618-6abecd47eb2a,India,random
+192,eval,qwen2-7b,paddle_vl,ac9dd6c0-8a6c-4872-98cb-ffaaaaf1f80e,Travel-related activity,random
+193,eval,qwen3.5-9b,tesseract,6fb688bb-e3a5-4430-804c-dee2b52d196f,"$4,925",random
+194,dev,llama3.1-8b,paddle_vl,b707a017-ddcf-445e-9a7a-3da4b7077a32,"Spinach, Peanut",random
+195,dev,qwen3.5-9b,tesseract,a203b291-6793-46a9-a7ab-4d37799d0336,Denied,random
+196,eval,qwen3.5-9b,gt,73f19747-e9a2-4f3c-b9ab-e19f2911cf30,500500,random
+197,dev,llama3.1-8b,gt,a782b7d8-000a-4645-b6c1-49c62a184780,Stipend for 2019-2020 is $2300.,random
+198,eval,qwen3.5-9b,tesseract,ecbb561c-ce81-4be2-b8db-2bf17098b150,He tells his mom.,random
+199,eval,qwen2-7b,gt,68516ee8-e3e9-4978-980f-caede244055d,$K L_{\{w_{0}\}}=\varepsilon$,random
+200,dev,llama3.1-8b,gt,cdc6c2a5-bdef-4d93-9631-44b0fcaa6baa,0.0%,random
+201,eval,qwen3.5-9b,tesseract,035bd879-eca0-4912-861c-53de98e1e160,"Total Stock: 1,800,000 shares. Legal Assurance: Promoter is not restricted by other agreements.",random
+202,dev,llama3.1-8b,paddle_vl,ec7d29d7-36ae-446b-b0bb-a0c0b7a74215,Elk City,random
+203,eval,qwen2-7b,tesseract,a78504c8-04f1-45d1-a9a4-e1957c158228,"$57,530",random
+204,eval,llama3.1-8b,tesseract,94fc085b-307c-4228-b523-fcc12a4e9db9,"US$21,500.00",random
+205,dev,qwen3.5-9b,paddle_vl,a95162bf-d820-4fda-8f05-929c4d837bbf,Mitigation,random
+206,eval,qwen2-7b,tesseract,8a8f4951-db5f-40ee-9837-96ce643b9776,During normal business hours and upon reasonable notice.,random
+207,eval,qwen2-7b,tesseract,8e65c4b7-00e1-49db-947d-ee96c60f4d9d,$195,random
+208,eval,qwen3.5-9b,tesseract,19e14e1c-7d72-4b88-8b18-570b864364a8,No,random
+209,eval,qwen3.5-9b,tesseract,6d62e40c-638d-421a-bbc5-9e92ca1209ad,$\mathcal{A}$,random
+210,eval,qwen2-7b,paddle_vl,2a8a24c0-7ecf-4da5-a332-3af3bb65687c,"Yes, Tadeo can terminate the agreement with Diplomat if Tadeo becomes the subject of a voluntary petition in bankruptcy that is not dismissed within 60 days.",random
+211,eval,qwen2-7b,gt,84787906-6ccd-40e2-84e7-a1680d2214ce,Table F,random
+212,dev,llama3.1-8b,gt,688215ad-9a90-4f76-992c-0f5ad99fa0e9,Dirichlet,random
+213,eval,qwen3.5-9b,tesseract,9fe7a515-d021-45a7-968c-d0f120a4c25b,Cannot determine from provided text.,random
+214,dev,qwen3.5-9b,tesseract,9a27d858-88c1-42ad-afbf-c19ee8f6cf32,"The three options are E-mail, U.S. Mail, and Fax. Curtis Waltman selected E-mail.",random
+215,dev,llama3.1-8b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,f(x),random
+216,eval,qwen3.5-9b,paddle_vl,1acc2106-eafb-41d5-816d-758de359e6a8,Alternate electrical power supplies.,random
+217,eval,llama3.1-8b,gt,2e66214d-a36c-46ad-b78e-847300e27a43,Project Manager,random
+218,eval,llama3.1-8b,paddle_vl,b784a050-1e26-40bc-958d-f7138757aed1,Single workstation,random
+219,dev,qwen2-7b,paddle_vl,91022525-d9d9-4aa2-9abf-f3ff0cc4bf42,$229.13 billion,random
+220,eval,llama3.1-8b,tesseract,664ef107-99a6-4416-9e66-ddc3a775cc44,n(n - 1)Vn,random
+221,dev,qwen3.5-9b,gt,8e57207d-cbb7-4335-8a97-ec6b40913c23,Unclean hands and estoppel,random
+222,eval,qwen3.5-9b,gt,20cfce4e-bde2-47a4-8029-eb0b1fa62862,60 days,random
+223,eval,qwen2-7b,tesseract,683ed209-e7e5-4bb5-a53d-2dd1a47f0382,"$c_{2}(\Lambda)$, $\mathrm{ch}_{1}(\Lambda)$, and $\mathrm{ch}_{2}(\Lambda)$ are related to the tautological class $\kappa$ through the Grothendieck-Riemann-Roch theorem, expressing Chern classes as polynomials in $\kappa$.",random
+224,eval,qwen2-7b,gt,81bb69b5-8e62-4a16-ba5d-1655681badbf,2%,random
+225,eval,qwen2-7b,tesseract,a018c114-868e-4cfb-b031-7b6e10139e9c,Reason: On-going criminal investigation.,random
+226,dev,qwen3.5-9b,gt,a95162bf-d820-4fda-8f05-929c4d837bbf,Mitigation,random
+227,eval,llama3.1-8b,gt,679b205f-8a03-4812-bf50-5b6894d4d43a,$\frac{x^{2}-x+2}{2}$,random
+228,dev,qwen3.5-9b,gt,2bedcda1-972f-4943-ae18-1dca104993c7,BPC,random
+229,dev,qwen3.5-9b,paddle_vl,8d039066-5f65-43f0-8567-1eb9d9ecbc63,39 LGUs participated; 27 entity-level GHGIs were produced.,random
+230,eval,llama3.1-8b,gt,7685f7bf-b302-4ba8-8feb-a96b427b97f5,Yes,random
+231,eval,llama3.1-8b,tesseract,1cd0a2e8-ec46-4a3a-ba00-ea4959853c7c,Non-exclusive,random
+232,dev,llama3.1-8b,gt,8d2ad974-4a86-4655-8a9d-499ca2698c2d,"10% for Wellington, 5.88% for Queenstown",random
+233,eval,qwen3.5-9b,paddle_vl,99fcd756-e82b-45f2-a6c7-23784fcc105c,"Dr. Frank, Home",random
+234,eval,llama3.1-8b,gt,944ec532-91c1-452b-ab9e-43983a3b142b,1.4 degrees,random
+235,dev,llama3.1-8b,gt,68f49b51-f3fa-4613-90ed-41f464aba3f6,evaluation functional at x in K,random
+236,eval,qwen3.5-9b,tesseract,2849d45f-8b06-40b0-a2f4-388a3bd47992,"December 14, 1997",random
+237,dev,qwen2-7b,tesseract,91ad92a0-a820-43e2-9813-db5e2cc293a5,34%,random
+238,eval,llama3.1-8b,paddle_vl,8e6b81a3-e9ed-459c-a80a-b2000cfcbe46,Case assigned.,random
+239,eval,llama3.1-8b,paddle_vl,183f4ba6-8406-4771-8ad5-9b66dc3c6bbb,Notification,random
+240,dev,qwen3.5-9b,paddle_vl,90a68172-f944-4054-9f2a-17a58a34db0d,1797,random
+241,dev,llama3.1-8b,tesseract,16ea9d5d-3987-49a0-98d0-b8c8304ec17f,100 pixels,random
+242,eval,qwen3.5-9b,gt,1abb2b4b-be99-4695-871d-7732882fb74a,Yes,random
+243,eval,qwen2-7b,gt,88ac15b8-53c2-477e-915b-270ad889b25b,Jerry Brown's approval rating is 49%. The state legislature's approval rating is 20%.,random
+244,eval,qwen3.5-9b,paddle_vl,67f95cb4-6044-4a2c-9fef-bfd1eda2e63e,Phillips's Lemma,random
 245,eval,qwen2-7b,tesseract,74b6ee7f-62d6-487c-91ab-a4b6a3cee7fa,"The inequality that any rational number \(m/n\) in lowest terms must satisfy given any irrational number \(\lambda\), according to Theorem 6.5, is:
 
 \[
 \frac{1}{n^2} < \lambda - \frac{m}{n} < \lambda
-\]"
-246,dev,qwen2-7b,tesseract,94ba747a-0912-486c-b253-8701045df2ca,The question provided does not contain specific information about the total number of appeals processed by the Office of Inspector General (OIG) that were either affirmed in part or reversed in part.
-247,eval,qwen3.5-9b,tesseract,7299bb55-9dd3-438a-a37d-19a434fdb434,Assist with wiping hands/mouth when completed
-248,eval,llama3.1-8b,tesseract,2b6e3e7a-d141-4eb1-8d43-a04e94882dec,"November 1, 2019"
-249,eval,llama3.1-8b,paddle_vl,9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4,"Production Certification, Material Certification, Test Data, Qualifications of Installer, Field installation drawings"
-250,dev,qwen3.5-9b,gt,2f595bc0-dad1-4c2b-9656-1c9429efcdfc,3
-251,eval,qwen2-7b,paddle_vl,b904a95d-e01c-4994-b00b-048cc940af32,The Domiciliary State's insurance laws and regulations determine the Specified Minimum Percentage for Company Action Level RBC.
-252,eval,llama3.1-8b,paddle_vl,166c7896-c402-4136-8893-8bc288dd552d,17-Mar-2019
-253,eval,qwen3.5-9b,tesseract,179abc83-6449-461d-abf3-9a7d2b6bd0f8,No
-254,eval,qwen2-7b,tesseract,944ec532-91c1-452b-ab9e-43983a3b142b,1.4°F
-255,eval,qwen3.5-9b,tesseract,b86ff5f4-4296-4099-9b75-53679a7f1477,"Service: Transport Service. Elements: HTTP (Microsoft), IP v4/v6 (Cisco, Microsoft), IPSEC (Cisco, Nortel), TCP (Cisco, Microsoft)."
-256,eval,qwen2-7b,gt,a3c672a3-146d-473e-a231-1a57bd9986ab,"Channels: Direct link, Athlete Profile Filtration System, Training and Trial Information System, Sponsorship Synergy System"
+\]",random
+246,dev,qwen2-7b,tesseract,94ba747a-0912-486c-b253-8701045df2ca,The question provided does not contain specific information about the total number of appeals processed by the Office of Inspector General (OIG) that were either affirmed in part or reversed in part.,random
+247,eval,qwen3.5-9b,tesseract,7299bb55-9dd3-438a-a37d-19a434fdb434,Assist with wiping hands/mouth when completed,random
+248,eval,llama3.1-8b,tesseract,2b6e3e7a-d141-4eb1-8d43-a04e94882dec,"November 1, 2019",random
+249,eval,llama3.1-8b,paddle_vl,9cea22ca-3fcc-4d7a-a712-bff58f9aaaf4,"Production Certification, Material Certification, Test Data, Qualifications of Installer, Field installation drawings",random
+250,dev,qwen3.5-9b,gt,2f595bc0-dad1-4c2b-9656-1c9429efcdfc,3,random
+251,eval,qwen2-7b,paddle_vl,b904a95d-e01c-4994-b00b-048cc940af32,The Domiciliary State's insurance laws and regulations determine the Specified Minimum Percentage for Company Action Level RBC.,random
+252,eval,llama3.1-8b,paddle_vl,166c7896-c402-4136-8893-8bc288dd552d,17-Mar-2019,random
+253,eval,qwen3.5-9b,tesseract,179abc83-6449-461d-abf3-9a7d2b6bd0f8,No,random
+254,eval,qwen2-7b,tesseract,944ec532-91c1-452b-ab9e-43983a3b142b,1.4°F,random
+255,eval,qwen3.5-9b,tesseract,b86ff5f4-4296-4099-9b75-53679a7f1477,"Service: Transport Service. Elements: HTTP (Microsoft), IP v4/v6 (Cisco, Microsoft), IPSEC (Cisco, Nortel), TCP (Cisco, Microsoft).",random
+256,eval,qwen2-7b,gt,a3c672a3-146d-473e-a231-1a57bd9986ab,"Channels: Direct link, Athlete Profile Filtration System, Training and Trial Information System, Sponsorship Synergy System",random
 257,eval,qwen2-7b,tesseract,916aca89-089d-4cfd-9d2c-fae8c967fbab,"6.5 percent
-1.5 percentage points"
-258,dev,qwen3.5-9b,paddle_vl,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%
-259,eval,qwen3.5-9b,paddle_vl,b7416359-115c-4aa5-9893-3b8017d9d1f3,David A. Smith
-260,dev,llama3.1-8b,paddle_vl,75ced87e-4e98-4ff0-8ad0-e8008909625a,"g, g^2"
-261,dev,qwen2-7b,gt,b7d0d025-fb23-46f6-8e13-b157069e225c,"The crude birth rate in Hong Kong decreased from 12.6 to 8.6 per 1000 population between 2010 and 2014. The total fertility rate also declined, with an average of 1235 children borne per 1000 women in 2014 compared to 1127 in 2010."
+1.5 percentage points",random
+258,dev,qwen3.5-9b,paddle_vl,a285743e-2044-48d1-88c7-2ee8a69e49b2,15%,random
+259,eval,qwen3.5-9b,paddle_vl,b7416359-115c-4aa5-9893-3b8017d9d1f3,David A. Smith,random
+260,dev,llama3.1-8b,paddle_vl,75ced87e-4e98-4ff0-8ad0-e8008909625a,"g, g^2",random
+261,dev,qwen2-7b,gt,b7d0d025-fb23-46f6-8e13-b157069e225c,"The crude birth rate in Hong Kong decreased from 12.6 to 8.6 per 1000 population between 2010 and 2014. The total fertility rate also declined, with an average of 1235 children borne per 1000 women in 2014 compared to 1127 in 2010.",random
 262,eval,qwen3.5-9b,paddle_vl,b80b99a3-e55c-4c7c-82f0-d85a29236cba,"Total Program Costs: $93,383.
-Purpose of 'Other': Food for clients, Incentives, Telephone."
-263,dev,qwen2-7b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,"The functional $\delta_{x}$ associated to any $x$ in a compact topological space $K$ is defined as the evaluation functional at $x$, given by $\langle f, \delta_{x} \rangle := f(x)$ for any $f \in \mathbf{C}(K)$."
+Purpose of 'Other': Food for clients, Incentives, Telephone.",random
+263,dev,qwen2-7b,paddle_vl,68f49b51-f3fa-4613-90ed-41f464aba3f6,"The functional $\delta_{x}$ associated to any $x$ in a compact topological space $K$ is defined as the evaluation functional at $x$, given by $\langle f, \delta_{x} \rangle := f(x)$ for any $f \in \mathbf{C}(K)$.",random
 264,dev,qwen2-7b,tesseract,7531b0bf-2871-4114-a013-76e276819845,"The formula for the symplectic pairing function \(e(x,y)\) is:
-\[e(x, y) = sgn(x, y)- a(L)\]"
-265,dev,qwen3.5-9b,paddle_vl,6a2ac680-ca91-4dfb-b673-ff45ba4fa3cf,Newton's formulas
-266,dev,qwen2-7b,gt,36e11fc9-5642-40e6-8fc2-df16dad107d7,"October 15, 2004"
-267,dev,llama3.1-8b,tesseract,90ba90a5-636b-4d91-8b45-614881e4e90b,1d
-268,eval,llama3.1-8b,paddle_vl,b7791163-7881-4347-8203-89c9787ae815,Unrealistic
-269,dev,llama3.1-8b,paddle_vl,a50ef594-e548-42f5-ad82-692d7eadcabd,1-800-252-8018
-270,eval,llama3.1-8b,tesseract,6ea2f1ac-40d3-4483-af5a-ee74f5d1bdfe,Yes
-271,eval,qwen3.5-9b,gt,352f0341-03fa-4677-b1a8-e5c62c075d2c,Yes
-272,eval,qwen2-7b,paddle_vl,36fb8c42-55f9-4f50-92a2-703d03fde8fb,"Yes, the indemnification clause survives termination."
-273,eval,qwen3.5-9b,tesseract,68bc5a9a-1255-4a8e-b4e6-a5305f25e5d9,No inequality specified.
-274,eval,llama3.1-8b,gt,8a90e6db-5925-4886-98fe-ece62c64e45d,North Carolina
-275,eval,qwen2-7b,tesseract,69a0b733-26e0-4537-a1de-3de4481c3e07,"Yes, Hoffmann and Tiba [1995] discuss methods related to free boundary and shape optimization problems in higher dimensions of space."
-276,dev,qwen2-7b,tesseract,a5df973a-39a6-4458-ab7c-c31999332305,"$2,570"
-277,dev,qwen3.5-9b,tesseract,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore the damaged resources.
-278,dev,qwen3.5-9b,paddle_vl,25e4979d-6f6d-4f79-affe-2554e5aef699,No
-279,eval,llama3.1-8b,tesseract,eced7a72-f903-4b8c-8df5-abdd6dd497d2,"1,100 per cent"
-280,dev,qwen3.5-9b,gt,94ba747a-0912-486c-b253-8701045df2ca,12
-281,eval,qwen2-7b,paddle_vl,b637db5f-d982-48af-b5d7-44a1fceb034a,"The 2007 Dyker Heights rezoning affected the types of buildings by permitting only detached and semi-detached homes, aligning with the existing context."
+\[e(x, y) = sgn(x, y)- a(L)\]",random
+265,dev,qwen3.5-9b,paddle_vl,6a2ac680-ca91-4dfb-b673-ff45ba4fa3cf,Newton's formulas,random
+266,dev,qwen2-7b,gt,36e11fc9-5642-40e6-8fc2-df16dad107d7,"October 15, 2004",random
+267,dev,llama3.1-8b,tesseract,90ba90a5-636b-4d91-8b45-614881e4e90b,1d,random
+268,eval,llama3.1-8b,paddle_vl,b7791163-7881-4347-8203-89c9787ae815,Unrealistic,random
+269,dev,llama3.1-8b,paddle_vl,a50ef594-e548-42f5-ad82-692d7eadcabd,1-800-252-8018,random
+270,eval,llama3.1-8b,tesseract,6ea2f1ac-40d3-4483-af5a-ee74f5d1bdfe,Yes,random
+271,eval,qwen3.5-9b,gt,352f0341-03fa-4677-b1a8-e5c62c075d2c,Yes,random
+272,eval,qwen2-7b,paddle_vl,36fb8c42-55f9-4f50-92a2-703d03fde8fb,"Yes, the indemnification clause survives termination.",random
+273,eval,qwen3.5-9b,tesseract,68bc5a9a-1255-4a8e-b4e6-a5305f25e5d9,No inequality specified.,random
+274,eval,llama3.1-8b,gt,8a90e6db-5925-4886-98fe-ece62c64e45d,North Carolina,random
+275,eval,qwen2-7b,tesseract,69a0b733-26e0-4537-a1de-3de4481c3e07,"Yes, Hoffmann and Tiba [1995] discuss methods related to free boundary and shape optimization problems in higher dimensions of space.",random
+276,dev,qwen2-7b,tesseract,a5df973a-39a6-4458-ab7c-c31999332305,"$2,570",random
+277,dev,qwen3.5-9b,tesseract,b6d6ebc7-e60c-42ab-8751-1dab17a9fb49,Restore the damaged resources.,random
+278,dev,qwen3.5-9b,paddle_vl,25e4979d-6f6d-4f79-affe-2554e5aef699,No,random
+279,eval,llama3.1-8b,tesseract,eced7a72-f903-4b8c-8df5-abdd6dd497d2,"1,100 per cent",random
+280,dev,qwen3.5-9b,gt,94ba747a-0912-486c-b253-8701045df2ca,12,random
+281,eval,qwen2-7b,paddle_vl,b637db5f-d982-48af-b5d7-44a1fceb034a,"The 2007 Dyker Heights rezoning affected the types of buildings by permitting only detached and semi-detached homes, aligning with the existing context.",random
 282,eval,qwen3.5-9b,paddle_vl,99c5dbd5-1275-4f4d-82ab-577a556e092e,"Total Dividend (2002-03): 3,71,26,78,290.00 Rs.
-Unclaimed Dividend (31/03/2007): 2,38,48,718.00 Rs."
-283,dev,qwen2-7b,paddle_vl,b70a5331-1840-4e51-ba39-35e7dab3bd89,FDA's next inspection of the Blakely plant was in 2007.
-284,dev,qwen3.5-9b,paddle_vl,6dec9a46-9297-4e6c-a04d-350f260aeef2,$\tilde{\mathcal{D}}^{2}\psi=\tilde{\nabla}_{i}^{*}\tilde{\nabla}_{i}\psi+\frac{1}{2}(\mu+J e_{0})\cdot\psi$
-285,eval,llama3.1-8b,tesseract,88af77d3-f15f-42ff-a89a-0ced3e14a4b1,$255 million
-286,eval,qwen3.5-9b,paddle_vl,1712dd21-3cd5-4568-9f5c-335ff36240ff,Yes
-287,eval,qwen2-7b,gt,9520e416-530e-4fa0-a1c8-2941f406f463,No
-288,eval,qwen3.5-9b,gt,b4fc9668-563e-4f4d-91b0-7cd594dbcc01,"Kitov and Dexcel address defective product disputes through replacement shipments, refunds, or independent laboratory testing. They ensure compliance with anti-corruption laws by adhering to the Agreement's provisions."
-289,eval,qwen3.5-9b,paddle_vl,8d82dc09-93ac-47a4-8fca-00e440cfd297,Yes
-290,eval,qwen2-7b,tesseract,2e66214d-a36c-46ad-b78e-847300e27a43,Supplier Project Manager
-291,eval,qwen2-7b,gt,a36b8a1f-34f7-4c2d-9010-7a338ff75d01,3 Hz
-292,dev,qwen2-7b,gt,96ed7ca5-f059-438b-8cb7-29b207e2e26b,"6025 Cranberry Ct., Columbus, OH 43213"
-293,eval,qwen2-7b,gt,8d134b27-40fa-4ad1-9cb0-aa03ed1f3843,GE must provide written notice to Purdue University specifying the new contact person for notices under the MOU.
-294,eval,qwen3.5-9b,tesseract,b73d9625-e505-49e8-8d07-c04ff5e16909,"318 Woodrun Drive, Ridgeland, MS 39157"
-295,eval,qwen2-7b,tesseract,99cd92c7-3137-4bf0-a72c-dd91c2cab565,Section 2.8 states that the Company must provide notice of a new address to the Department and the Commission within 90 days.
-296,eval,llama3.1-8b,paddle_vl,85d7c74c-800b-42e1-936f-d86c244df7f3,"$1,350"
-297,eval,llama3.1-8b,paddle_vl,9d52ab92-1a37-4909-965b-181d529bd21b,$13.37
-298,dev,llama3.1-8b,paddle_vl,90a68172-f944-4054-9f2a-17a58a34db0d,1797
-299,eval,qwen2-7b,tesseract,30f2c3c5-a9df-4519-91b2-dc2cb26112e2,$0.001
-300,dev,llama3.1-8b,paddle_vl,ab4fa92d-0cf2-40b4-ab03-5e7a1097b226,Quality
+Unclaimed Dividend (31/03/2007): 2,38,48,718.00 Rs.",random
+283,dev,qwen2-7b,paddle_vl,b70a5331-1840-4e51-ba39-35e7dab3bd89,FDA's next inspection of the Blakely plant was in 2007.,random
+284,dev,qwen3.5-9b,paddle_vl,6dec9a46-9297-4e6c-a04d-350f260aeef2,$\tilde{\mathcal{D}}^{2}\psi=\tilde{\nabla}_{i}^{*}\tilde{\nabla}_{i}\psi+\frac{1}{2}(\mu+J e_{0})\cdot\psi$,random
+285,eval,llama3.1-8b,tesseract,88af77d3-f15f-42ff-a89a-0ced3e14a4b1,$255 million,random
+286,eval,qwen3.5-9b,paddle_vl,1712dd21-3cd5-4568-9f5c-335ff36240ff,Yes,random
+287,eval,qwen2-7b,gt,9520e416-530e-4fa0-a1c8-2941f406f463,No,random
+288,eval,qwen3.5-9b,gt,b4fc9668-563e-4f4d-91b0-7cd594dbcc01,"Kitov and Dexcel address defective product disputes through replacement shipments, refunds, or independent laboratory testing. They ensure compliance with anti-corruption laws by adhering to the Agreement's provisions.",random
+289,eval,qwen3.5-9b,paddle_vl,8d82dc09-93ac-47a4-8fca-00e440cfd297,Yes,random
+290,eval,qwen2-7b,tesseract,2e66214d-a36c-46ad-b78e-847300e27a43,Supplier Project Manager,random
+291,eval,qwen2-7b,gt,a36b8a1f-34f7-4c2d-9010-7a338ff75d01,3 Hz,random
+292,dev,qwen2-7b,gt,96ed7ca5-f059-438b-8cb7-29b207e2e26b,"6025 Cranberry Ct., Columbus, OH 43213",random
+293,eval,qwen2-7b,gt,8d134b27-40fa-4ad1-9cb0-aa03ed1f3843,GE must provide written notice to Purdue University specifying the new contact person for notices under the MOU.,random
+294,eval,qwen3.5-9b,tesseract,b73d9625-e505-49e8-8d07-c04ff5e16909,"318 Woodrun Drive, Ridgeland, MS 39157",random
+295,eval,qwen2-7b,tesseract,99cd92c7-3137-4bf0-a72c-dd91c2cab565,Section 2.8 states that the Company must provide notice of a new address to the Department and the Commission within 90 days.,random
+296,eval,llama3.1-8b,paddle_vl,85d7c74c-800b-42e1-936f-d86c244df7f3,"$1,350",random
+297,eval,llama3.1-8b,paddle_vl,9d52ab92-1a37-4909-965b-181d529bd21b,$13.37,random
+298,dev,llama3.1-8b,paddle_vl,90a68172-f944-4054-9f2a-17a58a34db0d,1797,random
+299,eval,qwen2-7b,tesseract,30f2c3c5-a9df-4519-91b2-dc2cb26112e2,$0.001,random
+300,dev,llama3.1-8b,paddle_vl,ab4fa92d-0cf2-40b4-ab03-5e7a1097b226,Quality,random
+301,eval,qwen3.5-9b,tesseract,923c81dd-c904-403a-9536-f8fda80e1788,"black male, white t-shirt, heavier set",wrong
+302,eval,qwen2-7b,paddle_vl,9dca9c81-d052-4d31-95f1-734e6c743f4c,"Yes, the decision was reversed.",wrong
+303,eval,qwen2-7b,tesseract,90ed1317-e9a8-4cbc-9e83-f6126ea21170,"Editing activity at Wikicamp focuses on notability, copyright, and reliable sources.",wrong
+304,eval,qwen2-7b,tesseract,cdc0fca2-2c6f-4432-9605-7885b9467f7d,Q1 2012 end product testing success rates were not directly provided.,wrong
+305,eval,llama3.1-8b,paddle_vl,9c55462c-d3da-4e15-a31c-892174a52520,Black Hill,wrong
+306,eval,llama3.1-8b,tesseract,68bc5a9a-1255-4a8e-b4e6-a5305f25e5d9,v_{\pm} \leq \pmb{\mathcal{A}},wrong
+307,eval,qwen2-7b,paddle_vl,6d734ec1-55f7-49a0-8069-bfca5a3377af,The equation defining the canonical map $\theta$ is not explicitly stated in the provided documents.,wrong
+308,eval,qwen3.5-9b,tesseract,6616639a-9f23-4180-b07c-3dfe0c19595f,λ₂ = min (xᵀAx) / (xᵀx),wrong
+309,eval,qwen3.5-9b,tesseract,96d2ccc5-9e48-4391-9eda-697f7ecaa74a,FirstEnergy argues that closing federal discovery before criminal proceedings end would impair its ability to defend the case and interfere with the government's prosecution.,wrong
+310,eval,qwen2-7b,paddle_vl,a731d7c5-e983-4d62-a2a8-7e3ba1c7486e,Suzhou,wrong
+311,eval,qwen3.5-9b,tesseract,02495de4-cde1-45bf-94ba-7034a12620ac,30 November,wrong
+312,eval,llama3.1-8b,tesseract,8a551fcf-b1cc-4cb8-a232-d6588b74c7c8,"Dislocated workers, Out-of-school youth",wrong
+313,eval,llama3.1-8b,tesseract,68c029be-c966-4aa5-99b0-912a8f926d44,h(P+Q) = h(Q),wrong
+314,eval,qwen3.5-9b,tesseract,919c389e-1785-4f26-adcb-390840b3aee3,"199,545",wrong
+315,eval,qwen2-7b,tesseract,cdec7a92-16c5-4b72-9e21-db2836e6af75,CMYK value for Glacier: C55 M46 144 110,wrong
+316,eval,qwen2-7b,paddle_vl,a97d97a6-1368-4948-9749-9ff6e9ac2e08,No specific success rate for media fill monitoring in 2012 mentioned.,wrong
+317,eval,qwen2-7b,paddle_vl,eca0a90a-6635-45d6-965c-0da1328a3d21,The lawsuit filed by Jacob Queen against The United States in the Eastern District of North Carolina is a Freedom of Information Act case.,wrong
+318,eval,qwen2-7b,tesseract,768ea5ba-93ca-4017-9063-937670231287,"The modified $B_{k+1}$ in the damped BFGS update, when $s_k^T r_k = 0.2 s_k^T B_k s_k > 0$, is given by the formula $B_{k+1}^{(d)} = B_k - \frac{s_k r_k^T}{s_k^T r_k} + \alpha (s_k^T r_k - 0.2 s_k^T B_k s_k) I$, where $\alpha$ is a damping factor chosen to ensure positive definiteness.",wrong
+319,eval,qwen3.5-9b,tesseract,890a83f2-ba08-42f3-b6bb-4a8e47aebb92,212° F,wrong
+320,eval,llama3.1-8b,paddle_vl,2e99dffa-903e-46cf-98f2-05bb2254aa07,"Yes, it is.",wrong
+321,eval,qwen3.5-9b,paddle_vl,85272645-3d5f-480f-8e1b-56337ea97e1c,59 253,wrong
+322,eval,llama3.1-8b,paddle_vl,8cf96357-87ad-4f23-a893-4bb309960747,88%,wrong
+323,eval,qwen2-7b,tesseract,85f80f5b-0411-403d-be08-087467cf7cb2,"Total annual rent for Fort Greene Senior Council's office space is $1,157,625. Price per square foot (PSF) is $45.",wrong
+324,eval,llama3.1-8b,tesseract,3a3c6203-8520-4295-855d-36aa5f069f91,"Yes, but not directly.",wrong
+325,eval,qwen2-7b,paddle_vl,9e95f8bc-eade-486e-bc82-343d22faf888,No classification societies are mentioned in the provided documents.,wrong
+326,eval,qwen2-7b,tesseract,773b8350-2743-40df-9e15-428a833cf90f,"The differential of the 1-forms $\omega_{i}$ in terms of the wedge product of $\omega_{j}$ and $\omega_{k}$ is expressed through the Maurer-Cartan equations given by:
+$$d\omega_{i} = \sum_{j,k} c_{jk}^i \omega_j \wedge \omega_k$$
+where $c_{jk}^i$ are the structural constants of the Lie algebra $g$.",wrong
+327,eval,qwen2-7b,paddle_vl,768ea5ba-93ca-4017-9063-937670231287,The modified $B_{k+1}$ when $s_k^T r_k = 0.2 s_k^T B_k s_k > 0$ is given by the standard BFGS update formula with $y_k$ replaced by $r_k$.,wrong
+328,eval,qwen2-7b,tesseract,ec9d0f86-1edb-44bd-926b-0dba00a08ce0,"No, PIC's analysis did not include a comparison of the price and nature of Hanson's oceanside rentals to DBE's hotel.",wrong
+329,eval,llama3.1-8b,tesseract,9953ded8-c4ea-4478-b099-10884a2fa7e2,"Jobs, Taxes, Regulations",wrong
+330,eval,llama3.1-8b,tesseract,9cb9f9aa-bf4d-4eaa-81f2-005bc7537df5,Diagnostic,wrong
+331,eval,qwen3.5-9b,paddle_vl,9e95f8bc-eade-486e-bc82-343d22faf888,None mentioned.,wrong
+332,eval,qwen3.5-9b,paddle_vl,a78504c8-04f1-45d1-a9a4-e1957c158228,"$50,965",wrong
+333,eval,qwen2-7b,tesseract,6d62e40c-638d-421a-bbc5-9e92ca1209ad,$\mathcal{A}$,wrong
+334,eval,qwen3.5-9b,paddle_vl,85224927-3fea-4247-b221-1bb8bc494a97,Bushnell,wrong
+335,eval,qwen3.5-9b,tesseract,9c5704f1-1cb2-48e4-bff4-579a643cc556,"Salter's Brook, Etherow",wrong
+336,eval,qwen3.5-9b,tesseract,9a1ac1e7-c512-4c80-a01c-d70056653d06,From 4.7% to 5%,wrong
+337,eval,llama3.1-8b,paddle_vl,a8f50798-49ce-477e-9efa-f5e7e801b3e1,"Total cost per unit: $450,645",wrong
+338,eval,qwen3.5-9b,paddle_vl,8283c25d-7f57-455d-88c3-26f8c250b999,"The provided documents do not contain the total number of offenders with a sex offense or the total number of offenders with no sex offense. The tables only provide counts by offense type for specific facilities, not an aggregate total for the entire department.",wrong
+339,eval,qwen2-7b,tesseract,753c7c99-032f-46ca-b0d9-c2aa8f837ef7,$\xi_{0}$ and $\xi_{1}$ are the matrix elements of the unitary matrix in terms of Cayley-Klein parameters.,wrong
+340,eval,qwen2-7b,tesseract,94c9a3e9-31df-417a-a51f-91c2a7bc8259,The percentage of total obligations for 2012 allocated to operations is not directly provided in the documents.,wrong
+341,eval,llama3.1-8b,paddle_vl,956c7124-d274-421b-9e52-3800767243a5,1-800-869-1150,wrong
+342,eval,qwen2-7b,tesseract,99edcb09-b540-4e53-8a03-97b1a8ca8e38,"Total Credits include deposits in transit, proceeds receivable, proceeds on hand, and proceeds due consignors for which checks have not yet been issued, as well as unpaid expense items remaining in the account.",wrong
+343,eval,llama3.1-8b,tesseract,a00305a5-cb69-4e67-927b-9b5a067988f6,Certificates and grades,wrong
+344,eval,llama3.1-8b,paddle_vl,9520e416-530e-4fa0-a1c8-2941f406f463,Owner.,wrong
+345,eval,qwen3.5-9b,paddle_vl,a9955b27-5b33-4fa8-af61-9b1345b62271,0.0122%,wrong
+346,eval,llama3.1-8b,tesseract,a1faa2fa-2c4a-480c-a612-8ff4b2e1f987,"Deny, Deny, Moot",wrong
+347,eval,qwen2-7b,tesseract,752ae18a-91a0-4c95-ac10-3bd31e0350fa,"The relation shown to hold for the symplectic pairings involving an isogeny λ and its dual isogeny \(\hat{\lambda}\), in terms of lattices \(L\) and \(L'\), is \(e_p (Ax, x') = e_p (x, Ax')\) for \(x\) in \(L\) and \(x'\) in \(L'\).",wrong
+348,eval,qwen3.5-9b,tesseract,7268134f-adc4-46f7-98b7-b0fb1c8b9032,h(t — s)dU(s),wrong
+349,eval,qwen2-7b,paddle_vl,a00305a5-cb69-4e67-927b-9b5a067988f6,"Create template forms, save in a central library, input client/contact info, use Google Drive/Spreadsheets for lists, send evaluation questionnaires, monitor student work, motivate with feedback, certificates, thank you notes, events, and grades.",wrong
+350,eval,qwen3.5-9b,tesseract,6de5e027-21ec-455e-b486-af13cba51fd6,$\tilde{\mathcal{D}} = \mathcal{D} + \frac{1}{2} k_{ij} e_i e_j e_0$,wrong
+351,eval,llama3.1-8b,paddle_vl,9d3eae8b-a208-47ec-9216-070f97ae35a9,"918,000",wrong
+352,eval,llama3.1-8b,tesseract,6e8a41a0-37a1-4171-a721-f589e67fda4e,theta function,wrong
+353,eval,llama3.1-8b,tesseract,ecc40e25-8ab0-4cfb-bce9-d735f7c9c5d9,4,wrong
+354,eval,qwen3.5-9b,paddle_vl,88b2f4cf-68da-4c5a-9891-ce0e913bdda1,Section 1.2 Primary Energy Production by Source,wrong
+355,eval,qwen2-7b,paddle_vl,ecb5a5f7-639b-4766-bd85-79544bd2e608,Liam achieved over 90% accuracy in maths and English on 15.10.12.,wrong
+356,eval,qwen3.5-9b,paddle_vl,81cb6d1f-7548-443a-8a46-9d5e01431b5d,"Baltimore, Md. 18,899",wrong
+357,eval,llama3.1-8b,tesseract,71abea96-e2f4-435c-9a35-187c79da10b9,structure,wrong
+358,eval,llama3.1-8b,paddle_vl,8a6c4201-accf-4e8a-8c09-2fd6b77fceed,Keytrain,wrong
+359,eval,qwen3.5-9b,paddle_vl,a6b29978-2ff1-4eab-a4ab-c462f8446649,75,wrong
+360,eval,llama3.1-8b,tesseract,9c2b9ad1-b604-484c-9f19-8e4a4768e189,Kit,wrong
+361,eval,qwen3.5-9b,paddle_vl,706ddb9a-cb8d-4a1e-81e8-14e40602e470,-1,wrong
+362,eval,qwen2-7b,paddle_vl,8e751eb7-64d0-4913-991b-8adf0202861c,Inventor's administrator or executor,wrong
+363,eval,qwen2-7b,paddle_vl,90ed1317-e9a8-4cbc-9e83-f6126ea21170,"Editing articles at Wikicamp focuses on notability, copyright, and reliable sources.",wrong
+364,eval,qwen2-7b,tesseract,764657ca-9e65-436c-b2f7-74b1b2f11ef9,"120,000",wrong
+365,eval,qwen3.5-9b,paddle_vl,1fff421f-4762-4671-adea-4de235e38e0f,Outsourcing,wrong
+366,eval,llama3.1-8b,tesseract,abb4147d-8968-4093-bf02-0a5079cc9a8b,Pantone 3125,wrong
+367,eval,qwen3.5-9b,paddle_vl,66b3b64d-cd49-4013-8d0b-db15c5bafa34,0,wrong
+368,eval,llama3.1-8b,tesseract,a9955b27-5b33-4fa8-af61-9b1345b62271,0.0122%,wrong
+369,eval,qwen2-7b,paddle_vl,75b19d44-d4d2-4851-b042-924daffb6b09,The value of \( x \) is 3.,wrong
+370,eval,llama3.1-8b,paddle_vl,1662cd63-4b10-48e0-a10d-8698368f215b,Arizona,wrong
+371,eval,qwen3.5-9b,paddle_vl,9f3176c0-468b-4b70-8b6e-6609f5b9cc00,Vocalise your thoughts,wrong
+372,eval,qwen2-7b,paddle_vl,a99be8da-c28a-448a-af1f-d7399af9d26a,2012,wrong
+373,eval,qwen3.5-9b,paddle_vl,839b1788-bb3d-4921-b443-bc003f6f8653,"$4,400",wrong
+374,eval,qwen3.5-9b,tesseract,9c2b4d4c-ca7f-40cf-b485-16db0376fedf,The provided documents do not contain information about intimate spousal violence.,wrong
+375,eval,llama3.1-8b,tesseract,cdec7a92-16c5-4b72-9e21-db2836e6af75,C55 M46 144 110,wrong
+376,eval,llama3.1-8b,paddle_vl,8a386c83-123f-42ab-ae88-ff209a41940c,25/100,wrong
+377,eval,llama3.1-8b,paddle_vl,91c7f957-3c4f-4eaf-979a-8e6c8d1eb472,Box Hill,wrong
+378,eval,qwen3.5-9b,tesseract,a35831b7-ce72-4b07-869a-d8f616d1a789,X and Y axes,wrong
+379,eval,qwen3.5-9b,tesseract,706ddb9a-cb8d-4a1e-81e8-14e40602e470,Cannot be calculated from provided text.,wrong
+380,eval,llama3.1-8b,paddle_vl,67db4cd5-02fa-4351-8bdc-1e4359639f8c,PSDA,wrong
+381,eval,qwen3.5-9b,tesseract,a6581f79-5cad-47aa-80f6-f49c39f35b85,"Modifies: letters
+Verb form: have",wrong
+382,eval,qwen2-7b,paddle_vl,88acb23f-0e24-4fe0-8f62-8bc003972fbe,2008,wrong
+383,eval,llama3.1-8b,paddle_vl,8d022d24-fbfb-4ee1-bf4f-2a8948922eb9,Blue Carbon Initiative,wrong
+384,eval,qwen2-7b,tesseract,90ebd333-ef2a-438e-9127-82f1cf855031,Most political Reformers in Mr. Owen's youth believed in a new state of society.,wrong
+385,eval,llama3.1-8b,paddle_vl,6bf05165-e277-4e1b-9788-6cf0da67f9b3,5%,wrong
+386,eval,qwen3.5-9b,paddle_vl,35e70eef-4ee7-49b0-a6e8-80af11e58c08,0.01,wrong
+387,eval,qwen2-7b,tesseract,84875d6a-3cde-4399-901f-704e2fd37507,200.7,wrong
+388,eval,qwen2-7b,paddle_vl,35bba6f5-9f03-406d-a19d-e20cf5a84782,Natural Gasoline,wrong
+389,eval,qwen3.5-9b,tesseract,9966e6c9-dc31-43c7-a3fd-6c8380b17f7b,17,wrong
+390,eval,llama3.1-8b,paddle_vl,1d69d9fc-4b1c-48bd-a130-260c8c69778f,60%,wrong

@@ -90,7 +90,7 @@ switch ($Stage) {
     }
     "verify" {
         Invoke-Py $py @("phase2.verify")
-        if (-not (Test-Path "runs\phase2\labels\key.csv")) { Invoke-Py $py @("phase2.labels", "sample") }
+        if (-not (Test-Path "runs\phase2\labels\key.csv")) { Invoke-Py $py @("phase2.labels", "sample"); Invoke-Py $py @("phase2.labels", "extend") }
     }
     "judge" {                               # 10240: some texts it judges do not fit in the usual 4096 tokens
         $judge = $models[2].Clone(); $judge.extra += @("-c", "10240")

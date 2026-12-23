@@ -7,6 +7,7 @@ python -m phase2.analyse       # writes runs/phase2/results/
   effects.csv       paired differences between conditions (the comparisons fixed in the plan)
   retrieval.csv     Recall@k and MRR@k of the evidence page
   gate.csv          what happens if answers the retrieved text does not support are replaced by "cannot answer"
+  gate_errors.csv   does the gate catch wrong answers that the OCR caused as often as other wrong answers?
   predictors.csv    does answer survival predict a correct answer better than CER?
 
 Before the human labels exist, the same tables go to runs/phase2/results_provisional/, without corrected.csv.
@@ -26,7 +27,7 @@ from sklearn.metrics import roc_auc_score
 
 from ohr.common import load_config, read_json, read_jsonl
 
-from .labels import claims, rates
+from .labels import claims, error_cause, rates
 from .text import is_evidence
 
 B = 2000
@@ -68,7 +69,7 @@ def prepare(cfg, det):
     df["label"] = ["refused" if r.refused else
                    ("supported" if r.in_clean else "model_hallucination") if r.cond == "none" else
                    attribute(r.in_context, r.in_clean) for r in df.itertuples()]
-    df["correct"] = df["f1"] >= 0.5
+    df["correct"], df["cause"] = df["f1"] >= 0.5, error_cause(df)
     return df
 
 
@@ -132,20 +133,34 @@ def retrieval_table(cfg):
 
 
 def gate_table(df):
-    """The gate sees only the retrieved text, as a real system would."""
+    """The gate sees only the retrieved text, as a real system would.
+
+    The attribution labels are left out on purpose: they use the same check as the gate, so the gate would remove
+    all "model_hallucination" and no "ocr_propagated" by definition.
+    """
     rows = []
     for (m, cond), d in df[df["cond"] != "none"].groupby(["model", "cond"], sort=False):
         blocked = ~d["refused"] & ~d["in_context"]
-        after = d["label"].where(~blocked, "refused")
         answered, left = ~d["refused"], ~d["refused"] & ~blocked
         rows.append({"model": m, "cond": cond, "blocked": blocked.mean(),
-                     "model_hallucination_before": (d["label"] == "model_hallucination").mean(),
-                     "model_hallucination_after": (after == "model_hallucination").mean(),
-                     "ocr_propagated_before": (d["label"] == "ocr_propagated").mean(),
-                     "ocr_propagated_after": (after == "ocr_propagated").mean(),
                      "correct_answers_lost": (blocked & d["correct"]).sum() / max(d["correct"].sum(), 1),
                      "wrong_among_answered_before": 1 - d.loc[answered, "correct"].mean(),
                      "wrong_among_answered_after": 1 - d.loc[left, "correct"].mean()})
+    return pd.DataFrame(rows)
+
+
+def gate_error_table(df, rng):
+    """Share of wrong answers the gate blocks, for errors the OCR caused (right with clean text) and for the rest."""
+    rows = []
+    for (m, cond), d in df[~df["cond"].isin(["gt", "none"]) & ~df["refused"] & (df["cause"] != "")].groupby(["model", "cond"], sort=False):
+        ocr, blocked = (d["cause"] == "ocr").to_numpy(float), (~d["in_context"]).to_numpy(float)
+        W = doc_weights(d["doc"], rng)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            boot = W @ (ocr * blocked) / (W @ ocr) - W @ ((1 - ocr) * blocked) / (W @ (1 - ocr))
+        a, b = d.loc[ocr == 1, "in_context"], d.loc[ocr == 0, "in_context"]
+        lo, hi = ci(boot)
+        rows.append({"model": m, "cond": cond, "ocr_caused": len(a), "wrong_anyway": len(b), "ocr_caused_blocked": 1 - a.mean(),
+                     "wrong_anyway_blocked": 1 - b.mean(), "difference": b.mean() - a.mean(), "lo": lo, "hi": hi})
     return pd.DataFrame(rows)
 
 
@@ -221,7 +236,8 @@ def run(cfg):
     share = df.groupby(["model", "cond"])["label"].value_counts(normalize=True).unstack(fill_value=0)
     tables = {"attribution": share.reindex(columns=LABELS, fill_value=0).reset_index(),
               **({"corrected": corrected_table(df, det, rng)} if final else {}), "effects": effect_table(df, cfg, rng),
-              "retrieval": retrieval_table(cfg), "gate": gate_table(df), "predictors": predictor_table(df, cfg, rng)}
+              "retrieval": retrieval_table(cfg), "gate": gate_table(df), "predictors": predictor_table(df, cfg, rng),
+              "gate_errors": gate_error_table(df, rng)}
     for name, t in tables.items():
         t.to_csv(out / f"{name}.csv", index=False)
         print(f"\n== {name}\n{t.round(3).to_string(index=False)}")

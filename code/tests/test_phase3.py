@@ -201,6 +201,9 @@ def test_headline_formula():
     assert r["baseline_Hb"] == .5 and r["framework_Hp"] == .2 and r["reduction_percent"] == pytest.approx(60)
     assert r["reduction_if_declining_at_random"] == pytest.approx(20)          # answers 80% of the questions
     assert r["correct_baseline"] == .5 and r["correct_framework"] == .6
+    assert r["reduction_without_rereading"] == pytest.approx(40) and r["correct_without_rereading"] == .5
+    t = analyse.rereading_table(df, "tesseract", "tesseract", "adaptive", np.random.default_rng(0)).set_index("measure").iloc[:2]
+    assert t.loc["correct", "difference"] == pytest.approx(.1) and t.loc["wrong", "difference"] == pytest.approx(-.1)
 
 
 def test_results_are_marked_provisional_without_hand_labels(ran, capsys):

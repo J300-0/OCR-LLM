@@ -4,12 +4,14 @@ python -m phase3.analyse       # writes runs/phase3/results/, or results_provisi
 
   systems.csv    every knowledge base x every way of declining
   headline.csv   the framework against the baseline: Hr = (Hb - Hp) / Hb x 100, as in the project proposal
+  rereading.csv  the framework against the same risk score without re-reading, and with every page re-read
   effects.csv    what re-reading and reliability-aware ranking add, in F1
   risk.csv       does the risk score find wrong answers better than the Phase 2 gate?
 
 Everything is fitted on training questions, whose documents contain no test question. "Wrong" means F1 < 0.5.
 "Unsupported" means the Phase 2 detector finds no support in the clean text; it is a detector's count, not a hand count.
-Declining always lowers the number of wrong answers, so headline.csv also shows what declining at random would give.
+Declining always lowers the number of wrong answers, so headline.csv also shows what declining at random would give, and
+what the risk score gives on plain Tesseract text, without any re-reading.
 """
 import argparse
 from pathlib import Path
@@ -113,15 +115,35 @@ def headline(df, first, best, rng):
         W = doc_weights(a["doc"], rng)
         for what in ("wrong", "unsupported"):
             hb, hp = (a["keep_all"] & a[what]).to_numpy(float), (b["keep_risk"] & b[what]).to_numpy(float)
+            plain = (a["keep_risk"] & a[what]).sum()            # the risk score on the first engine's text, no re-reading
             base, prop = W @ hb, W @ hp
             lo, hi = ci(np.where(base > 0, 1 - prop / np.maximum(base, 1e-9), np.nan) * 100)
             rate = hb.sum() / a["keep_all"].sum()               # declining at random keeps the same share of wrong answers
             by_chance = 100 * (1 - rate * b["keep_risk"].sum() / hb.sum()) if hb.sum() else np.nan
             rows.append({"model": m, "measure": what, "baseline_Hb": hb.mean(), "framework_Hp": hp.mean(),
                          "reduction_percent": 100 * (1 - hp.sum() / hb.sum()) if hb.sum() else np.nan, "lo": lo, "hi": hi,
-                         "reduction_if_declining_at_random": by_chance, "answered_framework": b["keep_risk"].mean(),
+                         "reduction_if_declining_at_random": by_chance,
+                         "reduction_without_rereading": 100 * (1 - plain / hb.sum()) if hb.sum() else np.nan,
+                         "answered_framework": b["keep_risk"].mean(), "answered_without_rereading": a["keep_risk"].mean(),
                          "correct_baseline": (a["keep_all"] & ~a["wrong"]).mean(),
-                         "correct_framework": (b["keep_risk"] & ~b["wrong"]).mean()})
+                         "correct_framework": (b["keep_risk"] & ~b["wrong"]).mean(),
+                         "correct_without_rereading": (a["keep_risk"] & ~a["wrong"]).mean()})
+    return pd.DataFrame(rows)
+
+
+def rereading_table(df, first, second, best, rng):
+    """All three systems decline by the same risk score, so the differences come from the text alone."""
+    rows = []
+    for m, d in df.groupby("model", sort=False):
+        b = d[d["cond"] == best].set_index("id")
+        W = doc_weights(b["doc"], rng)
+        for other in (first, second):
+            a = d[d["cond"] == other].set_index("id").loc[b.index]
+            for what in ("correct", "wrong"):
+                x, y = ((s["keep_risk"] & (s["wrong"] == (what == "wrong"))).to_numpy(float) for s in (b, a))
+                lo, hi = ci(W @ (x - y) / W.sum(1))
+                rows.append({"model": m, "comparison": f"{best} minus {other}", "measure": what, "framework": x.mean(),
+                             "other": y.mean(), "difference": (x - y).mean(), "lo": lo, "hi": hi})
     return pd.DataFrame(rows)
 
 
@@ -197,9 +219,11 @@ def run(cfg):
     df, info = add_scores(df, cfg)
     rng, first = np.random.default_rng(cfg["seed"]), cfg["first_engine"]
     best = "adaptive_rel" if "adaptive_rel" in set(df["cond"]) else "adaptive"
-    pairs = [("adaptive", first), ("adaptive", "random"), ("adaptive", second), ("adaptive_rel", "adaptive"), (second, first)]
+    pairs = [("adaptive", first), ("adaptive", "random"), ("adaptive", second), ("adaptive_rel", "adaptive"), (second, first),
+             ("adaptive_rel", second)]
     tables = {"systems": system_table(df), "headline": headline(df, first, best, rng),
-              "effects": effect_table(df, pairs, rng), "risk": risk_table(df, best, rng)}
+              "effects": effect_table(df, pairs, rng), "risk": risk_table(df, best, rng),
+              "rereading": rereading_table(df, first, second, best, rng)}
     out = Path(cfg["out_dir"]) / ("results" if final else "results_provisional")
     out.mkdir(parents=True, exist_ok=True)
     for name, t in tables.items():

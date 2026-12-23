@@ -48,10 +48,13 @@ folders `adaptive` and `random` in `data\retrieval_base` yourself, then start ag
 | `results\effects.csv` | Does re-reading improve answers? Does it beat re-reading random pages? |
 | `results\risk.csv`, `results\risk_coverage.png` | Does the risk score beat the Phase 2 gate? |
 | `results\headline.csv` | The whole framework against plain RAG: Hr = (Hb - Hp) / Hb x 100 |
+| `results\rereading.csv` | What does re-reading add when every system uses the same risk score? |
 | `results\systems.csv` | Every combination, for the ablation table |
 
 **Read `headline.csv` with care.** Declining to answer always lowers the number of wrong answers. The framework is only
-useful if `reduction_percent` is clearly above `reduction_if_declining_at_random`. Always report `correct_framework`
+useful if `reduction_percent` is clearly above `reduction_if_declining_at_random`. Also compare it with
+`reduction_without_rereading`, which is the risk score on plain Tesseract text: the fall in wrong answers comes from declining,
+and re-reading shows up as more correct answers instead (`rereading.csv`). Always report `correct_framework`
 beside it, because declining also loses correct answers.
 
 ## Comparisons fixed in advance
@@ -62,6 +65,15 @@ beside it, because declining also loses correct answers.
 4. Risk score against the Phase 2 gate, by AUROC.
 
 Everything else is exploratory.
+
+## Demo
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install streamlit
+.\.venv\Scripts\python.exe -m streamlit run demo.py
+```
+
+It replays the saved answers question by question: plain Tesseract beside the framework.
 
 ## Choices to state in the paper
 

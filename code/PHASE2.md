@@ -33,7 +33,7 @@ scoop reset python                                       # python312 puts itself
 # PaddleOCR-VL runs in llama-server, because inside Paddle it does not fit in 8 GB. This is PaddlePaddle's own GGUF.
 hf download PaddlePaddle/PaddleOCR-VL-1.6-GGUF --local-dir tools\PaddleOCR-VL-1.6-GGUF
 
-.\.venv\Scripts\python.exe -m pytest -q                  # should end with "43 passed"
+.\.venv\Scripts\python.exe -m pytest -q                  # should end without failures
 ```
 
 ## 2. OCR
@@ -71,13 +71,15 @@ repeats 20 Phase 1 questions; the run stops if more than 2 answers changed.
 .\run_phase2.ps1 verify      # downloads MiniCheck-Flan-T5-Large the first time
 ```
 
-This also writes `runs\phase2\labels\person_A.csv` (300 rows) and `person_B.csv` (100 of the same rows). Two people fill
-them in **separately**. For each row:
+This also writes `runs\phase2\labels\person_A.csv` (390 rows) and `person_B.csv` (130 of the same rows). The first 300 rows
+are a random sample. The other 90 are all wrong answers given from OCR text, 60 of them caused by the OCR, because the random
+rows hold only 18 of those. Two people fill the sheets in **separately**. For each row:
 
 - `supported_by_context`: 1 if `context` supports the answer to the question, else 0.
 - `supported_by_clean`: the same question for `clean_text`.
 - Judge only what the text says, not what you know. Wrong units or a wrong row count as 0. Different wording of the same
   fact counts as 1.
+- If the answer says that the text does not contain the information, use 1 when that is true of the text and 0 when it is not.
 - Do not open `key.csv` until both sheets are finished.
 
 ## 5. Results
@@ -109,17 +111,25 @@ Charts of all three phases in R (the Phase 3 ones appear once its results exist)
 | `results\corrected.csv` | Unsupported rates, corrected for detector mistakes |
 | `results\effects.csv` | Differences between engines, with intervals |
 | `results\gate.csv`, `risk_coverage.png` | Does blocking unsupported answers help? |
+| `results\gate_errors.csv` | Does the gate catch errors that the OCR caused as often as other errors? |
+| `labels\error_check.csv` | The same question, answered with the human labels |
 | `results\predictors.csv` | Does answer survival predict correctness better than CER? |
 | `abstain\summary.csv` | Does the model admit it cannot answer? |
 
 The rates in `attribution.csv` are what the detector reports. Quote a hallucination rate only together with
 `corrected.csv` and `detectors.csv`.
 
+`attribution.csv` cannot be used to judge the gate. Both use the same check of the retrieved text, so the gate would remove all
+`model_hallucination` and no `ocr_propagated` by definition. `gate_errors.csv` avoids this: an error counts as caused by the
+OCR when the same model answers correctly with the clean text. Also, 3 to 4% of answers count as `ocr_propagated` even with
+the clean text, which is detector noise.
+
 ## Choices to state in the paper
 
 - One claim per answer, because the answers are only a few words long.
 - `ocr_propagated` means the text the model saw supports the answer and the clean text does not. The clean text is the
   reference version of the same pages, plus the evidence page.
+- The 90 added rows are used for `error_check.csv` only, never for the detector's accuracy or threshold.
 - The detector and its threshold are chosen on dev labels only. String match can win over MiniCheck; the output says which.
 - The abstention test uses its own prompt for both arms, because the Phase 1 prompt never offered a way to decline.
 - Yes/no questions cannot be screened by string match, so a few "removed" questions may still be answerable.
